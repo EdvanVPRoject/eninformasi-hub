@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "bloatware-ai-menghantui-windows-11-lenovo-resmi--20261128",
+    "title": "Bloatware AI Menghantui Windows 11: Lenovo Resmi Jual Laptop Bisnis Pre-Installed ChatGPT Disertai Insentif $100",
+    "description": "Langkah agresif integrasi kecerdasan buatan kembali memicu perdebatan privasi setelah Lenovo dan OpenAI sepakat memuat ChatGPT secara native pada lini laptop bisnis Windows 11 tertentu dengan insentif tunai menarik bagi perusahaan.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2026-11-28T19:48:40.923Z",
+    "updatedDate": "2026-11-28T19:48:40.923Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Windows 11",
+      "Lenovo",
+      "ChatGPT",
+      "OpenAI",
+      "AI Bloatware"
+    ],
+    "en": {
+      "title": "AI Bloatware Hits Windows 11: Lenovo Ships Select Business Laptops With Pre-Installed ChatGPT and $100 Incentive",
+      "description": "Aggressive artificial intelligence integration sparks fresh privacy debates as Lenovo and OpenAI partner to bundle ChatGPT natively on select Windows 11 business laptops, complete with corporate financial incentives."
+    }
+  },
+  {
     "slug": "lonjakan-wear-ssd-mengerikan-razer-audio-utility-20261128",
     "title": "Lonjakan Wear SSD Mengerikan: Razer Audio Utility Tulis Data 3.2GB dalam Waktu Kurang dari Dua Jam",
     "description": "Sebuah investigasi pengguna mengungkapkan bahwa utilitas audio Razer memicu aktivitas I/O write bytes yang masif hingga 3.2GB dalam waktu kurang dari dua jam. Fenomena ini memicu kekhawatiran baru di kalangan gamer terkait degradasi umur pakai komponen penyimpanan SSD NVMe berkecepatan tinggi.",

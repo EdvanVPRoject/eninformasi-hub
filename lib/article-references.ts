@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: bloatware-ai-menghantui-windows-11-lenovo-resmi--20261128
+  'bloatware-ai-menghantui-windows-11-lenovo-resmi--20261128': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/lenovo-preloads-chatgpt-windows-11-pcs-openai-100-per-seat-offer/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Bloatware AI Menghantui Windows 11: Lenovo Resmi Jual Laptop Bisnis Pre-Installed ChatGPT Disertai Insentif $100"
+  },
+
   // Auto-generated Daily News Entry: lonjakan-wear-ssd-mengerikan-razer-audio-utility-20261128
   'lonjakan-wear-ssd-mengerikan-razer-audio-utility-20261128': {
     publisher: "Wccftech",

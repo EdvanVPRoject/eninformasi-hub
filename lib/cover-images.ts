@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'bloatware-ai-menghantui-windows-11-lenovo-resmi--20261128': {
+    url: U('1555066931-4365d14bab8c'),
+    caption: "Laptop bisnis premium Lenovo terbuka menampilkan logo antarmuka kecerdasan buatan",
+    source: 'Unsplash'
+  },
   'lonjakan-wear-ssd-mengerikan-razer-audio-utility-20261128': {
     url: U('1624705002806-5d72df19c3ad'),
     caption: "Tangkapan layar utilitas diagnostik SSD menunjukkan aktivitas penulisan data sistem yang tidak wajar",
