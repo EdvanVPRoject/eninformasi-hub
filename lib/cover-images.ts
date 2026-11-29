@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'krisis-memori-dram-berakhir-lebih-cepat-trendfor-20261129': {
+    url: U('1591799264318-7e6ef8ddb7ea'),
+    caption: "Papan sirkuit memori RAM DDR5 terpasang erat di atas motherboard kelas atas.",
+    source: 'Unsplash'
+  },
   'bloatware-ai-menghantui-windows-11-lenovo-resmi--20261128': {
     url: U('1555066931-4365d14bab8c'),
     caption: "Laptop bisnis premium Lenovo terbuka menampilkan logo antarmuka kecerdasan buatan",

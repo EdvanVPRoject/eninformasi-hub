@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: krisis-memori-dram-berakhir-lebih-cepat-trendfor-20261129
+  'krisis-memori-dram-berakhir-lebih-cepat-trendfor-20261129': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendForce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Krisis Memori DRAM Berakhir Lebih Cepat? TrendForce Prediksi Harga RAM Stabil di 2027 dan Anjlok pada 2028"
+  },
+
   // Auto-generated Daily News Entry: bloatware-ai-menghantui-windows-11-lenovo-resmi--20261128
   'bloatware-ai-menghantui-windows-11-lenovo-resmi--20261128': {
     publisher: "Wccftech",

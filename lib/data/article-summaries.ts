@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "krisis-memori-dram-berakhir-lebih-cepat-trendfor-20261129",
+    "title": "Krisis Memori DRAM Berakhir Lebih Cepat? TrendForce Prediksi Harga RAM Stabil di 2027 dan Anjlok pada 2028",
+    "description": "Laporan terbaru dari TrendForce mematahkan klaim produsen semikonduktor mengenai durasi krisis memori global. Harga RAM diproyeksikan mulai menemui titik stabil pada tahun 2027 sebelum mengalami penurunan signifikan di tahun 2028.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-11-29T06:49:08.628Z",
+    "updatedDate": "2026-11-29T06:49:08.628Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "RAM",
+      "DRAM",
+      "TrendForce",
+      "Hardware PC",
+      "Memori Komputer"
+    ],
+    "en": {
+      "title": "DRAM Memory Shortage Ending Sooner? TrendForce Predicts RAM Pricing to Stabilize in 2027 and Drop in 2028",
+      "description": "A recent report from TrendForce challenges semiconductor manufacturers' claims regarding the duration of the global memory crisis, projecting RAM prices to stabilize by 2027 and drop significantly in 2028."
+    }
+  },
+  {
     "slug": "bloatware-ai-menghantui-windows-11-lenovo-resmi--20261128",
     "title": "Bloatware AI Menghantui Windows 11: Lenovo Resmi Jual Laptop Bisnis Pre-Installed ChatGPT Disertai Insentif $100",
     "description": "Langkah agresif integrasi kecerdasan buatan kembali memicu perdebatan privasi setelah Lenovo dan OpenAI sepakat memuat ChatGPT secara native pada lini laptop bisnis Windows 11 tertentu dengan insentif tunai menarik bagi perusahaan.",
