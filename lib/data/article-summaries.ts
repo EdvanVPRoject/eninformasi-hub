@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "skandal-kabel-rtx-5090-alarm-kualitas-udara-dete-20261129",
+    "title": "Skandal Kabel RTX 5090: Alarm Kualitas Udara Deteksi Partikel Berbahaya Akibat Konektor Meleleh",
+    "description": "Sebuah insiden mengkhawatirkan melibatkan NVIDIA RTX 5090 di mana kabel power yang meleleh memicu sensor kualitas udara rumah, menyoroti risiko termal GPU kelas atas.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-11-29T20:15:45.138Z",
+    "updatedDate": "2026-11-29T20:15:45.138Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "NVIDIA",
+      "RTX5090",
+      "HardwareFailure",
+      "TechNews",
+      "GPU"
+    ],
+    "en": {
+      "title": "RTX 5090 Cable Scandal: Air Quality Monitor Detects Hazardous Particles from Melting Connector",
+      "description": "A concerning incident involving an NVIDIA RTX 5090 where a melting power cable triggered a home air quality alarm, highlighting thermal risks in high-end GPUs."
+    }
+  },
+  {
     "slug": "krisis-memori-dram-berakhir-lebih-cepat-trendfor-20261129",
     "title": "Krisis Memori DRAM Berakhir Lebih Cepat? TrendForce Prediksi Harga RAM Stabil di 2027 dan Anjlok pada 2028",
     "description": "Laporan terbaru dari TrendForce mematahkan klaim produsen semikonduktor mengenai durasi krisis memori global. Harga RAM diproyeksikan mulai menemui titik stabil pada tahun 2027 sebelum mengalami penurunan signifikan di tahun 2028.",

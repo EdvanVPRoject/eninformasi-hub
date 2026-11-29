@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'skandal-kabel-rtx-5090-alarm-kualitas-udara-dete-20261129': {
+    url: U('1597852074816-d933c7d2b988'),
+    caption: "Kabel daya 12V-2x6 yang terhubung pada GPU NVIDIA RTX 5090 mengalami degradasi termal parah.",
+    source: 'Unsplash'
+  },
   'krisis-memori-dram-berakhir-lebih-cepat-trendfor-20261129': {
     url: U('1591799264318-7e6ef8ddb7ea'),
     caption: "Papan sirkuit memori RAM DDR5 terpasang erat di atas motherboard kelas atas.",

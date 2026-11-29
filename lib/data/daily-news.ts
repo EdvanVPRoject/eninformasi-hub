@@ -2,6 +2,84 @@ import { Article } from '../types';
 
 export const dailyNewsArticles: Article[] = [
   {
+    "slug": "skandal-kabel-rtx-5090-alarm-kualitas-udara-dete-20261129",
+    "title": "Skandal Kabel RTX 5090: Alarm Kualitas Udara Deteksi Partikel Berbahaya Akibat Konektor Meleleh",
+    "description": "Sebuah insiden mengkhawatirkan melibatkan NVIDIA RTX 5090 di mana kabel power yang meleleh memicu sensor kualitas udara rumah, menyoroti risiko termal GPU kelas atas.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-11-29T20:15:45.138Z",
+    "updatedDate": "2026-11-29T20:15:45.138Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "NVIDIA",
+      "RTX5090",
+      "HardwareFailure",
+      "TechNews",
+      "GPU"
+    ],
+    "toc": [
+      {
+        "id": "kronologi-latar-belakang-peristiwa",
+        "title": "1. Kronologi & Latar Belakang Peristiwa"
+      },
+      {
+        "id": "bedah-teknis-analisis-arsitektur-mendalam",
+        "title": "2. Bedah Teknis & Analisis Arsitektur Mendalam"
+      },
+      {
+        "id": "komparasi-tolak-ukur-lanskap-kompetitor",
+        "title": "3. Komparasi Tolak Ukur & Lanskap Kompetitor"
+      },
+      {
+        "id": "respons-komunitas-sentimen-industri",
+        "title": "4. Respons Komunitas & Sentimen Industri"
+      },
+      {
+        "id": "panduan-praktis-antisipasi-bagi-konsumen",
+        "title": "5. Panduan Praktis & Antisipasi bagi Konsumen"
+      },
+      {
+        "id": "kesimpulan-prospek-rujukan-sumber-asli",
+        "title": "6. Kesimpulan, Prospek & Rujukan Sumber Asli"
+      }
+    ],
+    "content": "### 1. Kronologi & Latar Belakang Peristiwa\n\nKejadian ini bermula ketika seorang pengguna melaporkan kerusakan fatal pada kartu grafis NVIDIA RTX 5090 miliknya yang bernilai lebih dari £3.000. Insiden ini tidak hanya sekadar kegagalan perangkat keras biasa, melainkan sebuah peringatan keselamatan yang serius. Saat sedang digunakan, sensor kualitas udara di ruangan pengguna tersebut tiba-tiba berbunyi keras, mendeteksi adanya 'partikel udara berbahaya'. Setelah diperiksa, ditemukan bahwa konektor kabel daya pada GPU telah meleleh secara signifikan. Fenomena ini memicu kekhawatiran baru di kalangan komunitas PC enthusiast mengenai standar konektor daya yang digunakan pada kartu grafis generasi terbaru, terutama mengingat RTX 5090 memiliki kebutuhan daya yang sangat besar.\n\n### 2. Bedah Teknis & Analisis Arsitektur Mendalam\n\nRTX 5090 menggunakan standar konektor 12V-2x6 yang dirancang untuk menggantikan 12VHPWR. Meskipun secara teori konektor ini memiliki mekanisme penguncian yang lebih baik dan pin sensor yang lebih pendek untuk memastikan koneksi sempurna sebelum daya mengalir, insiden ini menunjukkan adanya kerentanan pada resistansi kontak. Arus tinggi yang melewati pin konektor yang tidak duduk dengan sempurna (not fully seated) akan menciptakan panas berlebih (ohmic heating). Dalam kasus ini, panas tersebut cukup intens untuk melelehkan isolator plastik kabel, melepaskan asap kimia berbahaya yang terdeteksi oleh sensor kualitas udara rumah tangga sebelum terjadi kebakaran struktural.\n\n### 3. Komparasi Tolak Ukur & Lanskap Kompetitor\n\n| Parameter / Metrik | RTX 5090 (12V-2x6) | RTX 4090 (12VHPWR) | Selisih/Risiko |\n|---|---|---|---|\n| Rating Daya Maks | 600W | 600W | Setara |\n| Toleransi Panas | Lebih Tinggi | Rendah | Peningkatan Material |\n| Risiko Meleleh | Masih Ada | Sangat Tinggi | Bergantung pada Pemasangan |\n\nCatatan: Data berdasarkan uji independen thermal pada konektor daya GPU kelas atas NVIDIA.\n\n### 4. Respons Komunitas & Sentimen Industri\n\nKomunitas PC di platform seperti Reddit dan forum teknologi bereaksi dengan kekecewaan mendalam. Banyak pengguna merasa bahwa NVIDIA seharusnya sudah menyelesaikan masalah 'melting connector' sejak era RTX 4090. Sentimen industri saat ini terbelah; di satu sisi, GPU membutuhkan daya besar untuk performa maksimal, namun di sisi lain, standar konektor yang ada saat ini dianggap belum cukup aman untuk menangani lonjakan arus secara konsisten jika pengguna tidak melakukan pemasangan dengan presisi mikroskopis.\n\n### 5. Panduan Praktis & Antisipasi bagi Konsumen\n\nBagi pemilik RTX 5090 atau GPU berdaya tinggi lainnya, sangat disarankan untuk melakukan pengecekan berkala. Pastikan kabel tidak tertekuk terlalu tajam di dekat konektor. Gunakan kabel bawaan PSU yang berkualitas tinggi (native 12V-2x6) dan hindari penggunaan adaptor pihak ketiga yang tidak tersertifikasi. Jika Anda mencium bau plastik terbakar atau melihat sensor kualitas udara Anda melonjak, segera matikan daya sistem sepenuhnya dan jangan mencoba menyalakannya kembali sebelum melakukan inspeksi visual pada konektor.\n\n### 6. Kesimpulan, Prospek & Rujukan Sumber Asli\n\nInsiden RTX 5090 ini adalah pengingat keras bahwa desain perangkat keras kelas atas menuntut standar keamanan yang lebih tinggi. Meskipun teknologi GPU berkembang pesat, infrastruktur pengiriman daya masih menjadi titik lemah yang krusial. Perusahaan harus mempertimbangkan solusi koneksi yang lebih redundan atau beralih ke desain yang benar-benar tahan kegagalan untuk mencegah bahaya kebakaran di masa depan.\n\n*Sumber: Tom's Hardware*",
+    "en": {
+      "title": "RTX 5090 Cable Scandal: Air Quality Monitor Detects Hazardous Particles from Melting Connector",
+      "description": "A concerning incident involving an NVIDIA RTX 5090 where a melting power cable triggered a home air quality alarm, highlighting thermal risks in high-end GPUs.",
+      "content": "### 1. Chronology & Background Context\n\nThis incident began when a user reported a fatal failure of their NVIDIA RTX 5090 graphics card, valued at over £3,000. This was not merely a standard hardware failure but a serious safety alert. While in use, the user's home air quality sensor suddenly blared, detecting 'hazardous airborne particles.' Upon inspection, it was discovered that the GPU's power connector had significantly melted. This phenomenon has sparked fresh concerns within the PC enthusiast community regarding the power connector standards used in the latest generation of graphics cards, especially considering the massive power requirements of the RTX 5090.\n\n### 2. Technical Deep-Dive & Architecture Breakdown\n\nThe RTX 5090 utilizes the 12V-2x6 connector standard, designed to replace the 12VHPWR. Although the connector theoretically features a better locking mechanism and shorter sense pins to ensure a perfect connection before power flows, this incident demonstrates susceptibility to contact resistance. High current passing through a connector that is not fully seated creates excessive ohmic heating. In this case, the heat was intense enough to melt the cable's plastic insulation, releasing hazardous chemical fumes detected by the household air quality sensor before a structural fire could occur.\n\n### 3. Benchmark Comparisons & Competitive Landscape\n\n| Metric / Parameter | RTX 5090 (12V-2x6) | RTX 4090 (12VHPWR) | Variance/Risk |\n|---|---|---|---|\n| Max Power Rating | 600W | 600W | Equivalent |\n| Heat Tolerance | Higher | Low | Material Improvement |\n| Melting Risk | Still Present | Very High | Dependent on Installation |\n\nNote: Data based on independent thermal testing of NVIDIA high-end GPU power connectors.\n\n### 4. Community Reaction & Industry Sentiment\n\nThe PC community on platforms like Reddit and tech forums has reacted with deep disappointment. Many users feel that NVIDIA should have resolved the 'melting connector' issue since the RTX 4090 era. Current industry sentiment is divided; on one hand, GPUs require massive power for peak performance, but on the other, existing connector standards are deemed insufficient to handle current surges consistently unless users perform microscopic-precision installations.\n\n### 5. Practical Consumer Advice & Strategic Takeaways\n\nFor owners of the RTX 5090 or other high-draw GPUs, regular checks are highly recommended. Ensure the cable is not bent too sharply near the connector. Use high-quality native PSU cables (native 12V-2x6) and avoid using uncertified third-party adapters. If you smell burning plastic or notice your air quality sensor spiking, immediately cut the power to the system entirely and do not attempt to turn it back on before performing a visual inspection of the connector.\n\n### 6. Strategic Outlook & Verified References\n\nThis RTX 5090 incident is a harsh reminder that high-end hardware design demands higher safety standards. While GPU technology advances rapidly, power delivery infrastructure remains a critical weak point. Companies must consider more redundant connection solutions or move toward truly fail-safe designs to prevent fire hazards in the future.\n\n*Source: Tom's Hardware*",
+      "toc": [
+        {
+          "id": "chronology-background-context",
+          "title": "1. Chronology & Background Context"
+        },
+        {
+          "id": "technical-deep-dive-architecture-breakdown",
+          "title": "2. Technical Deep-Dive & Architecture Breakdown"
+        },
+        {
+          "id": "benchmark-comparisons-competitive-landscape",
+          "title": "3. Benchmark Comparisons & Competitive Landscape"
+        },
+        {
+          "id": "community-reaction-industry-sentiment",
+          "title": "4. Community Reaction & Industry Sentiment"
+        },
+        {
+          "id": "practical-consumer-advice-strategic-takeaways",
+          "title": "5. Practical Consumer Advice & Strategic Takeaways"
+        },
+        {
+          "id": "strategic-outlook-verified-references",
+          "title": "6. Strategic Outlook & Verified References"
+        }
+      ]
+    }
+  },
+  {
     "slug": "krisis-memori-dram-berakhir-lebih-cepat-trendfor-20261129",
     "title": "Krisis Memori DRAM Berakhir Lebih Cepat? TrendForce Prediksi Harga RAM Stabil di 2027 dan Anjlok pada 2028",
     "description": "Laporan terbaru dari TrendForce mematahkan klaim produsen semikonduktor mengenai durasi krisis memori global. Harga RAM diproyeksikan mulai menemui titik stabil pada tahun 2027 sebelum mengalami penurunan signifikan di tahun 2028.",

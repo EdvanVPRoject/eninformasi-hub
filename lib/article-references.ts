@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: skandal-kabel-rtx-5090-alarm-kualitas-udara-dete-20261129
+  'skandal-kabel-rtx-5090-alarm-kualitas-udara-dete-20261129': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Skandal Kabel RTX 5090: Alarm Kualitas Udara Deteksi Partikel Berbahaya Akibat Konektor Meleleh"
+  },
+
   // Auto-generated Daily News Entry: krisis-memori-dram-berakhir-lebih-cepat-trendfor-20261129
   'krisis-memori-dram-berakhir-lebih-cepat-trendfor-20261129': {
     publisher: "Tom's Hardware",
