@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'skandal-driver-nvidia-bug-fatal-proses-nvcontain-20261130': {
+    url: U('1555617981-dac3880eac6e'),
+    caption: "Tangkapan layar pemantau sistem memperlihatkan lonjakan aktivitas penulisan data SSD secara masif.",
+    source: 'Unsplash'
+  },
   'skandal-kabel-rtx-5090-alarm-kualitas-udara-dete-20261129': {
     url: U('1597852074816-d933c7d2b988'),
     caption: "Kabel daya 12V-2x6 yang terhubung pada GPU NVIDIA RTX 5090 mengalami degradasi termal parah.",

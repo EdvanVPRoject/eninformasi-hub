@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: skandal-driver-nvidia-bug-fatal-proses-nvcontain-20261130
+  'skandal-driver-nvidia-bug-fatal-proses-nvcontain-20261130': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Skandal Driver NVIDIA: Bug Fatal Proses NVContainer Habiskan 27TB Jatah Tulis SSD dalam 5 Bulan"
+  },
+
   // Auto-generated Daily News Entry: skandal-kabel-rtx-5090-alarm-kualitas-udara-dete-20261129
   'skandal-kabel-rtx-5090-alarm-kualitas-udara-dete-20261129': {
     publisher: "Tom's Hardware",

@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "skandal-driver-nvidia-bug-fatal-proses-nvcontain-20261130",
+    "title": "Skandal Driver NVIDIA: Bug Fatal Proses NVContainer Habiskan 27TB Jatah Tulis SSD dalam 5 Bulan",
+    "description": "Sebuah insiden menghebohkan terungkap ketika bug pada driver grafis NVIDIA menyebabkan proses NVContainer melakukan penulisan data hingga 27 terabait ke SSD pengguna hanya dalam waktu lima bulan, memicu kepanikan dan aksi uninstal masif layanan latar belakang.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-11-30T07:31:45.677Z",
+    "updatedDate": "2026-11-30T07:31:45.677Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "NVIDIA",
+      "GPU Drivers",
+      "SSD Wear",
+      "NVContainer",
+      "Wccftech"
+    ],
+    "en": {
+      "title": "NVIDIA Driver Scandal: Fatal NVContainer Bug Wastes 27TB of SSD Write Endurance in Just 5 Months",
+      "description": "A shocking tech incident has emerged as a bug in NVIDIA's graphics driver caused the NVContainer process to write a staggering 27 terabytes of data to a user's SSD in just five months, triggering widespread panic and emergency service disabling."
+    }
+  },
+  {
     "slug": "skandal-kabel-rtx-5090-alarm-kualitas-udara-dete-20261129",
     "title": "Skandal Kabel RTX 5090: Alarm Kualitas Udara Deteksi Partikel Berbahaya Akibat Konektor Meleleh",
     "description": "Sebuah insiden mengkhawatirkan melibatkan NVIDIA RTX 5090 di mana kabel power yang meleleh memicu sensor kualitas udara rumah, menyoroti risiko termal GPU kelas atas.",
