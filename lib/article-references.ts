@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: revolusi-simulasi-kendaraan-gta-6-rockstar-romba-20261201
+  'revolusi-simulasi-kendaraan-gta-6-rockstar-romba-20261201': {
+    publisher: "Google News Tech Wire",
+    sourceUrl: "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEJzTExQTzM4c05XQk5SY21FRlVQc19EcUdhSEhrS0J2OU5kREFBaFFiQk1nYkhIWXAxWUtSNmhTS0JnRV9yYW9OM09MUUU0WGt5VXA0akx5Z2Etell1eHRxeXliVWRGLXE3TDZYb2RyOV9wZ1FsS3J5WWVJM3RsUmpFd1RWajN4dDlnekk5eTg?oc=5",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Revolusi Simulasi Kendaraan GTA 6: Rockstar Rombak Total Fisika, Cuaca, dan Interaksi Objek"
+  },
+
   // Auto-generated Daily News Entry: skandal-driver-nvidia-bug-fatal-proses-nvcontain-20261130
   'skandal-driver-nvidia-bug-fatal-proses-nvcontain-20261130': {
     publisher: "Wccftech",

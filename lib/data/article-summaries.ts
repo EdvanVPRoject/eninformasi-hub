@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "revolusi-simulasi-kendaraan-gta-6-rockstar-romba-20261201",
+    "title": "Revolusi Simulasi Kendaraan GTA 6: Rockstar Rombak Total Fisika, Cuaca, dan Interaksi Objek",
+    "description": "Rockstar Games mengungkapkan perombakan masif pada sistem simulasi kendaraan dan interaksi dunia terbuka GTA 6, yang dirancang ulang dari nol untuk mencakup dinamika cuaca, kendaraan udara, hingga mekanika berjongkok yang kompleks.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-01T01:37:03.000Z",
+    "updatedDate": "2026-12-01T01:37:03.000Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Gaming News",
+      "PS5",
+      "Xbox Series X"
+    ],
+    "en": {
+      "title": "GTA 6 Vehicle Simulation Revolution: Rockstar Completely Overhauls Physics, Weather, and Object Interactions",
+      "description": "Rockstar Games reveals a massive overhaul of GTA 6's vehicle simulation and open-world interaction systems, redesigned from the ground up to encompass dynamic weather, aircraft dynamics, and complex crouching mechanics."
+    }
+  },
+  {
     "slug": "skandal-driver-nvidia-bug-fatal-proses-nvcontain-20261130",
     "title": "Skandal Driver NVIDIA: Bug Fatal Proses NVContainer Habiskan 27TB Jatah Tulis SSD dalam 5 Bulan",
     "description": "Sebuah insiden menghebohkan terungkap ketika bug pada driver grafis NVIDIA menyebabkan proses NVContainer melakukan penulisan data hingga 27 terabait ke SSD pengguna hanya dalam waktu lima bulan, memicu kepanikan dan aksi uninstal masif layanan latar belakang.",

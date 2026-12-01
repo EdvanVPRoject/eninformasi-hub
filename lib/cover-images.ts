@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'revolusi-simulasi-kendaraan-gta-6-rockstar-romba-20261201': {
+    url: U('1606813907291-d86efa9b94db'),
+    caption: "Tangkapan layar sinematik mobil sport melaju kencang di jalanan kota dalam badai hujan.",
+    source: 'Unsplash'
+  },
   'skandal-driver-nvidia-bug-fatal-proses-nvcontain-20261130': {
     url: U('1555617981-dac3880eac6e'),
     caption: "Tangkapan layar pemantau sistem memperlihatkan lonjakan aktivitas penulisan data SSD secara masif.",
