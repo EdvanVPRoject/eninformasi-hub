@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'valve-batalkan-steam-next-fest-februari-2027-aki-20261202': {
+    url: U('1542751371-adc38448a05e'),
+    caption: "Tangkapan layar antarmuka Steam menunjukkan kurasi event digital yang sedang ditinjau ulang.",
+    source: 'Unsplash'
+  },
   'revolusi-simulasi-kendaraan-gta-6-rockstar-romba-20261201': {
     url: U('1606813907291-d86efa9b94db'),
     caption: "Tangkapan layar sinematik mobil sport melaju kencang di jalanan kota dalam badai hujan.",

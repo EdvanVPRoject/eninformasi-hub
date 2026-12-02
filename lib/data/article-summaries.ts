@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "valve-batalkan-steam-next-fest-februari-2027-aki-20261202",
+    "title": "Valve Batalkan Steam Next Fest Februari 2027 Akibat Banjir Game Buatan AI, Janji Perbarui Format",
+    "description": "Valve secara resmi membatalkan gelaran Steam Next Fest edisi Februari 2027 setelah platform mereka kewalahan menghadapi lonjakan game berkapasitas masif yang dibuat secara otomatis menggunakan kecerdasan buatan, memaksa perusahaan merombak sistem peninjauan.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-02T01:51:38.917Z",
+    "updatedDate": "2026-12-02T01:51:38.917Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Steam Next Fest",
+      "Valve",
+      "AI Generated Games",
+      "PC Gaming",
+      "Indie Games"
+    ],
+    "en": {
+      "title": "Valve Cancels Steam's February 2027 Next Fest Amid Deluge of AI-Generated Games, Promises Format Overhaul",
+      "description": "Valve has officially canceled the upcoming February 2027 Steam Next Fest after its platform was overwhelmed by a massive surge of automatically generated games, forcing the company to completely overhaul its review systems."
+    }
+  },
+  {
     "slug": "revolusi-simulasi-kendaraan-gta-6-rockstar-romba-20261201",
     "title": "Revolusi Simulasi Kendaraan GTA 6: Rockstar Rombak Total Fisika, Cuaca, dan Interaksi Objek",
     "description": "Rockstar Games mengungkapkan perombakan masif pada sistem simulasi kendaraan dan interaksi dunia terbuka GTA 6, yang dirancang ulang dari nol untuk mencakup dinamika cuaca, kendaraan udara, hingga mekanika berjongkok yang kompleks.",

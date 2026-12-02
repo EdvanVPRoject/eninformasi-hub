@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: valve-batalkan-steam-next-fest-februari-2027-aki-20261202
+  'valve-batalkan-steam-next-fest-februari-2027-aki-20261202': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-vows-to-make-improvements-to-event-format",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Valve Batalkan Steam Next Fest Februari 2027 Akibat Banjir Game Buatan AI, Janji Perbarui Format"
+  },
+
   // Auto-generated Daily News Entry: revolusi-simulasi-kendaraan-gta-6-rockstar-romba-20261201
   'revolusi-simulasi-kendaraan-gta-6-rockstar-romba-20261201': {
     publisher: "Google News Tech Wire",
