@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "ancaman-keamanan-pusat-data-ai-global-gejolak-ge-20261203",
+    "title": "Ancaman Keamanan Pusat Data AI Global: Gejolak Geopolitik dan Kontroversi Target Infrastruktur AS",
+    "description": "Laporan investigasi mendalam mengenai ancaman keamanan serius terhadap pusat data kecerdasan buatan (AI) di Amerika Serikat, di tengah meningkatnya ketegangan geopolitik internasional dan keterlibatan oknum warga lokal.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-03T06:47:58.817Z",
+    "updatedDate": "2026-12-03T06:47:58.817Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI Data Centers",
+      "Cybersecurity",
+      "Geopolitics",
+      "Tom's Hardware",
+      "Infrastructure Security"
+    ],
+    "en": {
+      "title": "Global AI Data Center Security Threats: Geopolitical Turmoil and US Facility Target Controversies",
+      "description": "An in-depth investigative report regarding serious security threats to artificial intelligence data centers in the United States amidst rising international geopolitical tensions and domestic involvement."
+    }
+  },
+  {
     "slug": "valve-batalkan-steam-next-fest-februari-2027-aki-20261202",
     "title": "Valve Batalkan Steam Next Fest Februari 2027 Akibat Banjir Game Buatan AI, Janji Perbarui Format",
     "description": "Valve secara resmi membatalkan gelaran Steam Next Fest edisi Februari 2027 setelah platform mereka kewalahan menghadapi lonjakan game berkapasitas masif yang dibuat secara otomatis menggunakan kecerdasan buatan, memaksa perusahaan merombak sistem peninjauan.",

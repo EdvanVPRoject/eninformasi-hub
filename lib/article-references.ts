@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: ancaman-keamanan-pusat-data-ai-global-gejolak-ge-20261203
+  'ancaman-keamanan-pusat-data-ai-global-gejolak-ge-20261203': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Ancaman Keamanan Pusat Data AI Global: Gejolak Geopolitik dan Kontroversi Target Infrastruktur AS"
+  },
+
   // Auto-generated Daily News Entry: valve-batalkan-steam-next-fest-februari-2027-aki-20261202
   'valve-batalkan-steam-next-fest-februari-2027-aki-20261202': {
     publisher: "Tom's Hardware",
