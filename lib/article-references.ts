@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: cloudflare-percepat-transisi-enskripsi-pasca-kua-20261204
+  'cloudflare-percepat-transisi-enskripsi-pasca-kua-20261204': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Cloudflare Percepat Transisi Enskripsi Pasca-Kuantum Menghadapi Ketakutan Peretasan Berbasis AI — Sertifikat TLS Diganti Merkle Tree 2027"
+  },
+
   // Auto-generated Daily News Entry: ancaman-keamanan-pusat-data-ai-global-gejolak-ge-20261203
   'ancaman-keamanan-pusat-data-ai-global-gejolak-ge-20261203': {
     publisher: "Tom's Hardware",

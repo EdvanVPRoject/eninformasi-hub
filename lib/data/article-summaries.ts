@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "cloudflare-percepat-transisi-enskripsi-pasca-kua-20261204",
+    "title": "Cloudflare Percepat Transisi Enskripsi Pasca-Kuantum Menghadapi Ketakutan Peretasan Berbasis AI — Sertifikat TLS Diganti Merkle Tree 2027",
+    "description": "Cloudflare mengumumkan percepatan migrasi penuh menuju enkripsi pasca-kuantum dengan mengadopsi sertifikat Merkle Tree demi mengantisipasi ancaman dekripsi masif yang didorong oleh kemajuan pesat teknologi kecerdasan buatan.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Lanjutan",
+    "pubDate": "2026-12-04T07:40:34.891Z",
+    "updatedDate": "2026-12-04T07:40:34.891Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Cloudflare",
+      "Post-Quantum Encryption",
+      "Cybersecurity",
+      "AI Threats",
+      "TLS Certificates"
+    ],
+    "en": {
+      "title": "Cloudflare Accelerates Full Shift to Post-Quantum Encryption Amid AI-Driven Cracking Fears — TLS Certificates to Be Replaced with Quantum-Safe Merkle Tree Certificates in 2027",
+      "description": "Cloudflare has announced an accelerated timeline to migrate fully to post-quantum cryptography by adopting Merkle Tree certificates to counter looming decryption threats driven by rapid advancements in artificial intelligence."
+    }
+  },
+  {
     "slug": "ancaman-keamanan-pusat-data-ai-global-gejolak-ge-20261203",
     "title": "Ancaman Keamanan Pusat Data AI Global: Gejolak Geopolitik dan Kontroversi Target Infrastruktur AS",
     "description": "Laporan investigasi mendalam mengenai ancaman keamanan serius terhadap pusat data kecerdasan buatan (AI) di Amerika Serikat, di tengah meningkatnya ketegangan geopolitik internasional dan keterlibatan oknum warga lokal.",

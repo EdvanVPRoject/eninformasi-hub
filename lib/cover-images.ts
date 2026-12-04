@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'cloudflare-percepat-transisi-enskripsi-pasca-kua-20261204': {
+    url: U('1605901309584-818e25960b8f'),
+    caption: "Visual ilustrasi digital infrastruktur keamanan server global menghadapi ancaman komputasi kuantum.",
+    source: 'Unsplash'
+  },
   'ancaman-keamanan-pusat-data-ai-global-gejolak-ge-20261203': {
     url: U('1629654297299-c8506221ca97'),
     caption: "Visual eksterior fasilitas pusat data skala besar dengan pengamanan ketat di kawasan terpencil.",
