@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "geforce-rtx-5070-meroket-jadi-kartu-grafis-terpo-20261204",
+    "title": "GeForce RTX 5070 Meroket Jadi Kartu Grafis Terpopuler di Steam Melibas Generasi Pendahulu",
+    "description": "NVIDIA GeForce RTX 5070 mencatatkan sejarah baru dengan mendominasi survei perangkat keras Steam sebagai kartu grafis paling populer, menggeser dominasi seri lawas dan mencerminkan adopsi masif arsitektur Blackwell di kalangan gamer global.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-04T20:35:50.781Z",
+    "updatedDate": "2026-12-04T20:35:50.781Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "NVIDIA",
+      "GeForce RTX 5070",
+      "Steam",
+      "GPU",
+      "Gaming Hardware"
+    ],
+    "en": {
+      "title": "GeForce RTX 5070 Skyrockets to Become Steam's Most Popular Graphics Card, Overtaking Predecessors",
+      "description": "NVIDIA's GeForce RTX 5070 has made history by dominating the Steam hardware survey as the most popular graphics card, unseating legacy series and reflecting massive global adoption of the Blackwell architecture."
+    }
+  },
+  {
     "slug": "cloudflare-percepat-transisi-enskripsi-pasca-kua-20261204",
     "title": "Cloudflare Percepat Transisi Enskripsi Pasca-Kuantum Menghadapi Ketakutan Peretasan Berbasis AI — Sertifikat TLS Diganti Merkle Tree 2027",
     "description": "Cloudflare mengumumkan percepatan migrasi penuh menuju enkripsi pasca-kuantum dengan mengadopsi sertifikat Merkle Tree demi mengantisipasi ancaman dekripsi masif yang didorong oleh kemajuan pesat teknologi kecerdasan buatan.",

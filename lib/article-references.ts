@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: geforce-rtx-5070-meroket-jadi-kartu-grafis-terpo-20261204
+  'geforce-rtx-5070-meroket-jadi-kartu-grafis-terpo-20261204': {
+    publisher: "Google News Tech Wire",
+    sourceUrl: "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UVV0VVE5dUkzRlRxb2tnb041Vzk5dDVCTnFRWFNhcVc5SHNoRmw3V3RnUDN2Z2FObHdXVE42eFh3dlZZSElWSy1HWHNVLXJJdHBfdFp3ZlRwNk9pWHRZeW5haXpmOU10TWpGbA?oc=5",
+    note: "Laporan investigasi dan analisis data rujukan resmi: GeForce RTX 5070 Meroket Jadi Kartu Grafis Terpopuler di Steam Melibas Generasi Pendahulu"
+  },
+
   // Auto-generated Daily News Entry: cloudflare-percepat-transisi-enskripsi-pasca-kua-20261204
   'cloudflare-percepat-transisi-enskripsi-pasca-kua-20261204': {
     publisher: "Tom's Hardware",

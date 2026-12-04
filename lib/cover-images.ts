@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'geforce-rtx-5070-meroket-jadi-kartu-grafis-terpo-20261204': {
+    url: U('1591488320449-011701bb6704'),
+    caption: "Tampilan fisik kartu grafis NVIDIA GeForce RTX 5070 dengan sistem pendingin tiga kipas elegan di atas meja pengujian.",
+    source: 'Unsplash'
+  },
   'cloudflare-percepat-transisi-enskripsi-pasca-kua-20261204': {
     url: U('1605901309584-818e25960b8f'),
     caption: "Visual ilustrasi digital infrastruktur keamanan server global menghadapi ancaman komputasi kuantum.",
