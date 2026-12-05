@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'artis-jepang-ciptakan-600-juta-data-palsu-dengan-20261205': {
+    url: U('1526374965328-7f61d4dc18c5'),
+    caption: "Tampilan layar kode pemrograman dan visualisasi basis data palsu beresolusi tinggi di monitor.",
+    source: 'Unsplash'
+  },
   'geforce-rtx-5070-meroket-jadi-kartu-grafis-terpo-20261204': {
     url: U('1591488320449-011701bb6704'),
     caption: "Tampilan fisik kartu grafis NVIDIA GeForce RTX 5070 dengan sistem pendingin tiga kipas elegan di atas meja pengujian.",

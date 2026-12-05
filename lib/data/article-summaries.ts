@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "artis-jepang-ciptakan-600-juta-data-palsu-dengan-20261205",
+    "title": "Artis Jepang Ciptakan 600 Juta Data Palsu dengan AI untuk Racuni Scraper Data Ilegal",
+    "description": "Seorang seniman asal Jepang mengambil langkah revolusioner melawan pencurian data pelatihan AI dengan menghasilkan 600 juta catatan fiktif untuk meracuni basis data komersial yang dijual secara online.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Lanjutan",
+    "pubDate": "2026-12-05T07:04:02.644Z",
+    "updatedDate": "2026-12-05T07:04:02.644Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Artis Jepang",
+      "AI Data Poisoning",
+      "Cyber Security",
+      "Generative AI",
+      "Tom's Hardware"
+    ],
+    "en": {
+      "title": "Japanese Artist Creates 600 Million Fake AI Records to Poison Scraper Data Well",
+      "description": "A Japanese artist has taken a revolutionary stance against unauthorized AI training data scraping by generating 600 million fictional records to poison commercial databases sold online."
+    }
+  },
+  {
     "slug": "geforce-rtx-5070-meroket-jadi-kartu-grafis-terpo-20261204",
     "title": "GeForce RTX 5070 Meroket Jadi Kartu Grafis Terpopuler di Steam Melibas Generasi Pendahulu",
     "description": "NVIDIA GeForce RTX 5070 mencatatkan sejarah baru dengan mendominasi survei perangkat keras Steam sebagai kartu grafis paling populer, menggeser dominasi seri lawas dan mencerminkan adopsi masif arsitektur Blackwell di kalangan gamer global.",

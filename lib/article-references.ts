@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: artis-jepang-ciptakan-600-juta-data-palsu-dengan-20261205
+  'artis-jepang-ciptakan-600-juta-data-palsu-dengan-20261205': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Artis Jepang Ciptakan 600 Juta Data Palsu dengan AI untuk Racuni Scraper Data Ilegal"
+  },
+
   // Auto-generated Daily News Entry: geforce-rtx-5070-meroket-jadi-kartu-grafis-terpo-20261204
   'geforce-rtx-5070-meroket-jadi-kartu-grafis-terpo-20261204': {
     publisher: "Google News Tech Wire",
