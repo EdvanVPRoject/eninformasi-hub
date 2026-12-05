@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'aksi-ekstrem-overclocker-ryzen-5-5600-tembus-54--20261205': {
+    url: U('1587202372634-32705e3bf49c'),
+    caption: "Rakitan PC terbuka diletakkan di dalam kolam renang anak berisi es dan air dingin.",
+    source: 'Unsplash'
+  },
   'artis-jepang-ciptakan-600-juta-data-palsu-dengan-20261205': {
     url: U('1526374965328-7f61d4dc18c5'),
     caption: "Tampilan layar kode pemrograman dan visualisasi basis data palsu beresolusi tinggi di monitor.",

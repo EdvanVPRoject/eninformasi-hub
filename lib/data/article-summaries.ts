@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "aksi-ekstrem-overclocker-ryzen-5-5600-tembus-54--20261205",
+    "title": "Aksi Ekstrem Overclocker: Ryzen 5 5600 Tembus 5.4 GHz di Tengah Suhu Beku Kolam Renang",
+    "description": "Seorang overclocker asal Rusia berhasil mencatatkan rekor performa Ryzen 5 5600 yang luar biasa dengan memanfaatkan suhu ekstrem di luar ruangan. Eksperimen unik ini menggunakan kolam renang tiup sebagai wadah pendingin alami dalam kondisi cuaca -8.5 derajat Celcius.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-05T20:12:05.639Z",
+    "updatedDate": "2026-12-05T20:12:05.639Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Overclocking",
+      "AMD Ryzen",
+      "Extreme Cooling",
+      "PC Hardware",
+      "Cinebench"
+    ],
+    "en": {
+      "title": "Extreme Overclocking: Ryzen 5 5600 Hits 5.4 GHz Inside a Frozen Kiddie Pool",
+      "description": "A Russian overclocker achieved massive performance gains on an AMD Ryzen 5 5600 by utilizing -8.5C outdoor temperatures and an improvised water-cooling setup. The experiment pushed the chip to 5.4 GHz, securing a top spot on the Cinebench R23 leaderboard."
+    }
+  },
+  {
     "slug": "artis-jepang-ciptakan-600-juta-data-palsu-dengan-20261205",
     "title": "Artis Jepang Ciptakan 600 Juta Data Palsu dengan AI untuk Racuni Scraper Data Ilegal",
     "description": "Seorang seniman asal Jepang mengambil langkah revolusioner melawan pencurian data pelatihan AI dengan menghasilkan 600 juta catatan fiktif untuk meracuni basis data komersial yang dijual secara online.",

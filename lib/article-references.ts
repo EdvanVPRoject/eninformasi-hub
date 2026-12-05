@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: aksi-ekstrem-overclocker-ryzen-5-5600-tembus-54--20261205
+  'aksi-ekstrem-overclocker-ryzen-5-5600-tembus-54--20261205': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Aksi Ekstrem Overclocker: Ryzen 5 5600 Tembus 5.4 GHz di Tengah Suhu Beku Kolam Renang"
+  },
+
   // Auto-generated Daily News Entry: artis-jepang-ciptakan-600-juta-data-palsu-dengan-20261205
   'artis-jepang-ciptakan-600-juta-data-palsu-dengan-20261205': {
     publisher: "Tom's Hardware",
