@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: drama-geopolitik-di-gta-6-bendera-taiwan-picu-ke-20261206
+  'drama-geopolitik-di-gta-6-bendera-taiwan-picu-ke-20261206': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Drama Geopolitik di GTA 6: Bendera Taiwan Picu Kemarahan Gamer Tiongkok dan Media Negara"
+  },
+
   // Auto-generated Daily News Entry: geforce-rtx-5090-anjlok-149-di-amazon-sementara--20261206
   'geforce-rtx-5090-anjlok-149-di-amazon-sementara--20261206': {
     publisher: "Wccftech",

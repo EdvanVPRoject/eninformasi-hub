@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "drama-geopolitik-di-gta-6-bendera-taiwan-picu-ke-20261206",
+    "title": "Drama Geopolitik di GTA 6: Bendera Taiwan Picu Kemarahan Gamer Tiongkok dan Media Negara",
+    "description": "Sebuah detail visual kecil dalam Grand Theft Auto 6 memicu kontroversi besar di Tiongkok setelah munculnya bendera Taiwan di sebuah toko otomotif dalam game, yang memicu kritik dari media negara.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-06T20:13:29.634Z",
+    "updatedDate": "2026-12-06T20:13:29.634Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "GTA6",
+      "RockstarGames",
+      "Geopolitik",
+      "GamingNews",
+      "Taiwan"
+    ],
+    "en": {
+      "title": "Geopolitical Drama in GTA 6: Taiwan Flag Sparks Outrage Among Chinese Gamers and State Media",
+      "description": "A minor visual detail in Grand Theft Auto 6 has ignited a major controversy in China after a Taiwanese flag was spotted in an in-game auto shop, prompting sharp criticism from state media."
+    }
+  },
+  {
     "slug": "geforce-rtx-5090-anjlok-149-di-amazon-sementara--20261206",
     "title": "GeForce RTX 5090 Anjlok 14.9% di Amazon, Sementara Radeon RX 9060 XT 16GB Justru Melonjak 22.7%",
     "description": "Laporan pelacakan harga Amazon terbaru mengungkap dinamika pasar GPU yang mengejutkan, di mana kartu grafis flagship GeForce RTX 5090 mengalami koreksi harga drastis hingga 14.9% dalam sebulan, sementara Radeon RX 9060 XT 16GB justru meroket naik sebesar 22.7%.",

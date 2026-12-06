@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'drama-geopolitik-di-gta-6-bendera-taiwan-picu-ke-20261206': {
+    url: U('1612287230202-1ff1d85d1bdf'),
+    caption: "Tampilan layar menunjukkan interior toko otomotif di dalam dunia virtual Grand Theft Auto 6.",
+    source: 'Unsplash'
+  },
   'geforce-rtx-5090-anjlok-149-di-amazon-sementara--20261206': {
     url: U('1518770660439-4636190af475'),
     caption: "Grafik fluktuasi harga kartu grafis high-end dan mid-range di pasar ritel global.",
