@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: geforce-rtx-5090-anjlok-149-di-amazon-sementara--20261206
+  'geforce-rtx-5090-anjlok-149-di-amazon-sementara--20261206': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/geforce-rtx-5090-price-drops-by-up-to-14-9-in-a-single-month-amazon/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: GeForce RTX 5090 Anjlok 14.9% di Amazon, Sementara Radeon RX 9060 XT 16GB Justru Melonjak 22.7%"
+  },
+
   // Auto-generated Daily News Entry: aksi-ekstrem-overclocker-ryzen-5-5600-tembus-54--20261205
   'aksi-ekstrem-overclocker-ryzen-5-5600-tembus-54--20261205': {
     publisher: "Tom's Hardware",

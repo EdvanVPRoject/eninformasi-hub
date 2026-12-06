@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'geforce-rtx-5090-anjlok-149-di-amazon-sementara--20261206': {
+    url: U('1518770660439-4636190af475'),
+    caption: "Grafik fluktuasi harga kartu grafis high-end dan mid-range di pasar ritel global.",
+    source: 'Unsplash'
+  },
   'aksi-ekstrem-overclocker-ryzen-5-5600-tembus-54--20261205': {
     url: U('1587202372634-32705e3bf49c'),
     caption: "Rakitan PC terbuka diletakkan di dalam kolam renang anak berisi es dan air dingin.",

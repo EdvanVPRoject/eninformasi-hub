@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "geforce-rtx-5090-anjlok-149-di-amazon-sementara--20261206",
+    "title": "GeForce RTX 5090 Anjlok 14.9% di Amazon, Sementara Radeon RX 9060 XT 16GB Justru Melonjak 22.7%",
+    "description": "Laporan pelacakan harga Amazon terbaru mengungkap dinamika pasar GPU yang mengejutkan, di mana kartu grafis flagship GeForce RTX 5090 mengalami koreksi harga drastis hingga 14.9% dalam sebulan, sementara Radeon RX 9060 XT 16GB justru meroket naik sebesar 22.7%.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-06T06:54:01.218Z",
+    "updatedDate": "2026-12-06T06:54:01.218Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "NVIDIA",
+      "AMD",
+      "RTX 5090",
+      "RX 9060 XT",
+      "GPU Market"
+    ],
+    "en": {
+      "title": "GeForce RTX 5090 Dips 14.9% on Amazon, While Radeon RX 9060 XT 16GB Surges 22.7%",
+      "description": "Recent Amazon retail price tracking data reveals a surprising dynamic in the GPU market, with flagship GeForce RTX 5090 prices correcting downward by up to 14.9% in a single month, while the mainstream Radeon RX 9060 XT 16GB spikes by 22.7%."
+    }
+  },
+  {
     "slug": "aksi-ekstrem-overclocker-ryzen-5-5600-tembus-54--20261205",
     "title": "Aksi Ekstrem Overclocker: Ryzen 5 5600 Tembus 5.4 GHz di Tengah Suhu Beku Kolam Renang",
     "description": "Seorang overclocker asal Rusia berhasil mencatatkan rekor performa Ryzen 5 5600 yang luar biasa dengan memanfaatkan suhu ekstrem di luar ruangan. Eksperimen unik ini menggunakan kolam renang tiup sebagai wadah pendingin alami dalam kondisi cuaca -8.5 derajat Celcius.",
