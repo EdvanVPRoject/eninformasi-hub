@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'mimpi-qualcomm-amankan-llm-100b-di-smartphone-te-20261207': {
+    url: U('1562408590-e32931084e23'),
+    caption: "Deretan modul memori LPDDR5X mutakhir yang terpasang pada motherboard prototipe smartphone generasi masa depan.",
+    source: 'Unsplash'
+  },
   'drama-geopolitik-di-gta-6-bendera-taiwan-picu-ke-20261206': {
     url: U('1612287230202-1ff1d85d1bdf'),
     caption: "Tampilan layar menunjukkan interior toko otomotif di dalam dunia virtual Grand Theft Auto 6.",

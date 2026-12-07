@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "mimpi-qualcomm-amankan-llm-100b-di-smartphone-te-20261207",
+    "title": "Mimpi Qualcomm Amankan LLM 100B di Smartphone Terancam: Produksi RAM LPDDR5X 24GB SK Hynix Dihentikan",
+    "description": "Ambisi Qualcomm untuk menghadirkan model AI raksasa 100 miliar parameter pada perangkat mobile menghadapi hambatan besar setelah SK Hynix secara mengejutkan menghentikan produksi modul RAM LPDDR5X 24GB. Krisis pasokan memori ini memaksa raksasa teknologi untuk mengevaluasi ulang peta jalan AI mereka hingga 2028.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-07T07:27:12.266Z",
+    "updatedDate": "2026-12-07T07:27:12.266Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Qualcomm",
+      "SK Hynix",
+      "AI",
+      "LLM",
+      "Smartphone"
+    ],
+    "en": {
+      "title": "Qualcomm’s Dream of 100B Parameter LLMs on Phones Hits a Wall: SK Hynix Halts 24GB LPDDR5X RAM Production",
+      "description": "Qualcomm's ambitious plan to run massive 100-billion parameter AI models on smartphones by 2028 faces a critical setback as SK Hynix abruptly discontinues its 24GB LPDDR5X RAM production. This supply chain crisis forces a major reassessment of the mobile AI roadmap for the coming years."
+    }
+  },
+  {
     "slug": "drama-geopolitik-di-gta-6-bendera-taiwan-picu-ke-20261206",
     "title": "Drama Geopolitik di GTA 6: Bendera Taiwan Picu Kemarahan Gamer Tiongkok dan Media Negara",
     "description": "Sebuah detail visual kecil dalam Grand Theft Auto 6 memicu kontroversi besar di Tiongkok setelah munculnya bendera Taiwan di sebuah toko otomotif dalam game, yang memicu kritik dari media negara.",

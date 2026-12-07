@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: mimpi-qualcomm-amankan-llm-100b-di-smartphone-te-20261207
+  'mimpi-qualcomm-amankan-llm-100b-di-smartphone-te-20261207': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Mimpi Qualcomm Amankan LLM 100B di Smartphone Terancam: Produksi RAM LPDDR5X 24GB SK Hynix Dihentikan"
+  },
+
   // Auto-generated Daily News Entry: drama-geopolitik-di-gta-6-bendera-taiwan-picu-ke-20261206
   'drama-geopolitik-di-gta-6-bendera-taiwan-picu-ke-20261206': {
     publisher: "Tom's Hardware",
