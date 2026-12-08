@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "revolusi-ai-lokal-alibaba-qwen-4-berhasil-pangka-20261208",
+    "title": "Revolusi AI Lokal: Alibaba Qwen 4 Berhasil Pangkas Beban VRAM Lewat Offloading SSD",
+    "description": "Alibaba memperkenalkan model AI terbaru Qwen 4 yang mendobrak batasan perangkat keras lokal dengan kemampuan mengoffload parameter ke SSD dan RAM, mencapai kecepatan menakjubkan hingga 710 token per detik.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Lanjutan",
+    "pubDate": "2026-12-08T17:58:37.782Z",
+    "updatedDate": "2026-12-08T17:58:37.782Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Alibaba",
+      "Qwen 4",
+      "Local AI",
+      "Hardware",
+      "GPU"
+    ],
+    "en": {
+      "title": "Local AI Revolution: Alibaba Qwen 4 Successfully Cuts VRAM Burden via SSD Offloading",
+      "description": "Alibaba introduces its latest Qwen 4 AI model, breaking local hardware barriers with the ability to offload parameters to SSDs and RAM, achieving staggering speeds of up to 710 tokens per second."
+    }
+  },
+  {
     "slug": "bencana-corsair-nautilus-ii-ketika-solusi-pendin-20261208",
     "title": "Bencana Corsair Nautilus II: Ketika Solusi Pendingin Cair Justru Menjadi Ancaman Bagi PC High-End",
     "description": "Corsair terpaksa menarik produk pendingin cairan Nautilus II dari pasar global setelah laporan kerusakan sistem masif akibat kebocoran yang merugikan pengguna hingga ribuan dolar.",

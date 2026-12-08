@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: revolusi-ai-lokal-alibaba-qwen-4-berhasil-pangka-20261208
+  'revolusi-ai-lokal-alibaba-qwen-4-berhasil-pangka-20261208': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Revolusi AI Lokal: Alibaba Qwen 4 Berhasil Pangkas Beban VRAM Lewat Offloading SSD"
+  },
+
   // Auto-generated Daily News Entry: bencana-corsair-nautilus-ii-ketika-solusi-pendin-20261208
   'bencana-corsair-nautilus-ii-ketika-solusi-pendin-20261208': {
     publisher: "Tom's Hardware",
