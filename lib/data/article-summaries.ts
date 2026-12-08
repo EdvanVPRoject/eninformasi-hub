@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "bencana-corsair-nautilus-ii-ketika-solusi-pendin-20261208",
+    "title": "Bencana Corsair Nautilus II: Ketika Solusi Pendingin Cair Justru Menjadi Ancaman Bagi PC High-End",
+    "description": "Corsair terpaksa menarik produk pendingin cairan Nautilus II dari pasar global setelah laporan kerusakan sistem masif akibat kebocoran yang merugikan pengguna hingga ribuan dolar.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-08T01:42:09.723Z",
+    "updatedDate": "2026-12-08T01:42:09.723Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Corsair",
+      "Nautilus II",
+      "Liquid Cooling",
+      "PC Hardware",
+      "Tech News"
+    ],
+    "en": {
+      "title": "The Corsair Nautilus II Disaster: When Liquid Cooling Solutions Become a Threat to High-End PCs",
+      "description": "Corsair has been forced to pull its Nautilus II liquid coolers from global retail after reports of massive system damage caused by leaks costing users thousands of dollars."
+    }
+  },
+  {
     "slug": "mimpi-qualcomm-amankan-llm-100b-di-smartphone-te-20261207",
     "title": "Mimpi Qualcomm Amankan LLM 100B di Smartphone Terancam: Produksi RAM LPDDR5X 24GB SK Hynix Dihentikan",
     "description": "Ambisi Qualcomm untuk menghadirkan model AI raksasa 100 miliar parameter pada perangkat mobile menghadapi hambatan besar setelah SK Hynix secara mengejutkan menghentikan produksi modul RAM LPDDR5X 24GB. Krisis pasokan memori ini memaksa raksasa teknologi untuk mengevaluasi ulang peta jalan AI mereka hingga 2028.",

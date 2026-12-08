@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'bencana-corsair-nautilus-ii-ketika-solusi-pendin-20261208': {
+    url: U('1677442136019-21780ecad995'),
+    caption: "Tampilan detail unit pendingin cairan Corsair Nautilus II yang terpasang pada motherboard high-end.",
+    source: 'Unsplash'
+  },
   'mimpi-qualcomm-amankan-llm-100b-di-smartphone-te-20261207': {
     url: U('1562408590-e32931084e23'),
     caption: "Deretan modul memori LPDDR5X mutakhir yang terpasang pada motherboard prototipe smartphone generasi masa depan.",

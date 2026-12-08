@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: bencana-corsair-nautilus-ii-ketika-solusi-pendin-20261208
+  'bencana-corsair-nautilus-ii-ketika-solusi-pendin-20261208': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Bencana Corsair Nautilus II: Ketika Solusi Pendingin Cair Justru Menjadi Ancaman Bagi PC High-End"
+  },
+
   // Auto-generated Daily News Entry: mimpi-qualcomm-amankan-llm-100b-di-smartphone-te-20261207
   'mimpi-qualcomm-amankan-llm-100b-di-smartphone-te-20261207': {
     publisher: "Wccftech",
