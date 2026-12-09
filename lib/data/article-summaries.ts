@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "terobosan-ai-syte-mengguncang-dominasi-bot-di-co-20261209",
+    "title": "Terobosan AI 'Syte': Mengguncang Dominasi Bot di Counter-Strike 2 dengan Persepsi Manusia",
+    "description": "Sebuah inovasi AI revolusioner mampu menaklukkan bot tingkat elit di Counter-Strike 2 tanpa akses data curang, hanya mengandalkan input visual manusia. Pencapaian ini menandai era baru dalam pengembangan agen otonom berbasis game yang lebih realistis.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-09T10:45:42.568Z",
+    "updatedDate": "2026-12-09T10:45:42.568Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "Counter-Strike 2",
+      "Gaming Technology",
+      "Machine Learning",
+      "Esports"
+    ],
+    "en": {
+      "title": "The 'Syte' AI Breakthrough: Challenging Bot Dominance in Counter-Strike 2 via Human-Like Perception",
+      "description": "A revolutionary AI project has successfully defeated elite bots in Counter-Strike 2 by relying solely on human-visible information. This milestone marks a new era in developing realistic, non-cheating autonomous gaming agents."
+    }
+  },
+  {
     "slug": "revolusi-ai-lokal-alibaba-qwen-4-berhasil-pangka-20261208",
     "title": "Revolusi AI Lokal: Alibaba Qwen 4 Berhasil Pangkas Beban VRAM Lewat Offloading SSD",
     "description": "Alibaba memperkenalkan model AI terbaru Qwen 4 yang mendobrak batasan perangkat keras lokal dengan kemampuan mengoffload parameter ke SSD dan RAM, mencapai kecepatan menakjubkan hingga 710 token per detik.",

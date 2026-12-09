@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: terobosan-ai-syte-mengguncang-dominasi-bot-di-co-20261209
+  'terobosan-ai-syte-mengguncang-dominasi-bot-di-co-20261209': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-trained-on-thousands-of-counter-strike-2-beats-the-highest-difficulty-bots-in-the-game-syte-80m-gaming-ai-sees-only-what-a-human-would-while-playing-and-has-realistic-reaction-times",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Terobosan AI 'Syte': Mengguncang Dominasi Bot di Counter-Strike 2 dengan Persepsi Manusia"
+  },
+
   // Auto-generated Daily News Entry: revolusi-ai-lokal-alibaba-qwen-4-berhasil-pangka-20261208
   'revolusi-ai-lokal-alibaba-qwen-4-berhasil-pangka-20261208': {
     publisher: "Tom's Hardware",
