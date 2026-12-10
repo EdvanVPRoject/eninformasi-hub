@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "kembalinya-microfilm-abad-ke-1-era-digital-bente-20261210",
+    "title": "Kembalinya Microfilm Abad ke-1 Era Digital: Benteng Pertahanan Kodak Melawan Serangan Siber AI",
+    "description": "Di tengah ancaman serangan siber berbasis kecerdasan buatan yang semakin canggih, Kodak mengambil langkah radikal dengan menghidupkan kembali teknologi microfilm berusia 100 tahun. Solusi analog tradisional ini menawarkan penyimpanan data fisik yang kebal peretasan digital hingga berabad-abad lamanya bagi instansi pemerintah dan institusi kritikal.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-10T02:44:44.880Z",
+    "updatedDate": "2026-12-10T02:44:44.880Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Kodak",
+      "Cybersecurity",
+      "Microfilm",
+      "AI Cyberattacks",
+      "Data Preservation"
+    ],
+    "en": {
+      "title": "The Return of 100-Year-Old Microfilm: Kodak's Analog Fortress Against AI Cyberattacks",
+      "description": "Amid escalating threats from AI-driven cyberattacks, Kodak is reviving century-old microfilm technology. This traditional analog solution offers hacker-proof physical data preservation lasting for centuries for government agencies and critical institutions."
+    }
+  },
+  {
     "slug": "terobosan-ai-syte-mengguncang-dominasi-bot-di-co-20261209",
     "title": "Terobosan AI 'Syte': Mengguncang Dominasi Bot di Counter-Strike 2 dengan Persepsi Manusia",
     "description": "Sebuah inovasi AI revolusioner mampu menaklukkan bot tingkat elit di Counter-Strike 2 tanpa akses data curang, hanya mengandalkan input visual manusia. Pencapaian ini menandai era baru dalam pengembangan agen otonom berbasis game yang lebih realistis.",

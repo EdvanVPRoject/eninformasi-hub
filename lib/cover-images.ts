@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'kembalinya-microfilm-abad-ke-1-era-digital-bente-20261210': {
+    url: U('1563986768609-322da13575f3'),
+    caption: "Gulungan microfilm Kodak klasik di bawah pencahayaan laboratorium forensik digital modern.",
+    source: 'Unsplash'
+  },
   'terobosan-ai-syte-mengguncang-dominasi-bot-di-co-20261209': {
     url: U('1538481199705-c710c4e965fc'),
     caption: "Visualisasi representasi data visual yang diproses oleh agen AI saat memindai peta permainan.",

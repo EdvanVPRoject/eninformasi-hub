@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: kembalinya-microfilm-abad-ke-1-era-digital-bente-20261210
+  'kembalinya-microfilm-abad-ke-1-era-digital-bente-20261210': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Kembalinya Microfilm Abad ke-1 Era Digital: Benteng Pertahanan Kodak Melawan Serangan Siber AI"
+  },
+
   // Auto-generated Daily News Entry: terobosan-ai-syte-mengguncang-dominasi-bot-di-co-20261209
   'terobosan-ai-syte-mengguncang-dominasi-bot-di-co-20261209': {
     publisher: "Tom's Hardware",
