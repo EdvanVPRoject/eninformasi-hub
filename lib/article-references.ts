@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: garrys-mod-pindah-jalur-sbox-tinggalkan-renderer-20261210
+  'garrys-mod-pindah-jalur-sbox-tinggalkan-renderer-20261210': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/garrys-mod-successor-sbox-ditches-valves-source-2-renderer-delivers-over-3x-higher-fps-without-sacrificing-visual-quality/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Garry’s Mod Pindah Jalur: s&box Tinggalkan Renderer Source 2 Demi Performa 3x Lipat"
+  },
+
   // Auto-generated Daily News Entry: kembalinya-microfilm-abad-ke-1-era-digital-bente-20261210
   'kembalinya-microfilm-abad-ke-1-era-digital-bente-20261210': {
     publisher: "Tom's Hardware",

@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "garrys-mod-pindah-jalur-sbox-tinggalkan-renderer-20261210",
+    "title": "Garry’s Mod Pindah Jalur: s&box Tinggalkan Renderer Source 2 Demi Performa 3x Lipat",
+    "description": "Penerus legendaris Garry’s Mod, s&box, secara resmi meninggalkan renderer Source 2 buatan Valve untuk membangun jalurnya sendiri, menghasilkan lonjakan framerate hingga lebih dari 3 kali lipat tanpa mengorbankan kualitas visual.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-10T22:16:14.607Z",
+    "updatedDate": "2026-12-10T22:16:14.607Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "s&box",
+      "Garrys Mod",
+      "Source 2",
+      "Game Engine",
+      "PC Gaming"
+    ],
+    "en": {
+      "title": "Garry’s Mod Successor s&box Ditches Valve’s Source 2 Renderer, Delivers Over 3x Higher FPS Without Sacrificing Visual Quality",
+      "description": "The spiritual successor to Garry's Mod, s&box, has officially abandoned Valve's Source 2 renderer to forge its own path, achieving a framerate surge of over 3x higher without compromising visual fidelity."
+    }
+  },
+  {
     "slug": "kembalinya-microfilm-abad-ke-1-era-digital-bente-20261210",
     "title": "Kembalinya Microfilm Abad ke-1 Era Digital: Benteng Pertahanan Kodak Melawan Serangan Siber AI",
     "description": "Di tengah ancaman serangan siber berbasis kecerdasan buatan yang semakin canggih, Kodak mengambil langkah radikal dengan menghidupkan kembali teknologi microfilm berusia 100 tahun. Solusi analog tradisional ini menawarkan penyimpanan data fisik yang kebal peretasan digital hingga berabad-abad lamanya bagi instansi pemerintah dan institusi kritikal.",

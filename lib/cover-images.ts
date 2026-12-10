@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'garrys-mod-pindah-jalur-sbox-tinggalkan-renderer-20261210': {
+    url: U('1560253023-3ec5d502959f'),
+    caption: "Tangkapan layar lingkungan pengembangan game s&box dengan grafis realistis modern",
+    source: 'Unsplash'
+  },
   'kembalinya-microfilm-abad-ke-1-era-digital-bente-20261210': {
     url: U('1563986768609-322da13575f3'),
     caption: "Gulungan microfilm Kodak klasik di bawah pencahayaan laboratorium forensik digital modern.",
