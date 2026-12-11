@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: revolusi-ai-di-pc-rumahan-menjalankan-model-235b-20261211
+  'revolusi-ai-di-pc-rumahan-menjalankan-model-235b-20261211': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/researcher-runs-alibabas-massive-235b-ai-model-on-a-pc-with-just-32-gb-of-ram-and-no-gpu-acceleration-using-an-ordinary-ssd/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Revolusi AI di PC Rumahan: Menjalankan Model 235B Alibaba Tanpa GPU dengan RAM 32GB"
+  },
+
   // Auto-generated Daily News Entry: garrys-mod-pindah-jalur-sbox-tinggalkan-renderer-20261210
   'garrys-mod-pindah-jalur-sbox-tinggalkan-renderer-20261210': {
     publisher: "Wccftech",

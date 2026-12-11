@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "revolusi-ai-di-pc-rumahan-menjalankan-model-235b-20261211",
+    "title": "Revolusi AI di PC Rumahan: Menjalankan Model 235B Alibaba Tanpa GPU dengan RAM 32GB",
+    "description": "Sebuah terobosan fenomenal baru saja terjadi di dunia AI di mana model bahasa raksasa 235B parameter berhasil dijalankan pada PC standar tanpa akselerasi GPU. Penemuan ini mendobrak batasan aksesibilitas komputasi AI bagi pengguna awam dan peneliti independen.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-11T14:33:46.635Z",
+    "updatedDate": "2026-12-11T14:33:46.635Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Artificial Intelligence",
+      "Alibaba Qwen",
+      "Hardware Hacking",
+      "Large Language Models",
+      "PC Optimization"
+    ],
+    "en": {
+      "title": "The AI Revolution at Home: Running Alibaba's 235B Model on a Standard PC Without a GPU",
+      "description": "A phenomenal breakthrough has occurred in the AI world where a massive 235B parameter language model was successfully executed on a standard PC without GPU acceleration. This discovery breaks the barriers to AI computational accessibility for everyday users and independent researchers."
+    }
+  },
+  {
     "slug": "garrys-mod-pindah-jalur-sbox-tinggalkan-renderer-20261210",
     "title": "Garry’s Mod Pindah Jalur: s&box Tinggalkan Renderer Source 2 Demi Performa 3x Lipat",
     "description": "Penerus legendaris Garry’s Mod, s&box, secara resmi meninggalkan renderer Source 2 buatan Valve untuk membangun jalurnya sendiri, menghasilkan lonjakan framerate hingga lebih dari 3 kali lipat tanpa mengorbankan kualitas visual.",

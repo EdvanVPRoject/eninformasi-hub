@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'revolusi-ai-di-pc-rumahan-menjalankan-model-235b-20261211': {
+    url: U('1624705002806-5d72df19c3ad'),
+    caption: "Deretan modul RAM DDR5 terpasang pada motherboard dengan latar belakang unit penyimpanan SSD berkecepatan tinggi.",
+    source: 'Unsplash'
+  },
   'garrys-mod-pindah-jalur-sbox-tinggalkan-renderer-20261210': {
     url: U('1560253023-3ec5d502959f'),
     caption: "Tangkapan layar lingkungan pengembangan game s&box dengan grafis realistis modern",
