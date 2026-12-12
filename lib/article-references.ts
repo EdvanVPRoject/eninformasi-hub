@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: skandal-keamanan-hdmi-ai-agent-berhasil-membobol-20261212
+  'skandal-keamanan-hdmi-ai-agent-berhasil-membobol-20261212': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Skandal Keamanan HDMI: AI Agent Berhasil Membobol Enkripsi HDCP 2.x demi Rekaman 4K Netflix"
+  },
+
   // Auto-generated Daily News Entry: revolusi-ai-di-pc-rumahan-menjalankan-model-235b-20261211
   'revolusi-ai-di-pc-rumahan-menjalankan-model-235b-20261211': {
     publisher: "Wccftech",

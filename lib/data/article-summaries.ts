@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "skandal-keamanan-hdmi-ai-agent-berhasil-membobol-20261212",
+    "title": "Skandal Keamanan HDMI: AI Agent Berhasil Membobol Enkripsi HDCP 2.x demi Rekaman 4K Netflix",
+    "description": "Sebuah terobosan mengejutkan dalam dunia keamanan siber mengungkap bagaimana agen AI dapat mengekstraksi kunci enkripsi privat dari firmware monitor untuk memintas perlindungan konten HDCP 2.x. Penemuan ini mengancam integritas privasi digital bagi lebih dari 300 model perangkat layar di seluruh dunia.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Tinggi",
+    "pubDate": "2026-12-12T14:23:44.288Z",
+    "updatedDate": "2026-12-12T14:23:44.288Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "HDMI",
+      "Cybersecurity",
+      "HDCP",
+      "Netflix"
+    ],
+    "en": {
+      "title": "HDMI Security Scandal: AI Agent Cracks HDCP 2.x Encryption to Record 4K Netflix",
+      "description": "A shocking breakthrough in cybersecurity reveals how AI agents can extract private encryption keys from monitor firmware to bypass HDCP 2.x content protection. This discovery threatens digital privacy for over 300 display models worldwide."
+    }
+  },
+  {
     "slug": "revolusi-ai-di-pc-rumahan-menjalankan-model-235b-20261211",
     "title": "Revolusi AI di PC Rumahan: Menjalankan Model 235B Alibaba Tanpa GPU dengan RAM 32GB",
     "description": "Sebuah terobosan fenomenal baru saja terjadi di dunia AI di mana model bahasa raksasa 235B parameter berhasil dijalankan pada PC standar tanpa akselerasi GPU. Penemuan ini mendobrak batasan aksesibilitas komputasi AI bagi pengguna awam dan peneliti independen.",

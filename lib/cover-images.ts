@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'skandal-keamanan-hdmi-ai-agent-berhasil-membobol-20261212': {
+    url: U('1555066931-4365d14bab8c'),
+    caption: "Diagram skematik yang menunjukkan aliran data dari firmware monitor menuju proses dekripsi berbasis AI.",
+    source: 'Unsplash'
+  },
   'revolusi-ai-di-pc-rumahan-menjalankan-model-235b-20261211': {
     url: U('1624705002806-5d72df19c3ad'),
     caption: "Deretan modul RAM DDR5 terpasang pada motherboard dengan latar belakang unit penyimpanan SSD berkecepatan tinggi.",
