@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "krisis-data-center-texas-fenomena-proyek-ai-hant-20261213",
+    "title": "Krisis Data Center Texas: Fenomena Proyek AI 'Hantu' yang Mengancam Stabilitas Listrik",
+    "description": "Ledakan permintaan data center di Texas menghadapi realitas pahit di mana dua pertiga proyek baru tidak memiliki klien nyata, memicu kekhawatiran kenaikan tarif listrik bagi warga lokal.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-13T12:50:27.644Z",
+    "updatedDate": "2026-12-13T12:50:27.644Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "DataCenter",
+      "Texas",
+      "ArtificialIntelligence",
+      "PowerGrid",
+      "Infrastructure"
+    ],
+    "en": {
+      "title": "Texas Data Center Crisis: The Rise of 'Phantom' AI Projects Threatening Power Grids",
+      "description": "A massive surge in Texas data center plans faces a harsh reality as two-thirds of projects lack actual customers, triggering fears of rising utility rates for residents."
+    }
+  },
+  {
     "slug": "skandal-keamanan-hdmi-ai-agent-berhasil-membobol-20261212",
     "title": "Skandal Keamanan HDMI: AI Agent Berhasil Membobol Enkripsi HDCP 2.x demi Rekaman 4K Netflix",
     "description": "Sebuah terobosan mengejutkan dalam dunia keamanan siber mengungkap bagaimana agen AI dapat mengekstraksi kunci enkripsi privat dari firmware monitor untuk memintas perlindungan konten HDCP 2.x. Penemuan ini mengancam integritas privasi digital bagi lebih dari 300 model perangkat layar di seluruh dunia.",
