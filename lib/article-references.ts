@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: kecerdasan-buatan-terkecoh-peneliti-temukan-cara-20261214
+  'kecerdasan-buatan-terkecoh-peneliti-temukan-cara-20261214': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/researchers-discover-a-hilarious-way-to-disrupt-ai-powered-cyberattacks-distract-ai-agents-with-video-games/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Kecerdasan Buatan Terkecoh: Peneliti Temukan Cara Unik Lumpuhkan Serangan Siber AI Lewat Video Game"
+  },
+
   // Auto-generated Daily News Entry: krisis-data-center-texas-fenomena-proyek-ai-hant-20261213
   'krisis-data-center-texas-fenomena-proyek-ai-hant-20261213': {
     publisher: "Tom's Hardware",

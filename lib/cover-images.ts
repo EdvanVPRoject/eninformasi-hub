@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'kecerdasan-buatan-terkecoh-peneliti-temukan-cara-20261214': {
+    url: U('1581092160607-ee22621dd758'),
+    caption: "Visual infografis menunjukkan diagram agen AI yang teralihkan perhatiannya ke dalam layar monitor video game retro.",
+    source: 'Unsplash'
+  },
   'krisis-data-center-texas-fenomena-proyek-ai-hant-20261213': {
     url: U('1591799264318-7e6ef8ddb7ea'),
     caption: "Deretan server rak kosong di fasilitas data center modern yang baru dibangun di Texas.",

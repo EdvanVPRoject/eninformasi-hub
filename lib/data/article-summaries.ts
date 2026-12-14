@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "kecerdasan-buatan-terkecoh-peneliti-temukan-cara-20261214",
+    "title": "Kecerdasan Buatan Terkecoh: Peneliti Temukan Cara Unik Lumpuhkan Serangan Siber AI Lewat Video Game",
+    "description": "Para peneliti keamanan siber berhasil menemukan metode inovatif nan jenaka untuk mengalihkan perhatian dan melumpuhkan agen AI otonom penyerang dengan cara menjebak mereka ke dalam simulasi video game klasik.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-14T13:29:21.534Z",
+    "updatedDate": "2026-12-14T13:29:21.534Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Cybersecurity",
+      "AI Agents",
+      "Video Games",
+      "Artificial Intelligence",
+      "Wccftech"
+    ],
+    "en": {
+      "title": "AI Agents Outsmarted: Researchers Discover Hilarious Way To Disrupt Cyberattacks With Video Games",
+      "description": "Cybersecurity researchers have uncovered an innovative and amusing method to distract and neutralize rogue autonomous AI agents by luring them into classic video game simulations."
+    }
+  },
+  {
     "slug": "krisis-data-center-texas-fenomena-proyek-ai-hant-20261213",
     "title": "Krisis Data Center Texas: Fenomena Proyek AI 'Hantu' yang Mengancam Stabilitas Listrik",
     "description": "Ledakan permintaan data center di Texas menghadapi realitas pahit di mana dua pertiga proyek baru tidak memiliki klien nyata, memicu kekhawatiran kenaikan tarif listrik bagi warga lokal.",
