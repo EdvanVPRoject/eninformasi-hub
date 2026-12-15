@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "bocoran-harga-nintendo-switch-2-terungkap-varian-20261215",
+    "title": "Bocoran Harga Nintendo Switch 2 Terungkap: Varian Standar $499 dan Bundle Mario Kart $549 Picu Perdebatan Global",
+    "description": "Bocoran harga terbaru Nintendo Switch 2 memicu perdebatan sengit di industri gaming global. Dengan banderol $499.99 untuk versi dasar dan $549.99 untuk edisi bundle Mario Kart, konsol generasi penerus ini menantang batas psikologis pasar konsol genggam.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-15T19:11:06.996Z",
+    "updatedDate": "2026-12-15T19:11:06.996Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Nintendo Switch 2",
+      "Konsol Gaming",
+      "Industri Game",
+      "Mario Kart",
+      "Hardware Gaming"
+    ],
+    "en": {
+      "title": "Nintendo Switch 2 Pricing Leaks: $499 Base and $549 Mario Kart Bundle Spark Global Debate",
+      "description": "The latest leaked pricing details for the Nintendo Switch 2 have ignited intense discussions across the global gaming industry. With a $499.99 base model and a $549.99 Mario Kart bundle, the upcoming next-generation console is testing the psychological price ceiling for handheld gaming devices."
+    }
+  },
+  {
     "slug": "kecerdasan-buatan-terkecoh-peneliti-temukan-cara-20261214",
     "title": "Kecerdasan Buatan Terkecoh: Peneliti Temukan Cara Unik Lumpuhkan Serangan Siber AI Lewat Video Game",
     "description": "Para peneliti keamanan siber berhasil menemukan metode inovatif nan jenaka untuk mengalihkan perhatian dan melumpuhkan agen AI otonom penyerang dengan cara menjebak mereka ke dalam simulasi video game klasik.",

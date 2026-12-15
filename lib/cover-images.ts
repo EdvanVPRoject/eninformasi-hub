@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'bocoran-harga-nintendo-switch-2-terungkap-varian-20261215': {
+    url: U('1606813907291-d86efa9b94db'),
+    caption: "Tampilan mockup konsep konsol genggam generasi terbaru dengan kontroler ergonomis di atas meja.",
+    source: 'Unsplash'
+  },
   'kecerdasan-buatan-terkecoh-peneliti-temukan-cara-20261214': {
     url: U('1581092160607-ee22621dd758'),
     caption: "Visual infografis menunjukkan diagram agen AI yang teralihkan perhatiannya ke dalam layar monitor video game retro.",

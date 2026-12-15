@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: bocoran-harga-nintendo-switch-2-terungkap-varian-20261215
+  'bocoran-harga-nintendo-switch-2-terungkap-varian-20261215': {
+    publisher: "Google News Tech Wire",
+    sourceUrl: "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNW5BSDVKSFJfRVpWa050Q2dQYktrdnhXU2gyZUlLeTBKRENIbmROYlRKTWFZbXJhSGt5VFFoT3hnLXo2NF9xREJIWU85c3hJYjUwSERsQnNpWXZFWFVnWEQ2TWpsX3plVTVaTmEyd3VxRHdJejctdnpQeHdCQlo2VHJiNmtBbXVhNjdR?oc=5",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Bocoran Harga Nintendo Switch 2 Terungkap: Varian Standar $499 dan Bundle Mario Kart $549 Picu Perdebatan Global"
+  },
+
   // Auto-generated Daily News Entry: kecerdasan-buatan-terkecoh-peneliti-temukan-cara-20261214
   'kecerdasan-buatan-terkecoh-peneliti-temukan-cara-20261214': {
     publisher: "Wccftech",
