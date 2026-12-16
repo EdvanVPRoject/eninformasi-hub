@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "revolusi-ai-on-device-qwen4-35b-kini-berjalan-mu-20261216",
+    "title": "Revolusi AI On-Device: Qwen4-35B Kini Berjalan Mulus di RTX 5080 dan M6 Mac",
+    "description": "Terobosan besar dalam efisiensi AI memungkinkan model bahasa besar Qwen4-35B berjalan penuh pada perangkat konsumen dengan memori terbatas, berkat optimasi LiteRT-LM dari Google.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-16T11:30:54.681Z",
+    "updatedDate": "2026-12-16T11:30:54.681Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "Qwen4",
+      "RTX5080",
+      "AppleSilicon",
+      "LLM"
+    ],
+    "en": {
+      "title": "AI On-Device Revolution: Qwen4-35B Now Runs Smoothly on RTX 5080 and M6 Macs",
+      "description": "A major breakthrough in AI efficiency allows the massive Qwen4-35B language model to run fully on consumer devices with limited memory, thanks to Google's LiteRT-LM optimization."
+    }
+  },
+  {
     "slug": "bocoran-harga-nintendo-switch-2-terungkap-varian-20261215",
     "title": "Bocoran Harga Nintendo Switch 2 Terungkap: Varian Standar $499 dan Bundle Mario Kart $549 Picu Perdebatan Global",
     "description": "Bocoran harga terbaru Nintendo Switch 2 memicu perdebatan sengit di industri gaming global. Dengan banderol $499.99 untuk versi dasar dan $549.99 untuk edisi bundle Mario Kart, konsol generasi penerus ini menantang batas psikologis pasar konsol genggam.",

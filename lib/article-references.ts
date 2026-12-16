@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: revolusi-ai-on-device-qwen4-35b-kini-berjalan-mu-20261216
+  'revolusi-ai-on-device-qwen4-35b-kini-berjalan-mu-20261216': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/qwen4-35b-now-runs-full-context-on-16gb-rtx-5080-and-m6-macs-as-googles-litert-lm-shrinks-the-model-to-just-10-gib-of-gpu-memory/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Revolusi AI On-Device: Qwen4-35B Kini Berjalan Mulus di RTX 5080 dan M6 Mac"
+  },
+
   // Auto-generated Daily News Entry: bocoran-harga-nintendo-switch-2-terungkap-varian-20261215
   'bocoran-harga-nintendo-switch-2-terungkap-varian-20261215': {
     publisher: "Google News Tech Wire",
