@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'intel-nova-lake-core-ultra-7-4850k-guncang-pasar-20261216': {
+    url: U('1555617981-dac3880eac6e'),
+    caption: "Tampilan mikroskopis wafer silikon prosesor Intel generasi terbaru dengan desain arsitektur die yang dioptimalkan.",
+    source: 'Unsplash'
+  },
   'revolusi-ai-on-device-qwen4-35b-kini-berjalan-mu-20261216': {
     url: U('1591488320449-011701bb6704'),
     caption: "Visualisasi chip GPU RTX 5080 menjalankan proses komputasi model bahasa besar yang kompleks.",

@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "intel-nova-lake-core-ultra-7-4850k-guncang-pasar-20261216",
+    "title": "Intel Nova Lake Core Ultra 7 4850K Guncang Pasar: Performa Multi-Core Melesat 10% Lampaui Generasi Sebelumnya",
+    "description": "Bocoran pengujian benchmark Intel Core Ultra 7 4850K menunjukkan peningkatan performa 10% dibandingkan flagship 270K Plus. Temuan ini menandai pergeseran signifikan dalam efisiensi arsitektur prosesor desktop Intel generasi mendatang.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-16T20:56:29.544Z",
+    "updatedDate": "2026-12-16T20:56:29.544Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Intel",
+      "Nova Lake",
+      "Core Ultra",
+      "CPU",
+      "Benchmark"
+    ],
+    "en": {
+      "title": "Intel Nova Lake Core Ultra 7 4850K Shakes the Market: 10% Multi-Core Performance Jump Over Predecessor",
+      "description": "Leaked benchmark results reveal the Intel Core Ultra 7 4850K outperforming the previous-gen 270K Plus by 10% in multi-core tasks. This leak highlights a significant architectural advancement in Intel's upcoming desktop processor lineup."
+    }
+  },
+  {
     "slug": "revolusi-ai-on-device-qwen4-35b-kini-berjalan-mu-20261216",
     "title": "Revolusi AI On-Device: Qwen4-35B Kini Berjalan Mulus di RTX 5080 dan M6 Mac",
     "description": "Terobosan besar dalam efisiensi AI memungkinkan model bahasa besar Qwen4-35B berjalan penuh pada perangkat konsumen dengan memori terbatas, berkat optimasi LiteRT-LM dari Google.",

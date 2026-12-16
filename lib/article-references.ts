@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: intel-nova-lake-core-ultra-7-4850k-guncang-pasar-20261216
+  'intel-nova-lake-core-ultra-7-4850k-guncang-pasar-20261216': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Intel Nova Lake Core Ultra 7 4850K Guncang Pasar: Performa Multi-Core Melesat 10% Lampaui Generasi Sebelumnya"
+  },
+
   // Auto-generated Daily News Entry: revolusi-ai-on-device-qwen4-35b-kini-berjalan-mu-20261216
   'revolusi-ai-on-device-qwen4-35b-kini-berjalan-mu-20261216': {
     publisher: "Wccftech",
