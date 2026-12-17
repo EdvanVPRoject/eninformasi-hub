@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: skandal-layanan-pelanggan-best-buy-laptop-asus-p-20261217
+  'skandal-layanan-pelanggan-best-buy-laptop-asus-p-20261217': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/customer-sues-best-buy-lost-asus-proart-px13-laptop-small-claims-court/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Skandal Layanan Pelanggan Best Buy: Laptop ASUS ProArt PX13 Senilai $2.119 Raib, Konsumen Tuntut Keadilan di Meja Hijau"
+  },
+
   // Auto-generated Daily News Entry: krisis-infrastruktur-digital-toronto-resmi-terap-20261217
   'krisis-infrastruktur-digital-toronto-resmi-terap-20261217': {
     publisher: "Tom's Hardware",

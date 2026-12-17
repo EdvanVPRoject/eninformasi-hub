@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "skandal-layanan-pelanggan-best-buy-laptop-asus-p-20261217",
+    "title": "Skandal Layanan Pelanggan Best Buy: Laptop ASUS ProArt PX13 Senilai $2.119 Raib, Konsumen Tuntut Keadilan di Meja Hijau",
+    "description": "Sebuah kasus hukum mencuat setelah Best Buy kehilangan laptop ASUS ProArt PX13 milik pelanggan saat proses perbaikan dan hanya menawarkan kompensasi yang sangat tidak proporsional. Insiden ini memicu gelombang kritik tajam terhadap kebijakan layanan purna jual perusahaan ritel raksasa tersebut.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-17T12:44:26.119Z",
+    "updatedDate": "2026-12-17T12:44:26.119Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Best Buy",
+      "ASUS ProArt",
+      "Consumer Rights",
+      "Tech Support",
+      "Legal Tech"
+    ],
+    "en": {
+      "title": "Best Buy Customer Sues After Laptop Loss: ASUS ProArt PX13 Case Sparks Retail Accountability Debate",
+      "description": "A customer has filed a lawsuit against Best Buy after the retailer lost their $2,119.99 ASUS ProArt PX13 laptop during repairs and offered only a meager $250 store credit. This incident has ignited a massive debate regarding consumer rights and the inadequacy of corporate compensation policies for high-value hardware."
+    }
+  },
+  {
     "slug": "krisis-infrastruktur-digital-toronto-resmi-terap-20261217",
     "title": "Krisis Infrastruktur Digital: Toronto Resmi Terapkan Moratorium Pembangunan Data Center AI Selama Satu Tahun",
     "description": "Kota Toronto secara resmi memberlakukan larangan pembangunan pusat data AI selama satu tahun akibat lonjakan biaya listrik dan kekhawatiran kebisingan yang mengganggu warga setempat. Keputusan ini menjadi preseden penting bagi kota-kota besar lainnya di dunia dalam menghadapi ekspansi masif infrastruktur komputasi AI.",

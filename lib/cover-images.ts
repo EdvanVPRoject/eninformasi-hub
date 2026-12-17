@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'skandal-layanan-pelanggan-best-buy-laptop-asus-p-20261217': {
+    url: U('1620712943543-bcc4688e7485'),
+    caption: "Seorang pelanggan memegang dokumen pengadilan di depan toko ritel elektronik besar setelah kehilangan perangkat kerjanya.",
+    source: 'Unsplash'
+  },
   'krisis-infrastruktur-digital-toronto-resmi-terap-20261217': {
     url: U('1558494949-ef010cbdcc31'),
     caption: "Deretan server rak berperforma tinggi dalam fasilitas data center yang tertata secara futuristik.",
