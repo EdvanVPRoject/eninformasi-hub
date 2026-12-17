@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: krisis-infrastruktur-digital-toronto-resmi-terap-20261217
+  'krisis-infrastruktur-digital-toronto-resmi-terap-20261217': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Krisis Infrastruktur Digital: Toronto Resmi Terapkan Moratorium Pembangunan Data Center AI Selama Satu Tahun"
+  },
+
   // Auto-generated Daily News Entry: intel-nova-lake-core-ultra-7-4850k-guncang-pasar-20261216
   'intel-nova-lake-core-ultra-7-4850k-guncang-pasar-20261216': {
     publisher: "Tom's Hardware",

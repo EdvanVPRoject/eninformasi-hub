@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "krisis-infrastruktur-digital-toronto-resmi-terap-20261217",
+    "title": "Krisis Infrastruktur Digital: Toronto Resmi Terapkan Moratorium Pembangunan Data Center AI Selama Satu Tahun",
+    "description": "Kota Toronto secara resmi memberlakukan larangan pembangunan pusat data AI selama satu tahun akibat lonjakan biaya listrik dan kekhawatiran kebisingan yang mengganggu warga setempat. Keputusan ini menjadi preseden penting bagi kota-kota besar lainnya di dunia dalam menghadapi ekspansi masif infrastruktur komputasi AI.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-17T05:24:50.103Z",
+    "updatedDate": "2026-12-17T05:24:50.103Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Toronto",
+      "AI Data Centers",
+      "Infrastruktur",
+      "Energi",
+      "Regulasi Teknologi"
+    ],
+    "en": {
+      "title": "Digital Infrastructure Crisis: Toronto Imposes One-Year Ban on AI Data Center Construction",
+      "description": "The City of Toronto has officially implemented a one-year moratorium on new AI data center developments due to surging electricity costs and noise complaints from residents. This decision sets a critical precedent for major cities worldwide as they grapple with the massive energy demands of AI infrastructure."
+    }
+  },
+  {
     "slug": "intel-nova-lake-core-ultra-7-4850k-guncang-pasar-20261216",
     "title": "Intel Nova Lake Core Ultra 7 4850K Guncang Pasar: Performa Multi-Core Melesat 10% Lampaui Generasi Sebelumnya",
     "description": "Bocoran pengujian benchmark Intel Core Ultra 7 4850K menunjukkan peningkatan performa 10% dibandingkan flagship 270K Plus. Temuan ini menandai pergeseran signifikan dalam efisiensi arsitektur prosesor desktop Intel generasi mendatang.",

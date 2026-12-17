@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'krisis-infrastruktur-digital-toronto-resmi-terap-20261217': {
+    url: U('1558494949-ef010cbdcc31'),
+    caption: "Deretan server rak berperforma tinggi dalam fasilitas data center yang tertata secara futuristik.",
+    source: 'Unsplash'
+  },
   'intel-nova-lake-core-ultra-7-4850k-guncang-pasar-20261216': {
     url: U('1555617981-dac3880eac6e'),
     caption: "Tampilan mikroskopis wafer silikon prosesor Intel generasi terbaru dengan desain arsitektur die yang dioptimalkan.",
