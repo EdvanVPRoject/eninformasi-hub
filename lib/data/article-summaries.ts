@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "skandal-rma-zotac-penolakan-klaim-garansi-berbas-20261218",
+    "title": "Skandal RMA ZOTAC: Penolakan Klaim Garansi Berbasis Aus Kontak PCIe Tuai Kecaman Global",
+    "description": "ZOTAC dikecam komunitas hardware global setelah menolak klaim garansi RMA kartu grafis GeForce RTX 4070 Ti SUPER milik seorang konsumen hanya karena goresan aus kontak PCIe normal tanpa pengujian elektrik mendalam.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-18T04:50:14.859Z",
+    "updatedDate": "2026-12-18T04:50:14.859Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "ZOTAC",
+      "RTX 4070 Ti SUPER",
+      "RMA",
+      "Hardware Failure",
+      "GPU Warranty"
+    ],
+    "en": {
+      "title": "ZOTAC RMA Scandal: Warranty Denial Based on Normal PCIe Contact Wear Sparks Global Outrage",
+      "description": "ZOTAC faces severe backlash from the global hardware community after wrongfully rejecting an RMA warranty claim for a GeForce RTX 4070 Ti SUPER based solely on normal PCIe contact wear without conducting proper electrical testing."
+    }
+  },
+  {
     "slug": "skandal-layanan-pelanggan-best-buy-laptop-asus-p-20261217",
     "title": "Skandal Layanan Pelanggan Best Buy: Laptop ASUS ProArt PX13 Senilai $2.119 Raib, Konsumen Tuntut Keadilan di Meja Hijau",
     "description": "Sebuah kasus hukum mencuat setelah Best Buy kehilangan laptop ASUS ProArt PX13 milik pelanggan saat proses perbaikan dan hanya menawarkan kompensasi yang sangat tidak proporsional. Insiden ini memicu gelombang kritik tajam terhadap kebijakan layanan purna jual perusahaan ritel raksasa tersebut.",

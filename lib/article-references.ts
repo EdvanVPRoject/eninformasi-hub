@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: skandal-rma-zotac-penolakan-klaim-garansi-berbas-20261218
+  'skandal-rma-zotac-penolakan-klaim-garansi-berbas-20261218': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/zotac-rejects-rtx-4070-ti-super-rma-normal-pcie-contact-wear/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Skandal RMA ZOTAC: Penolakan Klaim Garansi Berbasis Aus Kontak PCIe Tuai Kecaman Global"
+  },
+
   // Auto-generated Daily News Entry: skandal-layanan-pelanggan-best-buy-laptop-asus-p-20261217
   'skandal-layanan-pelanggan-best-buy-laptop-asus-p-20261217': {
     publisher: "Wccftech",
