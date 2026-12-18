@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "revolusi-ai-peneliti-uc-berkeley-berhasil-menjal-20261218",
+    "title": "Revolusi AI: Peneliti UC Berkeley Berhasil Menjalankan Model Frontier 753B pada Satu GPU Workstation",
+    "description": "Terobosan besar dalam dunia kecerdasan buatan hadir melalui FreeToken, sistem open-source dari UC Berkeley yang memungkinkan inferensi model raksasa 753B pada satu kartu grafis tanpa teknik kuantisasi yang merusak kualitas. Inovasi ini mengubah peta jalan aksesibilitas komputasi AI kelas berat bagi para peneliti dan pengembang mandiri.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-18T12:21:59.843Z",
+    "updatedDate": "2026-12-18T12:21:59.843Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "UC Berkeley",
+      "FreeToken",
+      "Large Language Models",
+      "Workstation GPU"
+    ],
+    "en": {
+      "title": "AI Revolution: UC Berkeley Researchers Successfully Run 753B Frontier Model on a Single Workstation GPU",
+      "description": "A massive breakthrough in artificial intelligence arrives via FreeToken, an open-source system from UC Berkeley that enables inference of a 753B parameter model on a single GPU without damaging quantization tricks. This innovation shifts the roadmap for AI accessibility for researchers and independent developers."
+    }
+  },
+  {
     "slug": "skandal-rma-zotac-penolakan-klaim-garansi-berbas-20261218",
     "title": "Skandal RMA ZOTAC: Penolakan Klaim Garansi Berbasis Aus Kontak PCIe Tuai Kecaman Global",
     "description": "ZOTAC dikecam komunitas hardware global setelah menolak klaim garansi RMA kartu grafis GeForce RTX 4070 Ti SUPER milik seorang konsumen hanya karena goresan aus kontak PCIe normal tanpa pengujian elektrik mendalam.",

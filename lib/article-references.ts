@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: revolusi-ai-peneliti-uc-berkeley-berhasil-menjal-20261218
+  'revolusi-ai-peneliti-uc-berkeley-berhasil-menjal-20261218': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/uc-berkeley-freetoken-753b-single-gpu/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Revolusi AI: Peneliti UC Berkeley Berhasil Menjalankan Model Frontier 753B pada Satu GPU Workstation"
+  },
+
   // Auto-generated Daily News Entry: skandal-rma-zotac-penolakan-klaim-garansi-berbas-20261218
   'skandal-rma-zotac-penolakan-klaim-garansi-berbas-20261218': {
     publisher: "Wccftech",

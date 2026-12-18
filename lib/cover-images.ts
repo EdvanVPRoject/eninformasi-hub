@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'revolusi-ai-peneliti-uc-berkeley-berhasil-menjal-20261218': {
+    url: U('1597852074816-d933c7d2b988'),
+    caption: "Visualisasi abstrak arsitektur komputasi saraf berkinerja tinggi yang berjalan di atas perangkat keras GPU workstation.",
+    source: 'Unsplash'
+  },
   'skandal-rma-zotac-penolakan-klaim-garansi-berbas-20261218': {
     url: U('1587202372634-32705e3bf49c'),
     caption: "Papan sirkuit kartu grafis kelas atas dengan konektor PCIe bermasalah dalam pencahayaan studio.",
