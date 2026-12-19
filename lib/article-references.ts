@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: amd-umumkan-apu-medusa-point-22-core-berbasis-ze-20261219
+  'amd-umumkan-apu-medusa-point-22-core-berbasis-ze-20261219': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960M-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
+    note: "Laporan investigasi dan analisis data rujukan resmi: AMD Umumkan APU Medusa Point 22-Core Berbasis Zen 6, Lebjitkan Performa Grafis Radeon 960M"
+  },
+
   // Auto-generated Daily News Entry: revolusi-ai-peneliti-uc-berkeley-berhasil-menjal-20261218
   'revolusi-ai-peneliti-uc-berkeley-berhasil-menjal-20261218': {
     publisher: "Wccftech",

@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "amd-umumkan-apu-medusa-point-22-core-berbasis-ze-20261219",
+    "title": "AMD Umumkan APU Medusa Point 22-Core Berbasis Zen 6, Lebjitkan Performa Grafis Radeon 960M",
+    "description": "Arsitektur prosesor masa depan AMD melalui APU Medusa Point menghadirkan konfigurasi 22-core tangguh yang dipadukan dengan grafis Radeon 960M. Inovasi ini mencatatkan lonjakan performa multi-core Geekbench hingga 30 persen dibandingkan pendahulunya.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-19T04:41:43.954Z",
+    "updatedDate": "2026-12-19T04:41:43.954Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AMD Medusa Point",
+      "Zen 6",
+      "Radeon 960M",
+      "APU",
+      "Tom's Hardware"
+    ],
+    "en": {
+      "title": "AMD Unveils 22-Core Zen 6 'Medusa Point' APU, Boosting Radeon 960M Graphics Performance",
+      "description": "AMD's next-generation processor architecture via the Medusa Point APU introduces a robust 22-core configuration paired with Radeon 960M graphics, delivering a 30 percent multi-core Geekbench performance leap over its predecessor."
+    }
+  },
+  {
     "slug": "revolusi-ai-peneliti-uc-berkeley-berhasil-menjal-20261218",
     "title": "Revolusi AI: Peneliti UC Berkeley Berhasil Menjalankan Model Frontier 753B pada Satu GPU Workstation",
     "description": "Terobosan besar dalam dunia kecerdasan buatan hadir melalui FreeToken, sistem open-source dari UC Berkeley yang memungkinkan inferensi model raksasa 753B pada satu kartu grafis tanpa teknik kuantisasi yang merusak kualitas. Inovasi ini mengubah peta jalan aksesibilitas komputasi AI kelas berat bagi para peneliti dan pengembang mandiri.",

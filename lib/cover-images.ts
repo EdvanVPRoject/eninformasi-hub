@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'amd-umumkan-apu-medusa-point-22-core-berbasis-ze-20261219': {
+    url: U('1587202372775-e229f172b9d7'),
+    caption: "Modul silikon prosesor APU AMD Zen 6 generasi terbaru terpasang pada motherboard pengujian.",
+    source: 'Unsplash'
+  },
   'revolusi-ai-peneliti-uc-berkeley-berhasil-menjal-20261218': {
     url: U('1597852074816-d933c7d2b988'),
     caption: "Visualisasi abstrak arsitektur komputasi saraf berkinerja tinggi yang berjalan di atas perangkat keras GPU workstation.",
