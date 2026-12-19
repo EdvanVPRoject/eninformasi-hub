@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'awas-penipuan-gpu-bekas-tambang-disulap-mulus-lo-20261219': {
+    url: U('1518770660439-4636190af475'),
+    caption: "Tangan teknisi memeriksa komponen chip VRAM kartu grafis kelas atas menggunakan senter khusus.",
+    source: 'Unsplash'
+  },
   'amd-umumkan-apu-medusa-point-22-core-berbasis-ze-20261219': {
     url: U('1587202372775-e229f172b9d7'),
     caption: "Modul silikon prosesor APU AMD Zen 6 generasi terbaru terpasang pada motherboard pengujian.",

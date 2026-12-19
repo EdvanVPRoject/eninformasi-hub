@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: awas-penipuan-gpu-bekas-tambang-disulap-mulus-lo-20261219
+  'awas-penipuan-gpu-bekas-tambang-disulap-mulus-lo-20261219': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Awas Penipuan! GPU Bekas Tambang Disulap Mulus Lolos Uji FurMark, Kenali Modus Licik Ini"
+  },
+
   // Auto-generated Daily News Entry: amd-umumkan-apu-medusa-point-22-core-berbasis-ze-20261219
   'amd-umumkan-apu-medusa-point-22-core-berbasis-ze-20261219': {
     publisher: "Tom's Hardware",

@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "awas-penipuan-gpu-bekas-tambang-disulap-mulus-lo-20261219",
+    "title": "Awas Penipuan! GPU Bekas Tambang Disulap Mulus Lolos Uji FurMark, Kenali Modus Licik Ini",
+    "description": "Investigasi mendalam mengungkap modus operandi sindikat pasar gelap yang memalsukan GPU bekas tambang kripto menjadi kartu grafis mulus lewat manipulasi VRAM dan flashing BIOS yang menipu software benchmark standar.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-19T11:45:55.433Z",
+    "updatedDate": "2026-12-19T11:45:55.433Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "GPU Bekas",
+      "RTX 4090",
+      "FurMark",
+      "Hardware Fraud",
+      "PC Gaming"
+    ],
+    "en": {
+      "title": "Mining Scam Alert: Worn-Out GPUs Disguised as Pristine Cards to Bypass FurMark Tests",
+      "description": "An in-depth investigation reveals a sophisticated black-market operation masking exhausted crypto-mining GPUs through VRAM manipulation and custom BIOS flashing to fool standard benchmark tools."
+    }
+  },
+  {
     "slug": "amd-umumkan-apu-medusa-point-22-core-berbasis-ze-20261219",
     "title": "AMD Umumkan APU Medusa Point 22-Core Berbasis Zen 6, Lebjitkan Performa Grafis Radeon 960M",
     "description": "Arsitektur prosesor masa depan AMD melalui APU Medusa Point menghadirkan konfigurasi 22-core tangguh yang dipadukan dengan grafis Radeon 960M. Inovasi ini mencatatkan lonjakan performa multi-core Geekbench hingga 30 persen dibandingkan pendahulunya.",
