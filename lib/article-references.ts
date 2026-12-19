@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: red-dead-redemption-versi-remaster-buatan-fans-r-20261219
+  'red-dead-redemption-versi-remaster-buatan-fans-r-20261219': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Red Dead Redemption Versi Remaster Buatan Fans Resmi Meluncur Setelah 3 Tahun Pengembangan"
+  },
+
   // Auto-generated Daily News Entry: awas-penipuan-gpu-bekas-tambang-disulap-mulus-lo-20261219
   'awas-penipuan-gpu-bekas-tambang-disulap-mulus-lo-20261219': {
     publisher: "Wccftech",

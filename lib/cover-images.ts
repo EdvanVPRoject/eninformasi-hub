@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'red-dead-redemption-versi-remaster-buatan-fans-r-20261219': {
+    url: U('1605901309584-818e25960b8f'),
+    caption: "Pemandangan sinematik koboi berkuda dengan efek volumetric clouds beresolusi tinggi.",
+    source: 'Unsplash'
+  },
   'awas-penipuan-gpu-bekas-tambang-disulap-mulus-lo-20261219': {
     url: U('1518770660439-4636190af475'),
     caption: "Tangan teknisi memeriksa komponen chip VRAM kartu grafis kelas atas menggunakan senter khusus.",

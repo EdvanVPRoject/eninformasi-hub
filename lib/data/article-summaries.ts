@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "red-dead-redemption-versi-remaster-buatan-fans-r-20261219",
+    "title": "Red Dead Redemption Versi Remaster Buatan Fans Resmi Meluncur Setelah 3 Tahun Pengembangan",
+    "description": "Seorang modder berdedikasi tinggi merilis remaster komprehensif untuk Red Dead Redemption pertama setelah tiga tahun kerja keras, menghadirkan peningkatan grafis masif seperti volumetric clouds dan kecerdasan buatan NPC yang jauh lebih canggih.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-19T16:50:10.013Z",
+    "updatedDate": "2026-12-19T16:50:10.013Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Red Dead Redemption",
+      "Rockstar Games",
+      "Modding",
+      "Gaming",
+      "Remaster"
+    ],
+    "en": {
+      "title": "Fan-Made Red Dead Redemption Remaster Officially Launches After Three Years of Development",
+      "description": "A dedicated modder has released a comprehensive remaster for the original Red Dead Redemption after three years of hard work, bringing massive graphical enhancements such as volumetric clouds and much smarter NPC artificial intelligence."
+    }
+  },
+  {
     "slug": "awas-penipuan-gpu-bekas-tambang-disulap-mulus-lo-20261219",
     "title": "Awas Penipuan! GPU Bekas Tambang Disulap Mulus Lolos Uji FurMark, Kenali Modus Licik Ini",
     "description": "Investigasi mendalam mengungkap modus operandi sindikat pasar gelap yang memalsukan GPU bekas tambang kripto menjadi kartu grafis mulus lewat manipulasi VRAM dan flashing BIOS yang menipu software benchmark standar.",
