@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "nvidia-berlakukan-aturan-baru-yang-ketat-paksa-c-20261220",
+    "title": "Nvidia Berlakukan Aturan Baru yang Ketat, Paksa Cloud AI Lacak Peminjam GPU demi Cegah Penyelundupan Sanksi",
+    "description": "Langkah radikal Nvidia mewajibkan penyedia layanan cloud melacak penyewa infrastruktur AI secara mendetail untuk membendung akses ilegal dari pihak ketiga, termasuk risiko geopolitik dan keterlambatan pengiriman global.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Tinggi",
+    "pubDate": "2026-12-20T04:30:31.098Z",
+    "updatedDate": "2026-12-20T04:30:31.098Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Nvidia",
+      "Artificial Intelligence",
+      "Cloud Computing",
+      "GPU Tracking",
+      "Hardware Regulation"
+    ],
+    "en": {
+      "title": "Nvidia’s New Rules Force AI Clouds to Track Who Really Rents Their AI GPUs",
+      "description": "Nvidia implements strict regulations requiring cloud service providers to meticulously track the true identity of GPU renters to curb unauthorized access and compliance risks."
+    }
+  },
+  {
     "slug": "red-dead-redemption-versi-remaster-buatan-fans-r-20261219",
     "title": "Red Dead Redemption Versi Remaster Buatan Fans Resmi Meluncur Setelah 3 Tahun Pengembangan",
     "description": "Seorang modder berdedikasi tinggi merilis remaster komprehensif untuk Red Dead Redemption pertama setelah tiga tahun kerja keras, menghadirkan peningkatan grafis masif seperti volumetric clouds dan kecerdasan buatan NPC yang jauh lebih canggih.",

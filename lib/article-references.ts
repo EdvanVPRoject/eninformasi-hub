@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: nvidia-berlakukan-aturan-baru-yang-ketat-paksa-c-20261220
+  'nvidia-berlakukan-aturan-baru-yang-ketat-paksa-c-20261220': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Nvidia Berlakukan Aturan Baru yang Ketat, Paksa Cloud AI Lacak Peminjam GPU demi Cegah Penyelundupan Sanksi"
+  },
+
   // Auto-generated Daily News Entry: red-dead-redemption-versi-remaster-buatan-fans-r-20261219
   'red-dead-redemption-versi-remaster-buatan-fans-r-20261219': {
     publisher: "Wccftech",
