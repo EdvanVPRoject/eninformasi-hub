@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: tesla-kucurkan-dana-fantastis-8-miliar-untuk-rd--20261220
+  'tesla-kucurkan-dana-fantastis-8-miliar-untuk-rd--20261220': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jump-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Tesla Kucurkan Dana Fantastis $8 Miliar untuk R&D Terafab, Lonjakan Biaya Fabrikasi Chip Melonjak 167% Kurang dari Setahun"
+  },
+
   // Auto-generated Daily News Entry: nvidia-berlakukan-aturan-baru-yang-ketat-paksa-c-20261220
   'nvidia-berlakukan-aturan-baru-yang-ketat-paksa-c-20261220': {
     publisher: "Tom's Hardware",

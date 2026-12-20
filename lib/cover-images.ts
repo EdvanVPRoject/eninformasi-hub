@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'tesla-kucurkan-dana-fantastis-8-miliar-untuk-rd--20261220': {
+    url: U('1562408590-e32931084e23'),
+    caption: "Fasilitas pabrik semikonduktor raksasa Tesla dengan struktur arsitektur modular modern.",
+    source: 'Unsplash'
+  },
   'nvidia-berlakukan-aturan-baru-yang-ketat-paksa-c-20261220': {
     url: U('1612287230202-1ff1d85d1bdf'),
     caption: "Deretan server GPU Nvidia berkinerja tinggi menyala di dalam pusat data modern.",

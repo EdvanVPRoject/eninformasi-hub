@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "tesla-kucurkan-dana-fantastis-8-miliar-untuk-rd--20261220",
+    "title": "Tesla Kucurkan Dana Fantastis $8 Miliar untuk R&D Terafab, Lonjakan Biaya Fabrikasi Chip Melonjak 167% Kurang dari Setahun",
+    "description": "Tesla secara masif mempercepat ambisi semikonduktor mandirinya dengan melipatgandakan anggaran pembangunan fasilitas R&D Terafab hingga menyentuh angka $8 miliar, menciptakan kompleks riset chip terbesar di Amerika Serikat seluas 2 juta kaki persegi.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Lanjutan",
+    "pubDate": "2026-12-20T11:53:19.023Z",
+    "updatedDate": "2026-12-20T11:53:19.023Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Tesla",
+      "Terafab",
+      "Semiconductor",
+      "Hardware",
+      "AI Chips"
+    ],
+    "en": {
+      "title": "Tesla Pours $8 Billion Into R&D Terafab, Chip Fab Costs Surge 167% in Under Eight Months",
+      "description": "Tesla massively accelerates its proprietary semiconductor ambitions by scaling its Terafab R&D facility budget to $8 billion, creating a massive 2-million-square-foot research complex larger than America's largest chip facilities."
+    }
+  },
+  {
     "slug": "nvidia-berlakukan-aturan-baru-yang-ketat-paksa-c-20261220",
     "title": "Nvidia Berlakukan Aturan Baru yang Ketat, Paksa Cloud AI Lacak Peminjam GPU demi Cegah Penyelundupan Sanksi",
     "description": "Langkah radikal Nvidia mewajibkan penyedia layanan cloud melacak penyewa infrastruktur AI secara mendetail untuk membendung akses ilegal dari pihak ketiga, termasuk risiko geopolitik dan keterlambatan pengiriman global.",
