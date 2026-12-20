@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: terobosan-revolusioner-ai-peneliti-kembangkan-ll-20261220
+  'terobosan-revolusioner-ai-peneliti-kembangkan-ll-20261220': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Terobosan Revolusioner AI: Peneliti Kembangkan LLM Super Efisien yang Pangkas Konsumsi Energi 96% Tanpa GPU"
+  },
+
   // Auto-generated Daily News Entry: tesla-kucurkan-dana-fantastis-8-miliar-untuk-rd--20261220
   'tesla-kucurkan-dana-fantastis-8-miliar-untuk-rd--20261220': {
     publisher: "Tom's Hardware",

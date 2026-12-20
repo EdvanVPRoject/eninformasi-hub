@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "terobosan-revolusioner-ai-peneliti-kembangkan-ll-20261220",
+    "title": "Terobosan Revolusioner AI: Peneliti Kembangkan LLM Super Efisien yang Pangkas Konsumsi Energi 96% Tanpa GPU",
+    "description": "Sebuah tim peneliti berhasil mengembangkan Large Language Model yang sangat efisien, memangkas konsumsi daya hingga 96 persen dan hanya membutuhkan 2,5 watt untuk menghasilkan 100 kata per detik tanpa memerlukan GPU AI kelas berat.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Lanjutan",
+    "pubDate": "2026-12-20T17:05:39.726Z",
+    "updatedDate": "2026-12-20T17:05:39.726Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Artificial Intelligence",
+      "Large Language Models",
+      "Green Computing",
+      "Hardware Efficiency",
+      "Tom's Hardware"
+    ],
+    "en": {
+      "title": "Revolutionary AI Breakthrough: Researchers Develop Super-Efficient LLM That Cuts Energy Use by 96% Without GPUs",
+      "description": "A team of researchers has developed an ultra-efficient Large Language Model that slashes power consumption by 96 percent and requires only 2.5 watts to produce 100 words per second without needing heavy AI GPUs."
+    }
+  },
+  {
     "slug": "tesla-kucurkan-dana-fantastis-8-miliar-untuk-rd--20261220",
     "title": "Tesla Kucurkan Dana Fantastis $8 Miliar untuk R&D Terafab, Lonjakan Biaya Fabrikasi Chip Melonjak 167% Kurang dari Setahun",
     "description": "Tesla secara masif mempercepat ambisi semikonduktor mandirinya dengan melipatgandakan anggaran pembangunan fasilitas R&D Terafab hingga menyentuh angka $8 miliar, menciptakan kompleks riset chip terbesar di Amerika Serikat seluas 2 juta kaki persegi.",
