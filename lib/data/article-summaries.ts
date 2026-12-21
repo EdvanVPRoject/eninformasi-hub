@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "bencana-pemadaman-listrik-psu-pc-terbaru-ini-baw-20261221",
+    "title": "Bencana Pemadaman Listrik? PSU PC Terbaru Ini Bawa Baterai Bawaan untuk Jaga Sistem Tetap Menyala",
+    "description": "Inovasi mutakhir dari Tom's Hardware mengungkap PSU PC dengan baterai terintegrasi berkapasitas tinggi, mampu menjaga sistem tetap hidup saat blackout sekaligus mendayai port USB PD 65W untuk perangkat eksternal.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-21T04:56:40.540Z",
+    "updatedDate": "2026-12-21T04:56:40.540Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Power Supply",
+      "PC Hardware",
+      "Tom's Hardware",
+      "UPS Alternative",
+      "Tech Innovation"
+    ],
+    "en": {
+      "title": "Blackout Protection? New PC Power Supplies Feature Built-In Batteries to Keep Systems Running",
+      "description": "A groundbreaking innovation from Tom's Hardware introduces PC power supplies with integrated high-capacity batteries, keeping systems alive during blackouts while powering external devices via a 65W USB-PD port."
+    }
+  },
+  {
     "slug": "terobosan-revolusioner-ai-peneliti-kembangkan-ll-20261220",
     "title": "Terobosan Revolusioner AI: Peneliti Kembangkan LLM Super Efisien yang Pangkas Konsumsi Energi 96% Tanpa GPU",
     "description": "Sebuah tim peneliti berhasil mengembangkan Large Language Model yang sangat efisien, memangkas konsumsi daya hingga 96 persen dan hanya membutuhkan 2,5 watt untuk menghasilkan 100 kata per detik tanpa memerlukan GPU AI kelas berat.",

@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'bencana-pemadaman-listrik-psu-pc-terbaru-ini-baw-20261221': {
+    url: U('1677442136019-21780ecad995'),
+    caption: "Modul catu daya PC futuristik dengan indikator baterai LED digital dan sirkuit terintegrasi.",
+    source: 'Unsplash'
+  },
   'terobosan-revolusioner-ai-peneliti-kembangkan-ll-20261220': {
     url: U('1624705002806-5d72df19c3ad'),
     caption: "Diagram arsitektur sistem komputasi saraf hemat energi yang memproses data bahasa tanpa akselerator grafis.",

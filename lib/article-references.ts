@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: bencana-pemadaman-listrik-psu-pc-terbaru-ini-baw-20261221
+  'bencana-pemadaman-listrik-psu-pc-terbaru-ini-baw-20261221': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Bencana Pemadaman Listrik? PSU PC Terbaru Ini Bawa Baterai Bawaan untuk Jaga Sistem Tetap Menyala"
+  },
+
   // Auto-generated Daily News Entry: terobosan-revolusioner-ai-peneliti-kembangkan-ll-20261220
   'terobosan-revolusioner-ai-peneliti-kembangkan-ll-20261220': {
     publisher: "Tom's Hardware",
