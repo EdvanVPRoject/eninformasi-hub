@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "windows-berhasil-dijalankan-bare-metal-di-ps4-ta-20261221",
+    "title": "Windows Berhasil Dijalankan Bare-Metal di PS4 Tanpa Virtual Machine: Game GTA IV hingga Minecraft Tembus Status Playable",
+    "description": "Komunitas modding global mencatatkan rekor baru setelah berhasil menjalankan sistem operasi Windows secara native di konsol PlayStation 4 tanpa virtual machine atau lapisan kompatibilitas. Berkat modifikasi UEFI payload dan mikrokode AMD khusus, game seperti GTA IV dan Minecraft kini dapat dimainkan langsung di APU Jaguar.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-21T14:49:38.341Z",
+    "updatedDate": "2026-12-21T14:49:38.341Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "PlayStation 4",
+      "Windows",
+      "Modding",
+      "AMD APU",
+      "Homebrew"
+    ],
+    "en": {
+      "title": "Windows Runs Bare-Metal on PS4 Hardware Without Emulation: GTA IV and Minecraft Verified Playable",
+      "description": "The global console modding scene achieved a historic milestone as open-source tools enabled Microsoft Windows to run bare-metal on PlayStation 4 hardware without virtual machines. Powered by custom UEFI payloads and unreleased AMD microcode, PC titles like GTA IV and Minecraft are now fully playable on the Jaguar APU."
+    }
+  },
+  {
     "slug": "bencana-pemadaman-listrik-psu-pc-terbaru-ini-baw-20261221",
     "title": "Bencana Pemadaman Listrik? PSU PC Terbaru Ini Bawa Baterai Bawaan untuk Jaga Sistem Tetap Menyala",
     "description": "Inovasi mutakhir dari Tom's Hardware mengungkap PSU PC dengan baterai terintegrasi berkapasitas tinggi, mampu menjaga sistem tetap hidup saat blackout sekaligus mendayai port USB PD 65W untuk perangkat eksternal.",

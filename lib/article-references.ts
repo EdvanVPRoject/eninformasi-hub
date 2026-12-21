@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: windows-berhasil-dijalankan-bare-metal-di-ps4-ta-20261221
+  'windows-berhasil-dijalankan-bare-metal-di-ps4-ta-20261221': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/video-games/playstation/windows-now-runs-directly-on-ps4-hardware-thanks-to-open-source-tools-no-vm-or-compatibility-layer-needed-gta-iv-muse-dash-and-minecraft-playable-with-unreleased-amd-microcode",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Windows Berhasil Dijalankan Bare-Metal di PS4 Tanpa Virtual Machine: Game GTA IV hingga Minecraft Tembus Status Playable"
+  },
+
   // Auto-generated Daily News Entry: bencana-pemadaman-listrik-psu-pc-terbaru-ini-baw-20261221
   'bencana-pemadaman-listrik-psu-pc-terbaru-ini-baw-20261221': {
     publisher: "Tom's Hardware",
