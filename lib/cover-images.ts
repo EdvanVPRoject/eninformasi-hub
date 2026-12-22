@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'eksploit-gpuscope-ancaman-baru-yang-mengintip-da-20261222': {
+    url: U('1591488320449-011701bb6704'),
+    caption: "Visualisasi analisis spektrum aktivitas GPU yang menunjukkan jejak perilaku pengguna pada peramban web.",
+    source: 'Unsplash'
+  },
   'keajaiban-open-source-jalankan-deepseek-552b-par-20261222': {
     url: U('1606813907291-d86efa9b94db'),
     caption: "Tampilan motherboard kelas menengah dengan GPU terpasang dan SSD berperforma tinggi yang memproses model kecerdasan buatan.",

@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "eksploit-gpuscope-ancaman-baru-yang-mengintip-da-20261222",
+    "title": "Eksploit GPUScope: Ancaman Baru yang Mengintip Data Peramban Melalui Aktivitas GPU",
+    "description": "Sebuah celah keamanan kritis yang dikenal sebagai GPUScope ditemukan mampu mengintip aktivitas pengguna di Chrome dan Firefox dengan memanfaatkan jejak aktivitas GPU, mencapai akurasi hingga 90%. Penemuan ini memicu kekhawatiran besar mengenai privasi berbasis akselerasi perangkat keras di era komputasi modern.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-22T19:00:35.925Z",
+    "updatedDate": "2026-12-22T19:00:35.925Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Cybersecurity",
+      "GPU",
+      "Privacy",
+      "Browser",
+      "TechNews"
+    ],
+    "en": {
+      "title": "The GPUScope Exploit: A New Threat Spying on Browser Activity via GPU Traces",
+      "description": "A critical security vulnerability known as GPUScope has been discovered, capable of spying on user activity across Chrome and Firefox tabs by leveraging GPU behavior patterns with up to 90% accuracy. This discovery highlights growing concerns regarding hardware-accelerated privacy in modern computing."
+    }
+  },
+  {
     "slug": "keajaiban-open-source-jalankan-deepseek-552b-par-20261222",
     "title": "Keajaiban Open-Source: Jalankan DeepSeek 552B Parameter di RTX 3060 12GB Berkat Teknologi Streaming SSD",
     "description": "Sebuah terobosan open-source baru memungkinkan model AI raksasa DeepSeek dengan 552 miliar parameter berjalan pada GPU kelas menengah RTX 3060 12GB dengan melakukan streaming 80 persen data langsung dari SSD, mencapai kecepatan 6 token per detik.",

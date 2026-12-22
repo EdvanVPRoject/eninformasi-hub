@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: eksploit-gpuscope-ancaman-baru-yang-mengintip-da-20261222
+  'eksploit-gpuscope-ancaman-baru-yang-mengintip-da-20261222': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Eksploit GPUScope: Ancaman Baru yang Mengintip Data Peramban Melalui Aktivitas GPU"
+  },
+
   // Auto-generated Daily News Entry: keajaiban-open-source-jalankan-deepseek-552b-par-20261222
   'keajaiban-open-source-jalankan-deepseek-552b-par-20261222': {
     publisher: "Tom's Hardware",
