@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'keajaiban-open-source-jalankan-deepseek-552b-par-20261222': {
+    url: U('1606813907291-d86efa9b94db'),
+    caption: "Tampilan motherboard kelas menengah dengan GPU terpasang dan SSD berperforma tinggi yang memproses model kecerdasan buatan.",
+    source: 'Unsplash'
+  },
   'windows-berhasil-dijalankan-bare-metal-di-ps4-ta-20261221': {
     url: U('1591799264318-7e6ef8ddb7ea'),
     caption: "Konsol PlayStation 4 hitam di samping monitor yang menampilkan antarmuka desktop Windows aktif.",

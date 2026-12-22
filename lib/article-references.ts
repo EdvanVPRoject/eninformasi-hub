@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: keajaiban-open-source-jalankan-deepseek-552b-par-20261222
+  'keajaiban-open-source-jalankan-deepseek-552b-par-20261222': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Keajaiban Open-Source: Jalankan DeepSeek 552B Parameter di RTX 3060 12GB Berkat Teknologi Streaming SSD"
+  },
+
   // Auto-generated Daily News Entry: windows-berhasil-dijalankan-bare-metal-di-ps4-ta-20261221
   'windows-berhasil-dijalankan-bare-metal-di-ps4-ta-20261221': {
     publisher: "Tom's Hardware",

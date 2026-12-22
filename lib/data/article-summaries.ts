@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "keajaiban-open-source-jalankan-deepseek-552b-par-20261222",
+    "title": "Keajaiban Open-Source: Jalankan DeepSeek 552B Parameter di RTX 3060 12GB Berkat Teknologi Streaming SSD",
+    "description": "Sebuah terobosan open-source baru memungkinkan model AI raksasa DeepSeek dengan 552 miliar parameter berjalan pada GPU kelas menengah RTX 3060 12GB dengan melakukan streaming 80 persen data langsung dari SSD, mencapai kecepatan 6 token per detik.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Lanjutan",
+    "pubDate": "2026-12-22T06:14:09.976Z",
+    "updatedDate": "2026-12-22T06:14:09.976Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "DeepSeek",
+      "RTX 3060",
+      "Open-Source AI",
+      "SSD Streaming",
+      "Hardware Optimization"
+    ],
+    "en": {
+      "title": "Open-Source Magic: Running 552B-Parameter DeepSeek on an RTX 3060 12GB via SSD Streaming",
+      "description": "A new open-source breakthrough enables massive DeepSeek AI models with 552 billion parameters to run on a mid-range RTX 3060 12GB GPU by streaming 80 percent of data directly from an SSD, achieving 6 tokens per second."
+    }
+  },
+  {
     "slug": "windows-berhasil-dijalankan-bare-metal-di-ps4-ta-20261221",
     "title": "Windows Berhasil Dijalankan Bare-Metal di PS4 Tanpa Virtual Machine: Game GTA IV hingga Minecraft Tembus Status Playable",
     "description": "Komunitas modding global mencatatkan rekor baru setelah berhasil menjalankan sistem operasi Windows secara native di konsol PlayStation 4 tanpa virtual machine atau lapisan kompatibilitas. Berkat modifikasi UEFI payload dan mikrokode AMD khusus, game seperti GTA IV dan Minecraft kini dapat dimainkan langsung di APU Jaguar.",
