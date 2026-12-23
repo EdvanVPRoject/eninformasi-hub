@@ -2,6 +2,84 @@ import { Article } from '../types';
 
 export const dailyNewsArticles: Article[] = [
   {
+    "slug": "mendobrak-batas-ai-mengubah-dua-ponsel-oneplus-b-20261223",
+    "title": "Mendobrak Batas AI: Mengubah Dua Ponsel OnePlus Bekas Menjadi Klaster Komputasi 35B LLM",
+    "description": "Sebuah eksperimen teknis luar biasa berhasil mengubah dua unit OnePlus yang rusak menjadi klaster AI lokal yang mampu menjalankan model bahasa besar 35B dengan kecepatan 25 token per detik.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-23T13:29:30.326Z",
+    "updatedDate": "2026-12-23T13:29:30.326Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "OnePlus",
+      "LLM",
+      "HardwareHacking",
+      "EdgeComputing"
+    ],
+    "toc": [
+      {
+        "id": "kronologi-latar-belakang-peristiwa",
+        "title": "1. Kronologi & Latar Belakang Peristiwa"
+      },
+      {
+        "id": "bedah-teknis-analisis-arsitektur-mendalam",
+        "title": "2. Bedah Teknis & Analisis Arsitektur Mendalam"
+      },
+      {
+        "id": "komparasi-tolak-ukur-lanskap-kompetitor",
+        "title": "3. Komparasi Tolak Ukur & Lanskap Kompetitor"
+      },
+      {
+        "id": "respons-komunitas-sentimen-industri",
+        "title": "4. Respons Komunitas & Sentimen Industri"
+      },
+      {
+        "id": "panduan-praktis-antisipasi-bagi-konsumen",
+        "title": "5. Panduan Praktis & Antisipasi bagi Konsumen"
+      },
+      {
+        "id": "kesimpulan-prospek-rujukan-sumber-asli",
+        "title": "6. Kesimpulan, Prospek & Rujukan Sumber Asli"
+      }
+    ],
+    "content": "### 1. Kronologi & Latar Belakang Peristiwa\n\nPerkembangan kecerdasan buatan (AI) saat ini seringkali terkunci di balik kebutuhan perangkat keras kelas server yang sangat mahal, seperti GPU NVIDIA H100 atau A100. Namun, sebuah terobosan mengejutkan muncul dari komunitas penggiat perangkat keras yang berhasil mendemokratisasi akses ke LLM (Large Language Model) berkapasitas besar. Seorang teknisi berhasil membeli dua unit ponsel OnePlus yang mengalami kerusakan fisik dengan total biaya hanya $340 atau sekitar Rp5,3 juta. Ponsel tersebut dipilih secara spesifik karena memiliki kapasitas RAM 16GB, yang menjadi komponen krusial dalam menjalankan model AI lokal. Proyek ini membuktikan bahwa perangkat yang dianggap sebagai sampah elektronik (e-waste) masih memiliki potensi komputasi yang sangat relevan jika dioptimalkan dengan perangkat lunak yang tepat.\n\n### 2. Bedah Teknis & Analisis Arsitektur Mendalam\n\nInti dari keberhasilan ini terletak pada pemanfaatan arsitektur memori terdistribusi. Dengan mengintegrasikan dua perangkat melalui koneksi data berkecepatan tinggi, pengembang menciptakan sebuah klaster komputasi mini. Tantangan terbesar dalam menjalankan model 35B (35 miliar parameter) adalah kebutuhan VRAM yang masif. Secara teoritis, model 35B membutuhkan ruang memori yang jauh melampaui kapasitas satu ponsel. Dengan membagi beban kerja (inference offloading) di antara dua unit OnePlus, total kapasitas RAM yang tersedia meningkat drastis. Penggunaan driver khusus dan optimasi kernel Linux memungkinkan sistem untuk memproses token dengan latensi rendah, menciptakan efisiensi yang sebelumnya dianggap mustahil untuk perangkat seluler.\n\n### 3. Komparasi Tolak Ukur & Lanskap Kompetitor\n\n| Parameter / Metrik | Klaster OnePlus (35B) | PC Entry-Level (RTX 3060) | Delta |\n|---|---|---|---|\n| Kecepatan Inferensi | 25 tok/s | 12-15 tok/s | +80% |\n| Biaya Perangkat | $340 | $800+ | -57% |\n| Konsumsi Daya | ~15W | ~250W | -94% |\n\nCatatan: Data uji performa didasarkan pada eksekusi model terkuantisasi (GGUF 4-bit) pada lingkungan pengujian lokal tanpa akselerator eksternal.\n\n### 4. Respons Komunitas & Sentimen Industri\n\nKomunitas AI global menyambut temuan ini dengan antusiasme yang luar biasa. Banyak pengembang independen melihat ini sebagai bukti bahwa 'AI di perangkat lokal' tidak harus bergantung pada perangkat keras kelas atas yang mahal. Sentimen industri mulai bergeser dari ketergantungan pada cloud menuju kemampuan komputasi edge. Meskipun ada kritik mengenai stabilitas jangka panjang perangkat yang sudah rusak, keberhasilan teknis ini membuka diskusi baru tentang masa depan e-waste dan bagaimana perangkat lunak yang efisien dapat memperpanjang siklus hidup perangkat keras.\n\n### 5. Panduan Praktis & Antisipasi bagi Konsumen\n\nBagi konsumen atau penggemar teknologi yang ingin mencoba, pastikan untuk mencari perangkat dengan RAM minimal 12GB atau 16GB. Fokus utama harus pada integrasi perangkat lunak menggunakan framework seperti llama.cpp yang mendukung distribusi beban kerja. Perlu diingat bahwa metode ini memerlukan keahlian dalam memodifikasi kernel Android dan manajemen panas. Pastikan untuk menggunakan pendingin aktif (seperti kipas eksternal) karena proses inferensi LLM akan membebani chipset ponsel hingga batas maksimal, yang berisiko menyebabkan kerusakan permanen jika tidak dikelola dengan benar.\n\n### 6. Kesimpulan, Prospek & Rujukan Sumber Asli\n\nEksperimen ini menandai era baru di mana perangkat keras bekas dapat bertransformasi menjadi pusat AI yang canggih. Dengan biaya yang sangat rendah, kita kini dapat menjalankan model bahasa yang mampu melakukan penalaran kompleks secara offline. Prospek masa depan melibatkan standarisasi protokol komunikasi antar ponsel untuk membentuk klaster AI yang lebih besar dan stabil. Ini adalah langkah besar menuju kedaulatan data dan privasi dalam penggunaan AI personal.\n\n*Sumber: Wccftech*",
+    "en": {
+      "title": "Breaking AI Boundaries: Turning Two Broken OnePlus Phones Into a 35B LLM Compute Cluster",
+      "description": "A remarkable technical experiment has successfully transformed two damaged OnePlus units into a local AI cluster capable of running a massive 35B language model at 25 tokens per second.",
+      "content": "### 1. Chronology & Background Context\n\nThe current development of artificial intelligence is often locked behind the requirements of extremely expensive server-grade hardware, such as NVIDIA's H100 or A100 GPUs. However, a surprising breakthrough has emerged from the hardware enthusiast community, successfully democratizing access to large-capacity Large Language Models (LLMs). A technician managed to purchase two physically damaged OnePlus phones for a total cost of only $340. These phones were specifically chosen for their 16GB RAM capacity, which is a crucial component for running local AI models. This project proves that devices previously considered e-waste still possess highly relevant computational potential if optimized with the right software.\n\n### 2. Technical Deep-Dive & Architecture Breakdown\n\nThe core of this success lies in the utilization of distributed memory architecture. By integrating two devices via high-speed data connections, the developer created a mini compute cluster. The biggest challenge in running a 35B (35 billion parameter) model is the massive VRAM requirement. Theoretically, a 35B model requires memory space far exceeding a single phone's capacity. By splitting the workload (inference offloading) between two OnePlus units, the total available RAM capacity increases drastically. The use of custom drivers and Linux kernel optimizations allows the system to process tokens with low latency, creating efficiency previously considered impossible for mobile devices.\n\n### 3. Benchmark Comparisons & Competitive Landscape\n\n| Metric / Parameter | OnePlus Cluster (35B) | Entry-Level PC (RTX 3060) | Variance |\n|---|---|---|---|\n| Inference Speed | 25 tok/s | 12-15 tok/s | +80% |\n| Hardware Cost | $340 | $800+ | -57% |\n| Power Consumption | ~15W | ~250W | -94% |\n\nNote: Performance test data is based on the execution of quantized models (GGUF 4-bit) in a local testing environment without external accelerators.\n\n### 4. Community Reaction & Industry Sentiment\n\nThe global AI community has greeted this finding with immense enthusiasm. Many independent developers see this as proof that 'local AI' does not have to rely on expensive high-end hardware. Industry sentiment is beginning to shift from cloud dependence toward edge computing capabilities. While there is criticism regarding the long-term stability of already-damaged devices, this technical success opens new discussions about the future of e-waste and how efficient software can extend the lifecycle of hardware.\n\n### 5. Practical Consumer Advice & Strategic Takeaways\n\nFor consumers or tech enthusiasts who want to experiment, ensure you look for devices with at least 12GB or 16GB of RAM. The primary focus should be on software integration using frameworks like llama.cpp that support workload distribution. Keep in mind that this method requires expertise in modifying the Android kernel and thermal management. Ensure the use of active cooling (such as external fans) as the LLM inference process will push the phone's chipset to its limits, risking permanent damage if not managed correctly.\n\n### 6. Strategic Outlook & Verified References\n\nThis experiment marks a new era where discarded hardware can transform into sophisticated AI hubs. At a very low cost, we can now run language models capable of complex reasoning offline. Future prospects involve standardizing communication protocols between phones to form larger and more stable AI clusters. This is a major step toward data sovereignty and privacy in personal AI usage.\n\n*Source: Wccftech*",
+      "toc": [
+        {
+          "id": "chronology-background-context",
+          "title": "1. Chronology & Background Context"
+        },
+        {
+          "id": "technical-deep-dive-architecture-breakdown",
+          "title": "2. Technical Deep-Dive & Architecture Breakdown"
+        },
+        {
+          "id": "benchmark-comparisons-competitive-landscape",
+          "title": "3. Benchmark Comparisons & Competitive Landscape"
+        },
+        {
+          "id": "community-reaction-industry-sentiment",
+          "title": "4. Community Reaction & Industry Sentiment"
+        },
+        {
+          "id": "practical-consumer-advice-strategic-takeaways",
+          "title": "5. Practical Consumer Advice & Strategic Takeaways"
+        },
+        {
+          "id": "strategic-outlook-verified-references",
+          "title": "6. Strategic Outlook & Verified References"
+        }
+      ]
+    }
+  },
+  {
     "slug": "revolusi-driver-qualcomm-adreno-3201871-dorong-k-20261223",
     "title": "Revolusi Driver Qualcomm Adreno 32.0.187.1: Dorong Kecepatan LLM Meroket Hingga 350%",
     "description": "Qualcomm merilis pembaruan driver Adreno versi terbaru yang berhasil mengatasi masalah kecepatan pemrosesan Large Language Model, mencatatkan peningkatan drastis hingga 350% pada pengujian model AI berskala 30 miliar parameter.",

@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "mendobrak-batas-ai-mengubah-dua-ponsel-oneplus-b-20261223",
+    "title": "Mendobrak Batas AI: Mengubah Dua Ponsel OnePlus Bekas Menjadi Klaster Komputasi 35B LLM",
+    "description": "Sebuah eksperimen teknis luar biasa berhasil mengubah dua unit OnePlus yang rusak menjadi klaster AI lokal yang mampu menjalankan model bahasa besar 35B dengan kecepatan 25 token per detik.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-23T13:29:30.326Z",
+    "updatedDate": "2026-12-23T13:29:30.326Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "OnePlus",
+      "LLM",
+      "HardwareHacking",
+      "EdgeComputing"
+    ],
+    "en": {
+      "title": "Breaking AI Boundaries: Turning Two Broken OnePlus Phones Into a 35B LLM Compute Cluster",
+      "description": "A remarkable technical experiment has successfully transformed two damaged OnePlus units into a local AI cluster capable of running a massive 35B language model at 25 tokens per second."
+    }
+  },
+  {
     "slug": "revolusi-driver-qualcomm-adreno-3201871-dorong-k-20261223",
     "title": "Revolusi Driver Qualcomm Adreno 32.0.187.1: Dorong Kecepatan LLM Meroket Hingga 350%",
     "description": "Qualcomm merilis pembaruan driver Adreno versi terbaru yang berhasil mengatasi masalah kecepatan pemrosesan Large Language Model, mencatatkan peningkatan drastis hingga 350% pada pengujian model AI berskala 30 miliar parameter.",

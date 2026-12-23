@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'mendobrak-batas-ai-mengubah-dua-ponsel-oneplus-b-20261223': {
+    url: U('1639762681485-074b7f938ba0'),
+    caption: "Dua unit papan sirkuit ponsel pintar OnePlus yang dimodifikasi dengan sistem pendingin khusus.",
+    source: 'Unsplash'
+  },
   'revolusi-driver-qualcomm-adreno-3201871-dorong-k-20261223': {
     url: U('1555617981-dac3880eac6e'),
     caption: "Chipset seluler Qualcomm canggih memproses beban kerja kecerdasan buatan berat pada perangkat modern.",

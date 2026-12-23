@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: mendobrak-batas-ai-mengubah-dua-ponsel-oneplus-b-20261223
+  'mendobrak-batas-ai-mengubah-dua-ponsel-oneplus-b-20261223': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/two-broken-340-oneplus-phones-16gb-ram-can-run-35b-ai-model/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Mendobrak Batas AI: Mengubah Dua Ponsel OnePlus Bekas Menjadi Klaster Komputasi 35B LLM"
+  },
+
   // Auto-generated Daily News Entry: revolusi-driver-qualcomm-adreno-3201871-dorong-k-20261223
   'revolusi-driver-qualcomm-adreno-3201871-dorong-k-20261223': {
     publisher: "Wccftech",
