@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "revolusi-driver-qualcomm-adreno-3201871-dorong-k-20261223",
+    "title": "Revolusi Driver Qualcomm Adreno 32.0.187.1: Dorong Kecepatan LLM Meroket Hingga 350%",
+    "description": "Qualcomm merilis pembaruan driver Adreno versi terbaru yang berhasil mengatasi masalah kecepatan pemrosesan Large Language Model, mencatatkan peningkatan drastis hingga 350% pada pengujian model AI berskala 30 miliar parameter.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-23T05:35:52.094Z",
+    "updatedDate": "2026-12-23T05:35:52.094Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Qualcomm",
+      "Adreno",
+      "Artificial Intelligence",
+      "LLM",
+      "GPU Optimization"
+    ],
+    "en": {
+      "title": "Qualcomm Adreno Driver 32.0.187.1 Revolution: LLM Speeds Surge Up to 350%",
+      "description": "Qualcomm releases a major Adreno graphics driver update that successfully resolves LLM processing bottlenecks, recording a dramatic performance boost of up to 350% in 30-billion parameter AI model tests."
+    }
+  },
+  {
     "slug": "eksploit-gpuscope-ancaman-baru-yang-mengintip-da-20261222",
     "title": "Eksploit GPUScope: Ancaman Baru yang Mengintip Data Peramban Melalui Aktivitas GPU",
     "description": "Sebuah celah keamanan kritis yang dikenal sebagai GPUScope ditemukan mampu mengintip aktivitas pengguna di Chrome dan Firefox dengan memanfaatkan jejak aktivitas GPU, mencapai akurasi hingga 90%. Penemuan ini memicu kekhawatiran besar mengenai privasi berbasis akselerasi perangkat keras di era komputasi modern.",

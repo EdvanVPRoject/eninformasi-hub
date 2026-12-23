@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'revolusi-driver-qualcomm-adreno-3201871-dorong-k-20261223': {
+    url: U('1555617981-dac3880eac6e'),
+    caption: "Chipset seluler Qualcomm canggih memproses beban kerja kecerdasan buatan berat pada perangkat modern.",
+    source: 'Unsplash'
+  },
   'eksploit-gpuscope-ancaman-baru-yang-mengintip-da-20261222': {
     url: U('1591488320449-011701bb6704'),
     caption: "Visualisasi analisis spektrum aktivitas GPU yang menunjukkan jejak perilaku pengguna pada peramban web.",

@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: revolusi-driver-qualcomm-adreno-3201871-dorong-k-20261223
+  'revolusi-driver-qualcomm-adreno-3201871-dorong-k-20261223': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Revolusi Driver Qualcomm Adreno 32.0.187.1: Dorong Kecepatan LLM Meroket Hingga 350%"
+  },
+
   // Auto-generated Daily News Entry: eksploit-gpuscope-ancaman-baru-yang-mengintip-da-20261222
   'eksploit-gpuscope-ancaman-baru-yang-mengintip-da-20261222': {
     publisher: "Tom's Hardware",
