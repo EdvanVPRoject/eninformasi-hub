@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "fenomena-tsundere-ai-chatbot-155k-parameter-berj-20261224",
+    "title": "Fenomena Tsundere AI: Chatbot 155K-Parameter Berjalan di Kalkulator Casio",
+    "description": "Sebuah inovasi unik menggemparkan dunia teknologi saat seorang pengembang berhasil menjalankan model AI 'tsundere' secara native di kalkulator grafik Casio. Proyek ini mendobrak batasan komputasi perangkat keras lawas dengan menjalankan inferensi model 155K-parameter yang memiliki kepribadian unik.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-24T13:35:41.125Z",
+    "updatedDate": "2026-12-24T13:35:41.125Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "Casio",
+      "Chatbot",
+      "EmbeddedSystems",
+      "Innovation"
+    ],
+    "en": {
+      "title": "The Tsundere AI Phenomenon: 155K-Parameter Chatbot Runs on Casio Calculator",
+      "description": "A unique tech breakthrough as a developer successfully runs a 'tsundere' AI chatbot natively on a Casio graphing calculator. This project pushes the boundaries of hardware efficiency by deploying a 155K-parameter model that exhibits a quirky, rude personality."
+    }
+  },
+  {
     "slug": "mod-komunitas-noexcuse-gebrak-gpu-amd-rx-6000-70-20261224",
     "title": "Mod Komunitas 'NoExcuse' Gebrak GPU AMD RX 6000 & 7000 Lewat Fitur 6x ML Multi-Frame Generation dan Upscaling RX 9000",
     "description": "Sebuah modifikasi buatan komunitas bernama NoExcuse sukses menghadirkan fitur canggih 6x machine learning multi-frame generation serta upscaling dari seri RX 9000 ke kartu grafis lawas AMD Radeon RX 6000 dan RX 7000.",

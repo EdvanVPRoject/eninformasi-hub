@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'fenomena-tsundere-ai-chatbot-155k-parameter-berj-20261224': {
+    url: U('1581092160607-ee22621dd758'),
+    caption: "Tampilan layar monokrom kalkulator Casio menampilkan respons teks AI dengan karakter bergaya anime.",
+    source: 'Unsplash'
+  },
   'mod-komunitas-noexcuse-gebrak-gpu-amd-rx-6000-70-20261224': {
     url: U('1538481199705-c710c4e965fc'),
     caption: "Tampilan motherboard komputer kelas atas dengan kartu grafis terpasang aktif menyala",

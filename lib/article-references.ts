@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: fenomena-tsundere-ai-chatbot-155k-parameter-berj-20261224
+  'fenomena-tsundere-ai-chatbot-155k-parameter-berj-20261224': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Fenomena Tsundere AI: Chatbot 155K-Parameter Berjalan di Kalkulator Casio"
+  },
+
   // Auto-generated Daily News Entry: mod-komunitas-noexcuse-gebrak-gpu-amd-rx-6000-70-20261224
   'mod-komunitas-noexcuse-gebrak-gpu-amd-rx-6000-70-20261224': {
     publisher: "Tom's Hardware",
