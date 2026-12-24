@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "mod-komunitas-noexcuse-gebrak-gpu-amd-rx-6000-70-20261224",
+    "title": "Mod Komunitas 'NoExcuse' Gebrak GPU AMD RX 6000 & 7000 Lewat Fitur 6x ML Multi-Frame Generation dan Upscaling RX 9000",
+    "description": "Sebuah modifikasi buatan komunitas bernama NoExcuse sukses menghadirkan fitur canggih 6x machine learning multi-frame generation serta upscaling dari seri RX 9000 ke kartu grafis lawas AMD Radeon RX 6000 dan RX 7000.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Mahir",
+    "pubDate": "2026-12-24T05:39:34.952Z",
+    "updatedDate": "2026-12-24T05:39:34.952Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AMD",
+      "Radeon",
+      "NoExcuse",
+      "Frame Generation",
+      "GPU Mod"
+    ],
+    "en": {
+      "title": "Community-Made 'NoExcuse' Mod Brings 6x ML Multi-Frame Generation and RX 9000 Upscaling to AMD RX 6000 and 7000 GPUs",
+      "description": "A community-driven software modification called NoExcuse successfully introduces advanced 6x machine learning multi-frame generation and RX 9000-class upscaling to older AMD Radeon RX 6000 and RX 7000 graphics cards."
+    }
+  },
+  {
     "slug": "mendobrak-batas-ai-mengubah-dua-ponsel-oneplus-b-20261223",
     "title": "Mendobrak Batas AI: Mengubah Dua Ponsel OnePlus Bekas Menjadi Klaster Komputasi 35B LLM",
     "description": "Sebuah eksperimen teknis luar biasa berhasil mengubah dua unit OnePlus yang rusak menjadi klaster AI lokal yang mampu menjalankan model bahasa besar 35B dengan kecepatan 25 token per detik.",

@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: mod-komunitas-noexcuse-gebrak-gpu-amd-rx-6000-70-20261224
+  'mod-komunitas-noexcuse-gebrak-gpu-amd-rx-6000-70-20261224': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpu-works-on-rx-9000-cards-too",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Mod Komunitas 'NoExcuse' Gebrak GPU AMD RX 6000 & 7000 Lewat Fitur 6x ML Multi-Frame Generation dan Upscaling RX 9000"
+  },
+
   // Auto-generated Daily News Entry: mendobrak-batas-ai-mengubah-dua-ponsel-oneplus-b-20261223
   'mendobrak-batas-ai-mengubah-dua-ponsel-oneplus-b-20261223': {
     publisher: "Wccftech",

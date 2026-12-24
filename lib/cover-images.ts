@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'mod-komunitas-noexcuse-gebrak-gpu-amd-rx-6000-70-20261224': {
+    url: U('1538481199705-c710c4e965fc'),
+    caption: "Tampilan motherboard komputer kelas atas dengan kartu grafis terpasang aktif menyala",
+    source: 'Unsplash'
+  },
   'mendobrak-batas-ai-mengubah-dua-ponsel-oneplus-b-20261223': {
     url: U('1639762681485-074b7f938ba0'),
     caption: "Dua unit papan sirkuit ponsel pintar OnePlus yang dimodifikasi dengan sistem pendingin khusus.",
