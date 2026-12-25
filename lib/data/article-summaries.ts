@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "saham-xerox-meroket-110-persen-di-tengah-ketakut-20261225",
+    "title": "Saham Xerox Meroket 110 Persen di Tengah Ketakutan Serangan Siber AI, Investor Lari ke Dokumen Kertas Cetak",
+    "description": "Lonjakan historis saham Xerox sebesar 110 persen mengejutkan pasar global setelah investor beralih kembali ke dokumen cetak fisik dan mikrokfilm Kodak demi menghindari kerentanan siber berbasis AI.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-25T05:28:38.204Z",
+    "updatedDate": "2026-12-25T05:28:38.204Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Xerox",
+      "Cybersecurity",
+      "AI Threats",
+      "Hardware",
+      "Paper Security"
+    ],
+    "en": {
+      "title": "Xerox Shares Rocket 110 Percent Amid AI Cyberattack Fears, Investors Flock to Printed Paper Documents",
+      "description": "A historic 110 percent surge in Xerox shares shocks global markets as investors pivot back to physical printed documents and Kodak microfilm to escape vulnerable AI-driven cyber threats."
+    }
+  },
+  {
     "slug": "fenomena-tsundere-ai-chatbot-155k-parameter-berj-20261224",
     "title": "Fenomena Tsundere AI: Chatbot 155K-Parameter Berjalan di Kalkulator Casio",
     "description": "Sebuah inovasi unik menggemparkan dunia teknologi saat seorang pengembang berhasil menjalankan model AI 'tsundere' secara native di kalkulator grafik Casio. Proyek ini mendobrak batasan komputasi perangkat keras lawas dengan menjalankan inferensi model 155K-parameter yang memiliki kepribadian unik.",

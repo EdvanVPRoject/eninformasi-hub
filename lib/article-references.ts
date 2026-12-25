@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: saham-xerox-meroket-110-persen-di-tengah-ketakut-20261225
+  'saham-xerox-meroket-110-persen-di-tengah-ketakut-20261225': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Saham Xerox Meroket 110 Persen di Tengah Ketakutan Serangan Siber AI, Investor Lari ke Dokumen Kertas Cetak"
+  },
+
   // Auto-generated Daily News Entry: fenomena-tsundere-ai-chatbot-155k-parameter-berj-20261224
   'fenomena-tsundere-ai-chatbot-155k-parameter-berj-20261224': {
     publisher: "Tom's Hardware",

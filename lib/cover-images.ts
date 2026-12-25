@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'saham-xerox-meroket-110-persen-di-tengah-ketakut-20261225': {
+    url: U('1526374965328-7f61d4dc18c5'),
+    caption: "Tumpukan dokumen kertas cetak berserakan di samping printer laser modern perusahaan.",
+    source: 'Unsplash'
+  },
   'fenomena-tsundere-ai-chatbot-155k-parameter-berj-20261224': {
     url: U('1581092160607-ee22621dd758'),
     caption: "Tampilan layar monokrom kalkulator Casio menampilkan respons teks AI dengan karakter bergaya anime.",
