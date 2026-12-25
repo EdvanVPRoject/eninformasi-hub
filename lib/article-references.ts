@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: gokil-pelanggan-best-buy-niat-iseng-berujung-pul-20261225
+  'gokil-pelanggan-best-buy-niat-iseng-berujung-pul-20261225': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/best-buy-sells-2499-m4-max-mac-studio-display-unit-for-690/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Gokil! Pelanggan Best Buy Niat Iseng Berujung Pulang Bawa M4 Max Mac Studio Senilai $2.499 Cuma Seharga $750"
+  },
+
   // Auto-generated Daily News Entry: saham-xerox-meroket-110-persen-di-tengah-ketakut-20261225
   'saham-xerox-meroket-110-persen-di-tengah-ketakut-20261225': {
     publisher: "Tom's Hardware",

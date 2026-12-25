@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'gokil-pelanggan-best-buy-niat-iseng-berujung-pul-20261225': {
+    url: U('1620712943543-bcc4688e7485'),
+    caption: "Unit display komputer desktop Mac Studio minimalis di atas meja pameran ritel modern.",
+    source: 'Unsplash'
+  },
   'saham-xerox-meroket-110-persen-di-tengah-ketakut-20261225': {
     url: U('1526374965328-7f61d4dc18c5'),
     caption: "Tumpukan dokumen kertas cetak berserakan di samping printer laser modern perusahaan.",

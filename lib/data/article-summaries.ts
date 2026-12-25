@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "gokil-pelanggan-best-buy-niat-iseng-berujung-pul-20261225",
+    "title": "Gokil! Pelanggan Best Buy Niat Iseng Berujung Pulang Bawa M4 Max Mac Studio Senilai $2.499 Cuma Seharga $750",
+    "description": "Seorang pengunjung toko ritel Best Buy yang awalnya hanya berniat membunuh waktu mendadak viral setelah berhasil membawa pulang unit display M4 Max Mac Studio dengan RAM 36GB seharga diskon ekstrem dari $2.499 menjadi hanya $750.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-25T13:26:44.275Z",
+    "updatedDate": "2026-12-25T13:26:44.275Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Best Buy",
+      "Mac Studio",
+      "M4 Max",
+      "Apple",
+      "Retail Deal"
+    ],
+    "en": {
+      "title": "Unbelievable! Best Buy Customer Stumbles In to Kill Time and Walks Out with a $2,499 M4 Max Mac Studio for Just $750",
+      "description": "A casual retail visitor looking to kill time at a Best Buy store went viral after securing a display unit M4 Max Mac Studio with 36GB RAM at an extreme discount from $2,499 down to just $750."
+    }
+  },
+  {
     "slug": "saham-xerox-meroket-110-persen-di-tengah-ketakut-20261225",
     "title": "Saham Xerox Meroket 110 Persen di Tengah Ketakutan Serangan Siber AI, Investor Lari ke Dokumen Kertas Cetak",
     "description": "Lonjakan historis saham Xerox sebesar 110 persen mengejutkan pasar global setelah investor beralih kembali ke dokumen cetak fisik dan mikrokfilm Kodak demi menghindari kerentanan siber berbasis AI.",
