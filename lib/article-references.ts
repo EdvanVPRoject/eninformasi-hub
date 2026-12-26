@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: geger-streamer-sukses-kloning-game-indie-belum-r-20261226
+  'geger-streamer-sukses-kloning-game-indie-belum-r-20261226': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Geger! Streamer Sukses Kloning Game Indie Belum Rilis Pakai Claude Hanya dalam 20 Menit, Picu Ketakutan Massal Industri"
+  },
+
   // Auto-generated Daily News Entry: gokil-pelanggan-best-buy-niat-iseng-berujung-pul-20261225
   'gokil-pelanggan-best-buy-niat-iseng-berujung-pul-20261225': {
     publisher: "Wccftech",

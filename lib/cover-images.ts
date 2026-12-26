@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'geger-streamer-sukses-kloning-game-indie-belum-r-20261226': {
+    url: U('1618005182384-a83a8bd57fbe'),
+    caption: "Tampilan layar kode pemrograman kecerdasan buatan dan antarmuka game indie yang sedang direplikasi.",
+    source: 'Unsplash'
+  },
   'gokil-pelanggan-best-buy-niat-iseng-berujung-pul-20261225': {
     url: U('1620712943543-bcc4688e7485'),
     caption: "Unit display komputer desktop Mac Studio minimalis di atas meja pameran ritel modern.",

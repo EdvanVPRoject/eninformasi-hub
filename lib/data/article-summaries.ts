@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "geger-streamer-sukses-kloning-game-indie-belum-r-20261226",
+    "title": "Geger! Streamer Sukses Kloning Game Indie Belum Rilis Pakai Claude Hanya dalam 20 Menit, Picu Ketakutan Massal Industri",
+    "description": "Seorang streamer berhasil menduplikasi game indie yang belum dirilis menggunakan AI Claude dalam waktu 20 menit saja, memicu gelombang kecaman massal dan kekhawatiran mendalam para pengembang independen terhadap maraknya aksi pembajakan kode berbasis kecerdasan buatan.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-26T05:24:50.189Z",
+    "updatedDate": "2026-12-26T05:24:50.189Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "Claude",
+      "Indie Game",
+      "Streamer",
+      "Developer"
+    ],
+    "en": {
+      "title": "Shocking! Streamer Successfully Clones Unreleased Indie Game Using Claude in Just 20 Minutes, Sparks Massive Industry Backlash",
+      "description": "A streamer has successfully duplicated an unreleased indie game using Claude AI in a mere 20 minutes, sparking widespread outrage and deep concerns among independent developers regarding the rise of AI-powered code piracy."
+    }
+  },
+  {
     "slug": "gokil-pelanggan-best-buy-niat-iseng-berujung-pul-20261225",
     "title": "Gokil! Pelanggan Best Buy Niat Iseng Berujung Pulang Bawa M4 Max Mac Studio Senilai $2.499 Cuma Seharga $750",
     "description": "Seorang pengunjung toko ritel Best Buy yang awalnya hanya berniat membunuh waktu mendadak viral setelah berhasil membawa pulang unit display M4 Max Mac Studio dengan RAM 36GB seharga diskon ekstrem dari $2.499 menjadi hanya $750.",
