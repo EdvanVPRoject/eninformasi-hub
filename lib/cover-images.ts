@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'gokil-modifikasi-pc-gta-6-pangkas-waktu-muat-gam-20261226': {
+    url: U('1605901309584-818e25960b8f'),
+    caption: "Tangkapan layar antarmuka peluncur kustom menampilkan percepatan waktu muat game PC tingkat lanjut.",
+    source: 'Unsplash'
+  },
   'geger-streamer-sukses-kloning-game-indie-belum-r-20261226': {
     url: U('1618005182384-a83a8bd57fbe'),
     caption: "Tampilan layar kode pemrograman kecerdasan buatan dan antarmuka game indie yang sedang direplikasi.",

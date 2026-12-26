@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: gokil-modifikasi-pc-gta-6-pangkas-waktu-muat-gam-20261226
+  'gokil-modifikasi-pc-gta-6-pangkas-waktu-muat-gam-20261226': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Gokil! Modifikasi PC GTA 6 Pangkas Waktu Muat Game hingga 67 Persen Lewat Peluncur Baru"
+  },
+
   // Auto-generated Daily News Entry: geger-streamer-sukses-kloning-game-indie-belum-r-20261226
   'geger-streamer-sukses-kloning-game-indie-belum-r-20261226': {
     publisher: "Tom's Hardware",

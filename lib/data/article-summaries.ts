@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "gokil-modifikasi-pc-gta-6-pangkas-waktu-muat-gam-20261226",
+    "title": "Gokil! Modifikasi PC GTA 6 Pangkas Waktu Muat Game hingga 67 Persen Lewat Peluncur Baru",
+    "description": "Komunitas modifikasi PC kembali membuat gebrakan besar dengan merilis pembaruan modifikasi GTA 6 yang mampu memangkas waktu pemuatan game secara drastis dari 38,3 detik menjadi hanya 12,5 detik saja.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-26T12:44:58.087Z",
+    "updatedDate": "2026-12-26T12:44:58.087Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "GTA 6",
+      "PC Gaming",
+      "Modifikasi Game",
+      "Tom's Hardware",
+      "Gaming Performance"
+    ],
+    "en": {
+      "title": "Massive Boost! GTA 6 PC Mod Slashes Load Times by 67 Percent via New Custom Launchers",
+      "description": "The PC modding community has delivered a massive breakthrough with a new update that slashes GTA 6 loading times from 38.3 seconds down to just 12.5 seconds."
+    }
+  },
+  {
     "slug": "geger-streamer-sukses-kloning-game-indie-belum-r-20261226",
     "title": "Geger! Streamer Sukses Kloning Game Indie Belum Rilis Pakai Claude Hanya dalam 20 Menit, Picu Ketakutan Massal Industri",
     "description": "Seorang streamer berhasil menduplikasi game indie yang belum dirilis menggunakan AI Claude dalam waktu 20 menit saja, memicu gelombang kecaman massal dan kekhawatiran mendalam para pengembang independen terhadap maraknya aksi pembajakan kode berbasis kecerdasan buatan.",
