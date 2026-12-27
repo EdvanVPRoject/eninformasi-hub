@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: gokil-kecerdasan-buatan-minimax-asal-tiongkok-ra-20261227
+  'gokil-kecerdasan-buatan-minimax-asal-tiongkok-ra-20261227': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-786-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Gokil! Kecerdasan Buatan Minimax Asal Tiongkok Rancang Akselerator AI 55nm Lewat Software Lokal"
+  },
+
   // Auto-generated Daily News Entry: terobosan-npu-snapdragon-pangkas-beban-cpu-hingg-20261227
   'terobosan-npu-snapdragon-pangkas-beban-cpu-hingg-20261227': {
     publisher: "Wccftech",

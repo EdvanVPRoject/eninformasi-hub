@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "gokil-kecerdasan-buatan-minimax-asal-tiongkok-ra-20261227",
+    "title": "Gokil! Kecerdasan Buatan Minimax Asal Tiongkok Rancang Akselerator AI 55nm Lewat Software Lokal",
+    "description": "Model AI asal Tiongkok, MiniMax, sukses merancang akselerator AI 55nm menggunakan perangkat lunak chip buatan domestik dengan klaim efisiensi energi yang luar biasa tinggi dibandingkan produk Nvidia.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Lanjutan",
+    "pubDate": "2026-12-27T12:56:08.079Z",
+    "updatedDate": "2026-12-27T12:56:08.079Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "MiniMax",
+      "AI Accelerator",
+      "Semiconductors",
+      "Tiongkok",
+      "Hardware AI"
+    ],
+    "en": {
+      "title": "Chinese MiniMax AI Model Designs 55nm AI Accelerator Using Domestically-Made Chip Software",
+      "description": "Chinese AI model MiniMax successfully designed a 55nm AI accelerator utilizing indigenous chip design software, claiming massive energy efficiency gains over standard hardware."
+    }
+  },
+  {
     "slug": "terobosan-npu-snapdragon-pangkas-beban-cpu-hingg-20261227",
     "title": "Terobosan NPU Snapdragon: Pangkas Beban CPU hingga 21 Persen untuk Jalankan Model AI Lokal",
     "description": "Integrasi Neural Processing Unit (NPU) pada System-on-Chip (SoC) Snapdragon membuktikan efisiensi luar biasa dalam menjalankan model kecerdasan buatan lokal, menurunkan utilisasi CPU secara masif sambil mempertahankan kecepatan pemrosesan token.",

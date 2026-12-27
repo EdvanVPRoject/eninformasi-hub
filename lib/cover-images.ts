@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'gokil-kecerdasan-buatan-minimax-asal-tiongkok-ra-20261227': {
+    url: U('1562408590-e32931084e23'),
+    caption: "Tampak dekat papan silikon akselerator AI dengan jalur sirkuit tercetak presisi tinggi di lab.",
+    source: 'Unsplash'
+  },
   'terobosan-npu-snapdragon-pangkas-beban-cpu-hingg-20261227': {
     url: U('1518770660439-4636190af475'),
     caption: "Chip silikon Snapdragon dengan akselerator NPU khusus terpasang pada motherboard modern.",
