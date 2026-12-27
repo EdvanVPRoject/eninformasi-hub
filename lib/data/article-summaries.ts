@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "terobosan-npu-snapdragon-pangkas-beban-cpu-hingg-20261227",
+    "title": "Terobosan NPU Snapdragon: Pangkas Beban CPU hingga 21 Persen untuk Jalankan Model AI Lokal",
+    "description": "Integrasi Neural Processing Unit (NPU) pada System-on-Chip (SoC) Snapdragon membuktikan efisiensi luar biasa dalam menjalankan model kecerdasan buatan lokal, menurunkan utilisasi CPU secara masif sambil mempertahankan kecepatan pemrosesan token.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-27T05:11:33.429Z",
+    "updatedDate": "2026-12-27T05:11:33.429Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Snapdragon",
+      "NPU",
+      "AI Lokal",
+      "Hardware",
+      "Wccftech"
+    ],
+    "en": {
+      "title": "Snapdragon NPU Breakthrough: Slashes CPU Load by Up to 21 Percent for Local AI Models",
+      "description": "The integration of Neural Processing Units (NPUs) on Snapdragon SoCs proves exceptional efficiency in running local artificial intelligence models, massively lowering CPU utilization while maintaining token processing speeds."
+    }
+  },
+  {
     "slug": "gokil-modifikasi-pc-gta-6-pangkas-waktu-muat-gam-20261226",
     "title": "Gokil! Modifikasi PC GTA 6 Pangkas Waktu Muat Game hingga 67 Persen Lewat Peluncur Baru",
     "description": "Komunitas modifikasi PC kembali membuat gebrakan besar dengan merilis pembaruan modifikasi GTA 6 yang mampu memangkas waktu pemuatan game secara drastis dari 38,3 detik menjadi hanya 12,5 detik saja.",

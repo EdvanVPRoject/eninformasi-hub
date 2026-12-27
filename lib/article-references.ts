@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: terobosan-npu-snapdragon-pangkas-beban-cpu-hingg-20261227
+  'terobosan-npu-snapdragon-pangkas-beban-cpu-hingg-20261227': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Terobosan NPU Snapdragon: Pangkas Beban CPU hingga 21 Persen untuk Jalankan Model AI Lokal"
+  },
+
   // Auto-generated Daily News Entry: gokil-modifikasi-pc-gta-6-pangkas-waktu-muat-gam-20261226
   'gokil-modifikasi-pc-gta-6-pangkas-waktu-muat-gam-20261226': {
     publisher: "Tom's Hardware",

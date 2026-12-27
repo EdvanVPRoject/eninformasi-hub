@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'terobosan-npu-snapdragon-pangkas-beban-cpu-hingg-20261227': {
+    url: U('1518770660439-4636190af475'),
+    caption: "Chip silikon Snapdragon dengan akselerator NPU khusus terpasang pada motherboard modern.",
+    source: 'Unsplash'
+  },
   'gokil-modifikasi-pc-gta-6-pangkas-waktu-muat-gam-20261226': {
     url: U('1605901309584-818e25960b8f'),
     caption: "Tangkapan layar antarmuka peluncur kustom menampilkan percepatan waktu muat game PC tingkat lanjut.",
