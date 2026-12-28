@@ -20,6 +20,31 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "gokil-fallout-4-berhasil-didekompilasi-dan-berja-20261228",
+    "title": "Gokil! Fallout 4 Berhasil Didekompilasi dan Berjalan 2 Kali Lebih Cepat dengan Peningkatan Grafis Ekstrem DX12",
+    "description": "Komunitas modding gaming kembali dikejutkan dengan keberhasilan dekompilasi total Fallout 4 hanya dalam hitungan hari. Modder kini berhasil menghadirkan peningkatan performa hingga dua kali lipat disertai dukungan penuh DirectX 12, DLSS, Ray Tracing, dan HDR10.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Lanjutan",
+    "pubDate": "2026-12-28T05:43:00.460Z",
+    "updatedDate": "2026-12-28T05:43:00.460Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Fallout 4",
+      "Modding",
+      "DirectX 12",
+      "DLSS",
+      "Ray Tracing",
+      "PC Gaming"
+    ],
+    "en": {
+      "title": "Incredible! Fallout 4 Fully Decompiled and Running 2X Faster With Extreme DX12, DLSS, and Ray Tracing Upgrades",
+      "description": "The PC gaming modding community has been stunned by the complete deconstruction and de-compilation of Fallout 4 in just a matter of days, unlocking massive performance gains, DirectX 12 support, DLSS, and Ray Tracing."
+    }
+  },
+  {
     "slug": "gokil-kecerdasan-buatan-minimax-asal-tiongkok-ra-20261227",
     "title": "Gokil! Kecerdasan Buatan Minimax Asal Tiongkok Rancang Akselerator AI 55nm Lewat Software Lokal",
     "description": "Model AI asal Tiongkok, MiniMax, sukses merancang akselerator AI 55nm menggunakan perangkat lunak chip buatan domestik dengan klaim efisiensi energi yang luar biasa tinggi dibandingkan produk Nvidia.",

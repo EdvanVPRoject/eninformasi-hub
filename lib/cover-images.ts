@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'gokil-fallout-4-berhasil-didekompilasi-dan-berja-20261228': {
+    url: U('1587202372775-e229f172b9d7'),
+    caption: "Tampilan antarmuka game Fallout 4 berjalan dengan efek ray tracing dan pencahayaan dinamis modern.",
+    source: 'Unsplash'
+  },
   'gokil-kecerdasan-buatan-minimax-asal-tiongkok-ra-20261227': {
     url: U('1562408590-e32931084e23'),
     caption: "Tampak dekat papan silikon akselerator AI dengan jalur sirkuit tercetak presisi tinggi di lab.",

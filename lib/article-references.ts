@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: gokil-fallout-4-berhasil-didekompilasi-dan-berja-20261228
+  'gokil-fallout-4-berhasil-didekompilasi-dan-berja-20261228': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/fallout-4-decompiled-dx12-dlss-ray-tracing-hdr10/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Gokil! Fallout 4 Berhasil Didekompilasi dan Berjalan 2 Kali Lebih Cepat dengan Peningkatan Grafis Ekstrem DX12"
+  },
+
   // Auto-generated Daily News Entry: gokil-kecerdasan-buatan-minimax-asal-tiongkok-ra-20261227
   'gokil-kecerdasan-buatan-minimax-asal-tiongkok-ra-20261227': {
     publisher: "Tom's Hardware",
