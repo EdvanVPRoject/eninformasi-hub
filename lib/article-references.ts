@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: revolusi-komputasi-gpu-nvidia-rtx-3090-mampu-kom-20261228
+  'revolusi-komputasi-gpu-nvidia-rtx-3090-mampu-kom-20261228': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Revolusi Komputasi: GPU NVIDIA RTX 3090 Mampu Kompilasi Kernel Linux 49x Lebih Cepat dari CPU EPYC"
+  },
+
   // Auto-generated Daily News Entry: gokil-fallout-4-berhasil-didekompilasi-dan-berja-20261228
   'gokil-fallout-4-berhasil-didekompilasi-dan-berja-20261228': {
     publisher: "Wccftech",

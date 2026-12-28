@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "revolusi-komputasi-gpu-nvidia-rtx-3090-mampu-kom-20261228",
+    "title": "Revolusi Komputasi: GPU NVIDIA RTX 3090 Mampu Kompilasi Kernel Linux 49x Lebih Cepat dari CPU EPYC",
+    "description": "Sebuah terobosan mengejutkan dalam dunia komputasi performa tinggi menunjukkan bahwa GPU gaming mampu melampaui kemampuan prosesor server dalam tugas kompilasi kode kernel Linux yang masif.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-28T16:01:47.795Z",
+    "updatedDate": "2026-12-28T16:01:47.795Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "NVIDIA",
+      "Linux",
+      "RTX3090",
+      "Hardware",
+      "Compiler"
+    ],
+    "en": {
+      "title": "Computing Revolution: NVIDIA RTX 3090 Compiles Linux Kernel 49x Faster Than EPYC CPUs",
+      "description": "A shocking breakthrough in high-performance computing reveals that gaming GPUs can outperform enterprise server processors in massive Linux kernel compilation tasks."
+    }
+  },
+  {
     "slug": "gokil-fallout-4-berhasil-didekompilasi-dan-berja-20261228",
     "title": "Gokil! Fallout 4 Berhasil Didekompilasi dan Berjalan 2 Kali Lebih Cepat dengan Peningkatan Grafis Ekstrem DX12",
     "description": "Komunitas modding gaming kembali dikejutkan dengan keberhasilan dekompilasi total Fallout 4 hanya dalam hitungan hari. Modder kini berhasil menghadirkan peningkatan performa hingga dua kali lipat disertai dukungan penuh DirectX 12, DLSS, Ray Tracing, dan HDR10.",

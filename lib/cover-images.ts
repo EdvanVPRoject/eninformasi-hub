@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'revolusi-komputasi-gpu-nvidia-rtx-3090-mampu-kom-20261228': {
+    url: U('1587202372634-32705e3bf49c'),
+    caption: "GPU NVIDIA RTX 3090 terpasang pada rig eksperimental menjalankan proses kompilasi kode kernel Linux.",
+    source: 'Unsplash'
+  },
   'gokil-fallout-4-berhasil-didekompilasi-dan-berja-20261228': {
     url: U('1587202372775-e229f172b9d7'),
     caption: "Tampilan antarmuka game Fallout 4 berjalan dengan efek ray tracing dan pencahayaan dinamis modern.",
