@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "terobosan-homebrew-nintendo-switch-2-mampukah-me-20261229",
+    "title": "Terobosan Homebrew Nintendo Switch 2: Mampukah Menjalankan Game PC Secara Native?",
+    "description": "Dunia gaming digemparkan oleh laporan munculnya proyek homebrew untuk konsol Nintendo Switch 2 yang diklaim mampu menjalankan game PC berbasis x86 melalui layer translasi Linux.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-29T06:42:47.717Z",
+    "updatedDate": "2026-12-29T06:42:47.717Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Nintendo Switch 2",
+      "Homebrew",
+      "PC Gaming",
+      "Linux",
+      "Emulasi"
+    ],
+    "en": {
+      "title": "Nintendo Switch 2 Homebrew Breakthrough: Can It Run PC Games Natively?",
+      "description": "The gaming world is buzzing over reports of a homebrew project for the upcoming Nintendo Switch 2 that claims to run x86-based PC games via Linux translation layers."
+    }
+  },
+  {
     "slug": "revolusi-komputasi-gpu-nvidia-rtx-3090-mampu-kom-20261228",
     "title": "Revolusi Komputasi: GPU NVIDIA RTX 3090 Mampu Kompilasi Kernel Linux 49x Lebih Cepat dari CPU EPYC",
     "description": "Sebuah terobosan mengejutkan dalam dunia komputasi performa tinggi menunjukkan bahwa GPU gaming mampu melampaui kemampuan prosesor server dalam tugas kompilasi kode kernel Linux yang masif.",

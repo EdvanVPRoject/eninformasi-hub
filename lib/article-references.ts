@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: terobosan-homebrew-nintendo-switch-2-mampukah-me-20261229
+  'terobosan-homebrew-nintendo-switch-2-mampukah-me-20261229': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Terobosan Homebrew Nintendo Switch 2: Mampukah Menjalankan Game PC Secara Native?"
+  },
+
   // Auto-generated Daily News Entry: revolusi-komputasi-gpu-nvidia-rtx-3090-mampu-kom-20261228
   'revolusi-komputasi-gpu-nvidia-rtx-3090-mampu-kom-20261228': {
     publisher: "Wccftech",

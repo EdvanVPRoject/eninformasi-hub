@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'terobosan-homebrew-nintendo-switch-2-mampukah-me-20261229': {
+    url: U('1612287230202-1ff1d85d1bdf'),
+    caption: "Modifikasi perangkat keras konsol generasi terbaru yang menjalankan antarmuka sistem operasi Linux terbuka.",
+    source: 'Unsplash'
+  },
   'revolusi-komputasi-gpu-nvidia-rtx-3090-mampu-kom-20261228': {
     url: U('1587202372634-32705e3bf49c'),
     caption: "GPU NVIDIA RTX 3090 terpasang pada rig eksperimental menjalankan proses kompilasi kode kernel Linux.",
