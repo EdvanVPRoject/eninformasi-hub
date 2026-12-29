@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: fenomena-penjualan-fantastis-gta-vi-654-juta-kop-20261229
+  'fenomena-penjualan-fantastis-gta-vi-654-juta-kop-20261229': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Fenomena Penjualan Fantastis GTA VI: 65,4 Juta Kopi dan Dominasi Pasar yang Mengguncang Industri"
+  },
+
   // Auto-generated Daily News Entry: terobosan-homebrew-nintendo-switch-2-mampukah-me-20261229
   'terobosan-homebrew-nintendo-switch-2-mampukah-me-20261229': {
     publisher: "Tom's Hardware",

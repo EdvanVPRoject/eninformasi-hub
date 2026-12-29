@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'fenomena-penjualan-fantastis-gta-vi-654-juta-kop-20261229': {
+    url: U('1606813907291-d86efa9b94db'),
+    caption: "Logo ikonik Grand Theft Auto VI terpampang megah di atas latar belakang grafis futuristik.",
+    source: 'Unsplash'
+  },
   'terobosan-homebrew-nintendo-switch-2-mampukah-me-20261229': {
     url: U('1612287230202-1ff1d85d1bdf'),
     caption: "Modifikasi perangkat keras konsol generasi terbaru yang menjalankan antarmuka sistem operasi Linux terbuka.",

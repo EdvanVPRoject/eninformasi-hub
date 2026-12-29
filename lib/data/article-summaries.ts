@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "fenomena-penjualan-fantastis-gta-vi-654-juta-kop-20261229",
+    "title": "Fenomena Penjualan Fantastis GTA VI: 65,4 Juta Kopi dan Dominasi Pasar yang Mengguncang Industri",
+    "description": "Laporan terbaru mengungkap kesuksesan fenomenal Grand Theft Auto VI dengan angka penjualan mencapai 65,4 juta unit, melampaui gabungan pendapatan empat game hits liburan lainnya di konsol next-gen.",
+    "postType": "artikel",
+    "category": "gaming-esports",
+    "categoryLabel": "Gaming & Esports",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-29T19:48:24.425Z",
+    "updatedDate": "2026-12-29T19:48:24.425Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "GTA6",
+      "RockstarGames",
+      "GamingIndustry",
+      "SalesRecord",
+      "TakeTwoInteractive"
+    ],
+    "en": {
+      "title": "GTA VI's Fantastic Sales Phenomenon: 65.4 Million Copies and Market Dominance Shaking the Industry",
+      "description": "Latest reports reveal the phenomenal success of Grand Theft Auto VI with sales hitting 65.4 million units, out-earning the combined revenue of the next four holiday hits on next-gen consoles."
+    }
+  },
+  {
     "slug": "terobosan-homebrew-nintendo-switch-2-mampukah-me-20261229",
     "title": "Terobosan Homebrew Nintendo Switch 2: Mampukah Menjalankan Game PC Secara Native?",
     "description": "Dunia gaming digemparkan oleh laporan munculnya proyek homebrew untuk konsol Nintendo Switch 2 yang diklaim mampu menjalankan game PC berbasis x86 melalui layer translasi Linux.",
