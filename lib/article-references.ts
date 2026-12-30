@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: skandal-keamanan-ai-kode-rahasia-model-gemini-4--20261230
+  'skandal-keamanan-ai-kode-rahasia-model-gemini-4--20261230': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Skandal Keamanan AI: Kode Rahasia Model Gemini 4 Google Terungkap di Tangan Peretas"
+  },
+
   // Auto-generated Daily News Entry: revolusi-akselerasi-ai-chip-gpnpu-hybrid-baru-ha-20261230
   'revolusi-akselerasi-ai-chip-gpnpu-hybrid-baru-ha-20261230': {
     publisher: "Wccftech",

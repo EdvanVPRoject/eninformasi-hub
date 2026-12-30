@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "skandal-keamanan-ai-kode-rahasia-model-gemini-4--20261230",
+    "title": "Skandal Keamanan AI: Kode Rahasia Model Gemini 4 Google Terungkap di Tangan Peretas",
+    "description": "Google melaporkan adanya insiden pencurian kode sumber pada model AI tercanggih mereka, Gemini 4. Kejadian ini memicu kekhawatiran global mengenai keamanan intelektual di tengah perlombaan senjata kecerdasan buatan.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-30T13:57:07.314Z",
+    "updatedDate": "2026-12-30T13:57:07.314Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Google",
+      "Gemini 4",
+      "Cybersecurity",
+      "Artificial Intelligence",
+      "Data Breach"
+    ],
+    "en": {
+      "title": "AI Security Breach: Google's Gemini 4 Model Code Leaked to Hackers",
+      "description": "Google has confirmed a major security breach involving the theft of source code related to its advanced Gemini 4 models, raising global concerns about intellectual property and AI security."
+    }
+  },
+  {
     "slug": "revolusi-akselerasi-ai-chip-gpnpu-hybrid-baru-ha-20261230",
     "title": "Revolusi Akselerasi AI: Chip GPNPU Hybrid Baru Hancurkan Dominasi CUDA NVIDIA dengan Efisiensi 33x Lipat",
     "description": "Sebuah terobosan arsitektur chip GPNPU hybrid baru menjanjikan efisiensi 33x lipat dibandingkan standar industri saat ini dengan memotong lalu lintas memori sebesar 99,6% menggunakan OpenCL, menantang hegemoni ekosistem CUDA milik NVIDIA.",

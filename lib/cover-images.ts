@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'skandal-keamanan-ai-kode-rahasia-model-gemini-4--20261230': {
+    url: U('1591799264318-7e6ef8ddb7ea'),
+    caption: "Tampilan layar server pusat data Google dengan latar belakang kode biner yang terenkripsi.",
+    source: 'Unsplash'
+  },
   'revolusi-akselerasi-ai-chip-gpnpu-hybrid-baru-ha-20261230': {
     url: U('1591488320449-011701bb6704'),
     caption: "Diagram arsitektur chip silikon GPNPU yang menunjukkan alur data teroptimasi dengan latensi rendah.",
