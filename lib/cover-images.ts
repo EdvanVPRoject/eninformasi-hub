@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'revolusi-akselerasi-ai-chip-gpnpu-hybrid-baru-ha-20261230': {
+    url: U('1591488320449-011701bb6704'),
+    caption: "Diagram arsitektur chip silikon GPNPU yang menunjukkan alur data teroptimasi dengan latensi rendah.",
+    source: 'Unsplash'
+  },
   'fenomena-penjualan-fantastis-gta-vi-654-juta-kop-20261229': {
     url: U('1606813907291-d86efa9b94db'),
     caption: "Logo ikonik Grand Theft Auto VI terpampang megah di atas latar belakang grafis futuristik.",

@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: revolusi-akselerasi-ai-chip-gpnpu-hybrid-baru-ha-20261230
+  'revolusi-akselerasi-ai-chip-gpnpu-hybrid-baru-ha-20261230': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/a-33x-efficiency-gain-without-nvidias-cuda-chokehold-a-new-gpnpu-hybrid-ai-chip-cuts-memory-traffic-by-99-6-using-opencl/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Revolusi Akselerasi AI: Chip GPNPU Hybrid Baru Hancurkan Dominasi CUDA NVIDIA dengan Efisiensi 33x Lipat"
+  },
+
   // Auto-generated Daily News Entry: fenomena-penjualan-fantastis-gta-vi-654-juta-kop-20261229
   'fenomena-penjualan-fantastis-gta-vi-654-juta-kop-20261229': {
     publisher: "Wccftech",

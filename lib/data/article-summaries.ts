@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "revolusi-akselerasi-ai-chip-gpnpu-hybrid-baru-ha-20261230",
+    "title": "Revolusi Akselerasi AI: Chip GPNPU Hybrid Baru Hancurkan Dominasi CUDA NVIDIA dengan Efisiensi 33x Lipat",
+    "description": "Sebuah terobosan arsitektur chip GPNPU hybrid baru menjanjikan efisiensi 33x lipat dibandingkan standar industri saat ini dengan memotong lalu lintas memori sebesar 99,6% menggunakan OpenCL, menantang hegemoni ekosistem CUDA milik NVIDIA.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-30T05:47:09.067Z",
+    "updatedDate": "2026-12-30T05:47:09.067Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "GPNPU",
+      "Hardware",
+      "NVIDIA",
+      "OpenCL"
+    ],
+    "en": {
+      "title": "AI Acceleration Revolution: New Hybrid GPNPU Chip Shatters NVIDIA's CUDA Dominance with 33x Efficiency",
+      "description": "A breakthrough in hybrid GPNPU chip architecture promises 33x efficiency over current industry standards by slashing memory traffic by 99.6% using OpenCL, challenging the hegemony of NVIDIA's CUDA ecosystem."
+    }
+  },
+  {
     "slug": "fenomena-penjualan-fantastis-gta-vi-654-juta-kop-20261229",
     "title": "Fenomena Penjualan Fantastis GTA VI: 65,4 Juta Kopi dan Dominasi Pasar yang Mengguncang Industri",
     "description": "Laporan terbaru mengungkap kesuksesan fenomenal Grand Theft Auto VI dengan angka penjualan mencapai 65,4 juta unit, melampaui gabungan pendapatan empat game hits liburan lainnya di konsol next-gen.",
