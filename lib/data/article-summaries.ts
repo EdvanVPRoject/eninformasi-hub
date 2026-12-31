@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "krisis-lapangan-kerja-teknologi-ai-pangkas-80-lo-20261231",
+    "title": "Krisis Lapangan Kerja Teknologi: AI Pangkas 80% Lowongan Kerja Lulusan Baru dan Developer Inggris",
+    "description": "Gelombang adopsi kecerdasan buatan secara masif di Inggris memicu penurunan drastis hingga 80% pada lowongan pekerjaan bagi lulusan baru, dengan peran pemrograman menjadi salah satu sektor yang paling parah terdampak.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-31T05:49:04.838Z",
+    "updatedDate": "2026-12-31T05:49:04.838Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Artificial Intelligence",
+      "Job Market",
+      "Software Engineering",
+      "Tech Industry",
+      "UK Economy"
+    ],
+    "en": {
+      "title": "Tech Job Market Crisis: AI Clears Out 80% of Graduate and Developer Positions in the UK",
+      "description": "The massive adoption of artificial intelligence in the UK has triggered a staggering 80% drop in job openings for university graduates, with programming roles among the hardest hit."
+    }
+  },
+  {
     "slug": "skandal-keamanan-ai-kode-rahasia-model-gemini-4--20261230",
     "title": "Skandal Keamanan AI: Kode Rahasia Model Gemini 4 Google Terungkap di Tangan Peretas",
     "description": "Google melaporkan adanya insiden pencurian kode sumber pada model AI tercanggih mereka, Gemini 4. Kejadian ini memicu kekhawatiran global mengenai keamanan intelektual di tengah perlombaan senjata kecerdasan buatan.",

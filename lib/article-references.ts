@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: krisis-lapangan-kerja-teknologi-ai-pangkas-80-lo-20261231
+  'krisis-lapangan-kerja-teknologi-ai-pangkas-80-lo-20261231': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Krisis Lapangan Kerja Teknologi: AI Pangkas 80% Lowongan Kerja Lulusan Baru dan Developer Inggris"
+  },
+
   // Auto-generated Daily News Entry: skandal-keamanan-ai-kode-rahasia-model-gemini-4--20261230
   'skandal-keamanan-ai-kode-rahasia-model-gemini-4--20261230': {
     publisher: "Tom's Hardware",
