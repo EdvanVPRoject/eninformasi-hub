@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: tim-sweeney-studio-game-hanya-punya-waktu-bebera-20261231
+  'tim-sweeney-studio-game-hanya-punya-waktu-bebera-20261231': {
+    publisher: "Google News Tech Wire",
+    sourceUrl: "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUWFabUo5T1hWUHBGNTNKN2Z3dk1IdE80QmlKeGRBU1gzNWhSa0l2cnJMYjQzSnpUMlBFVUk0MDJSczllcDhfbDNYQjFDSTI4M0wtVVI3YUFwU0lhbktxUGlJU3daQkk3OHJmNnMwYnBXVWp2YmVxczZHb21FZTNCQ19BN1lKNl9VU0w0ZHF2VXR2Y2kyR001aEhLTWlFQW8?oc=5",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Tim Sweeney: Studio Game Hanya Punya Waktu Beberapa Bulan, Bukan Tahun, untuk Beradaptasi dengan AI"
+  },
+
   // Auto-generated Daily News Entry: krisis-lapangan-kerja-teknologi-ai-pangkas-80-lo-20261231
   'krisis-lapangan-kerja-teknologi-ai-pangkas-80-lo-20261231': {
     publisher: "Tom's Hardware",

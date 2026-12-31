@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "tim-sweeney-studio-game-hanya-punya-waktu-bebera-20261231",
+    "title": "Tim Sweeney: Studio Game Hanya Punya Waktu Beberapa Bulan, Bukan Tahun, untuk Beradaptasi dengan AI",
+    "description": "CEO Epic Games, Tim Sweeney, mengeluarkan peringatan keras bahwa industri game harus segera mengadopsi kecerdasan buatan dalam skala masif dalam hitungan bulan untuk menghindari ketertinggalan teknologi global.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2026-12-31T14:11:38.225Z",
+    "updatedDate": "2026-12-31T14:11:38.225Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Tim Sweeney",
+      "Epic Games",
+      "Artificial Intelligence",
+      "Game Development",
+      "Unreal Engine"
+    ],
+    "en": {
+      "title": "Tim Sweeney: Game Studios Have Months, Not Years, to Adapt to AI",
+      "description": "Epic Games CEO Tim Sweeney issues a stark warning that the gaming industry must urgently adopt artificial intelligence on a massive scale within months to avoid technological obsolescence."
+    }
+  },
+  {
     "slug": "krisis-lapangan-kerja-teknologi-ai-pangkas-80-lo-20261231",
     "title": "Krisis Lapangan Kerja Teknologi: AI Pangkas 80% Lowongan Kerja Lulusan Baru dan Developer Inggris",
     "description": "Gelombang adopsi kecerdasan buatan secara masif di Inggris memicu penurunan drastis hingga 80% pada lowongan pekerjaan bagi lulusan baru, dengan peran pemrograman menjadi salah satu sektor yang paling parah terdampak.",
