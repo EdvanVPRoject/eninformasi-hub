@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'nsa-cisa-dan-nist-konfirmasi-ai-temukan-cela-kri-20270101': {
+    url: U('1581092160607-ee22621dd758'),
+    caption: "Visual ilustrasi matriks keamanan digital merah menyala mengancam arsitektur server global modern.",
+    source: 'Unsplash'
+  },
   'tim-sweeney-studio-game-hanya-punya-waktu-bebera-20261231': {
     url: U('1624705002806-5d72df19c3ad'),
     caption: "CEO Epic Games Tim Sweeney berbicara di hadapan layar presentasi teknologi Unreal Engine terbaru.",

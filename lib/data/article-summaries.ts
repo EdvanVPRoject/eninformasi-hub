@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "nsa-cisa-dan-nist-konfirmasi-ai-temukan-cela-kri-20270101",
+    "title": "NSA, CISA, dan NIST Konfirmasi AI Temukan Cela Kritis Kriptografi Kunci Publik, Firefox & Chrome Bersiap Cabut Sertifikat P-256",
+    "description": "Lembaga keamanan siber AS secara resmi mengonfirmasi bahwa teknologi kecerdasan buatan telah berhasil menemukan kerentanan mendalam pada kriptografi kunci publik standar industri. Pemerintah mendesak migrasi instan menjelang penghentian total sertifikat P-256 oleh peramban utama pada awal 2027.",
+    "postType": "artikel",
+    "category": "tech-gadgets",
+    "categoryLabel": "Teknologi & Hardware",
+    "difficulty": "Lanjutan",
+    "pubDate": "2027-01-01T06:10:59.056Z",
+    "updatedDate": "2027-01-01T06:10:59.056Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "Cybersecurity",
+      "Artificial Intelligence",
+      "Cryptography",
+      "NSA",
+      "Tom's Hardware"
+    ],
+    "en": {
+      "title": "NSA, CISA, and NIST Confirm AI Discovered Weaknesses in Public-Key Cryptography, Chrome & Firefox Preparing to Drop P-256 Certificates",
+      "description": "US cybersecurity agencies have officially confirmed that artificial intelligence successfully uncovered deep vulnerabilities in industry-standard public-key cryptography. The government urges immediate migration ahead of total P-256 certificate deprecation by major browsers in early 2027."
+    }
+  },
+  {
     "slug": "tim-sweeney-studio-game-hanya-punya-waktu-bebera-20261231",
     "title": "Tim Sweeney: Studio Game Hanya Punya Waktu Beberapa Bulan, Bukan Tahun, untuk Beradaptasi dengan AI",
     "description": "CEO Epic Games, Tim Sweeney, mengeluarkan peringatan keras bahwa industri game harus segera mengadopsi kecerdasan buatan dalam skala masif dalam hitungan bulan untuk menghindari ketertinggalan teknologi global.",

@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: nsa-cisa-dan-nist-konfirmasi-ai-temukan-cela-kri-20270101
+  'nsa-cisa-dan-nist-konfirmasi-ai-temukan-cela-kri-20270101': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+    note: "Laporan investigasi dan analisis data rujukan resmi: NSA, CISA, dan NIST Konfirmasi AI Temukan Cela Kritis Kriptografi Kunci Publik, Firefox & Chrome Bersiap Cabut Sertifikat P-256"
+  },
+
   // Auto-generated Daily News Entry: tim-sweeney-studio-game-hanya-punya-waktu-bebera-20261231
   'tim-sweeney-studio-game-hanya-punya-waktu-bebera-20261231': {
     publisher: "Google News Tech Wire",
