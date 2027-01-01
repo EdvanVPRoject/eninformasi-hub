@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: amd-rdna-5-siap-guncang-pasar-gpu-lewat-dukungan-20270101
+  'amd-rdna-5-siap-guncang-pasar-gpu-lewat-dukungan-20270101': {
+    publisher: "Tom's Hardware",
+    sourceUrl: "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+    note: "Laporan investigasi dan analisis data rujukan resmi: AMD RDNA 5 Siap Guncang Pasar GPU Lewat Dukungan 192 Compute Units, Lompatan Performa Tiga Kali Lipat"
+  },
+
   // Auto-generated Daily News Entry: nsa-cisa-dan-nist-konfirmasi-ai-temukan-cela-kri-20270101
   'nsa-cisa-dan-nist-konfirmasi-ai-temukan-cela-kri-20270101': {
     publisher: "Tom's Hardware",

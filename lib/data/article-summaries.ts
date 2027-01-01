@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "amd-rdna-5-siap-guncang-pasar-gpu-lewat-dukungan-20270101",
+    "title": "AMD RDNA 5 Siap Guncang Pasar GPU Lewat Dukungan 192 Compute Units, Lompatan Performa Tiga Kali Lipat",
+    "description": "Temuan kode driver Adrenalin terbaru mengindikasikan bahwa arsitektur GPU RDNA 5 masa depan dari AMD akan membawa hingga 192 Compute Units, menjanjikan lonjakan tenaga masif untuk mendominasi era komputasi grafis dan gaming ultra-berat.",
+    "postType": "artikel",
+    "category": "hardware-setup",
+    "categoryLabel": "Hardware & Local AI",
+    "difficulty": "Menengah",
+    "pubDate": "2027-01-01T19:40:05.617Z",
+    "updatedDate": "2027-01-01T19:40:05.617Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AMD",
+      "RDNA 5",
+      "GPU",
+      "Tom's Hardware",
+      "Adrenalin Driver"
+    ],
+    "en": {
+      "title": "AMD RDNA 5 Set to Shake Up GPU Market With 192 Compute Units, Delivering Triple Performance Leap",
+      "description": "Latest Adrenalin driver code discoveries indicate that AMD's upcoming RDNA 5 GPU architecture will pack up to 192 Compute Units, promising massive raw compute power to dominate the ultra-heavy gaming and graphics era."
+    }
+  },
+  {
     "slug": "nsa-cisa-dan-nist-konfirmasi-ai-temukan-cela-kri-20270101",
     "title": "NSA, CISA, dan NIST Konfirmasi AI Temukan Cela Kritis Kriptografi Kunci Publik, Firefox & Chrome Bersiap Cabut Sertifikat P-256",
     "description": "Lembaga keamanan siber AS secara resmi mengonfirmasi bahwa teknologi kecerdasan buatan telah berhasil menemukan kerentanan mendalam pada kriptografi kunci publik standar industri. Pemerintah mendesak migrasi instan menjelang penghentian total sertifikat P-256 oleh peramban utama pada awal 2027.",
