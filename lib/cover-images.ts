@@ -12,6 +12,11 @@ const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&f
 
 // 1. Direct Slug-to-Visual Mappings for Featured & Recent Daily News Articles (100% Subject Aligned)
 const SLUG_VISUALS: Record<string, ArticleVisual> = {
+  'terobosan-ai-upscaler-temporal-berbasis-npu-untu-20270102': {
+    url: U('1677442136019-21780ecad995'),
+    caption: "Visualisasi chip prosesor mobile yang memproses algoritma neural pada perangkat Android modern.",
+    source: 'Unsplash'
+  },
   'revolusi-ai-lokal-menjalankan-model-482b-pada-rt-20270102': {
     url: U('1538481199705-c710c4e965fc'),
     caption: "Tampilan visual unit pemrosesan grafis kelas atas yang sedang memproses parameter model bahasa besar.",

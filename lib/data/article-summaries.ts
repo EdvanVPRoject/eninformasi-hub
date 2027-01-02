@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "terobosan-ai-upscaler-temporal-berbasis-npu-untu-20270102",
+    "title": "Terobosan AI: Upscaler Temporal Berbasis NPU untuk Android Berhasil Diciptakan dengan Claude Opus 5.6",
+    "description": "Sebuah terobosan baru dalam dunia mobile gaming telah lahir melalui pengembangan upscaler temporal berbasis NPU untuk Android. Inovasi ini mampu mengoptimalkan performa GPU secara signifikan sekaligus meningkatkan kualitas visual di kondisi minim cahaya.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2027-01-02T13:21:49.753Z",
+    "updatedDate": "2027-01-02T13:21:49.753Z",
+    "readingTime": "8 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "Android",
+      "NPU",
+      "ClaudeOpus",
+      "MobileGaming"
+    ],
+    "en": {
+      "title": "AI Breakthrough: NPU-Driven Temporal Upscaler for Android Developed via Claude Opus 5.6",
+      "description": "A major breakthrough in mobile gaming has arrived with the development of an NPU-based temporal upscaler for Android. This innovation significantly optimizes GPU performance while enhancing image quality in low-light conditions."
+    }
+  },
+  {
     "slug": "revolusi-ai-lokal-menjalankan-model-482b-pada-rt-20270102",
     "title": "Revolusi AI Lokal: Menjalankan Model 482B pada RTX 5090 Kini Jadi Realita",
     "description": "Sebuah terobosan teknis memungkinkan model bahasa raksasa 95B dan 482B berjalan pada GPU konsumen RTX 5090. Kami membedah bagaimana optimasi memori mengubah peta persaingan AI lokal.",

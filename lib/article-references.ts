@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: terobosan-ai-upscaler-temporal-berbasis-npu-untu-20270102
+  'terobosan-ai-upscaler-temporal-berbasis-npu-untu-20270102': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/claude-opus-5-6-npu-dlss-temporal-upscaler-android/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Terobosan AI: Upscaler Temporal Berbasis NPU untuk Android Berhasil Diciptakan dengan Claude Opus 5.6"
+  },
+
   // Auto-generated Daily News Entry: revolusi-ai-lokal-menjalankan-model-482b-pada-rt-20270102
   'revolusi-ai-lokal-menjalankan-model-482b-pada-rt-20270102': {
     publisher: "Wccftech",
