@@ -20,6 +20,30 @@ export interface ArticleSummary {
 
 export const articleSummaries: ArticleSummary[] = [
   {
+    "slug": "revolusi-ai-lokal-menjalankan-model-482b-pada-rt-20270102",
+    "title": "Revolusi AI Lokal: Menjalankan Model 482B pada RTX 5090 Kini Jadi Realita",
+    "description": "Sebuah terobosan teknis memungkinkan model bahasa raksasa 95B dan 482B berjalan pada GPU konsumen RTX 5090. Kami membedah bagaimana optimasi memori mengubah peta persaingan AI lokal.",
+    "postType": "artikel",
+    "category": "ai-agents",
+    "categoryLabel": "AI Agents & Otomasi",
+    "difficulty": "Menengah",
+    "pubDate": "2027-01-02T05:39:23.514Z",
+    "updatedDate": "2027-01-02T05:39:23.514Z",
+    "readingTime": "7 min read",
+    "author": "EdvanVPRoject",
+    "tags": [
+      "AI",
+      "RTX5090",
+      "LLM",
+      "DeepLearning",
+      "Hardware"
+    ],
+    "en": {
+      "title": "Local AI Revolution: Running 482B Models on RTX 5090 Is Now Reality",
+      "description": "A technical breakthrough allows massive 95B and 482B language models to run on the consumer RTX 5090 GPU. We analyze how memory optimization is shifting the local AI landscape."
+    }
+  },
+  {
     "slug": "amd-rdna-5-siap-guncang-pasar-gpu-lewat-dukungan-20270101",
     "title": "AMD RDNA 5 Siap Guncang Pasar GPU Lewat Dukungan 192 Compute Units, Lompatan Performa Tiga Kali Lipat",
     "description": "Temuan kode driver Adrenalin terbaru mengindikasikan bahwa arsitektur GPU RDNA 5 masa depan dari AMD akan membawa hingga 192 Compute Units, menjanjikan lonjakan tenaga masif untuk mendominasi era komputasi grafis dan gaming ultra-berat.",

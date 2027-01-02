@@ -111,6 +111,13 @@ export function resolvePhotoSource(imgSrc: string, captionSource?: string): { la
 
 // 2. Direct Slug-to-Reference Mappings for Daily News & Highlighted Articles
 export const ARTICLE_REFERENCES: Record<string, ArticleReference> = {
+  // Auto-generated Daily News Entry: revolusi-ai-lokal-menjalankan-model-482b-pada-rt-20270102
+  'revolusi-ai-lokal-menjalankan-model-482b-pada-rt-20270102': {
+    publisher: "Wccftech",
+    sourceUrl: "https://wccftech.com/massive-95b-482b-ai-models-can-now-run-on-a-single-rtx-5090-but-theres-a-big-difference-in-how-they-use-your-pcs-memory/",
+    note: "Laporan investigasi dan analisis data rujukan resmi: Revolusi AI Lokal: Menjalankan Model 482B pada RTX 5090 Kini Jadi Realita"
+  },
+
   // Auto-generated Daily News Entry: amd-rdna-5-siap-guncang-pasar-gpu-lewat-dukungan-20270101
   'amd-rdna-5-siap-guncang-pasar-gpu-lewat-dukungan-20270101': {
     publisher: "Tom's Hardware",
